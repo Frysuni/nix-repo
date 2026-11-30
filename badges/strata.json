@@ -1,6 +1,6 @@
 {
-  "color": "critical",
-  "label": "error",
+  "color": "blue",
+  "label": "building",
   "message": "1.2.2 \u00b7 11-30 00:56 UTC",
   "schemaVersion": 1
 }
