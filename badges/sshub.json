@@ -1,6 +1,6 @@
 {
-  "color": "lightgrey",
-  "label": "verifying",
-  "message": "\u2014 \u00b7 pending",
+  "color": "success",
+  "label": "distributing",
+  "message": "unstable-2855853f206c \u00b7 11-30 05:29 UTC",
   "schemaVersion": 1
 }
