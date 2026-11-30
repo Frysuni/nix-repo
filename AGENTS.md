@@ -18,7 +18,7 @@
 ## Публичный интерфейс
 
 - Сохраняй установку через `packages.x86_64-linux.<имя>`, `environment.systemPackages` и `home.packages`. `apps.x86_64-linux.<имя>` появляется для записей с `mainProgram`.
-- Сохраняй `nixosModules.<имя>`, `homeModules.<имя>` и общие модули `.default`. Включение идёт через `programs.nix-repo.<имя>.enable`, подмена пакета через `.package`. Модуль доступен из каталога рецептов, сам пакет появляется после первой успешной публикации.
+- Для программ сохраняй `nixosModules.<имя>`, `homeModules.<имя>` и общие модули `.default`. Включение идёт через `programs.nix-repo.<имя>.enable`, подмена пакета через `.package`. Модуль доступен из каталога рецептов, сам пакет появляется после первой успешной публикации.
 - Для MCP используй `programs.mcp.servers` в Home Manager. Для Proton сохраняй выход `steamcompattool` и интеграцию через `programs.steam.extraCompatPackages` в NixOS или `xdg.dataFile` в Home Manager. Системный модуль Strata включает GVfs через `mkDefault`.
 - `homeModules.vicinae` использует штатный сервис Home Manager и отправляет ему deeplink обновления приложений после установки профиля. `homeModules.faf-client-bin` содержит настройку игры в [`packages/faf-client-bin/home-module.nix`](packages/faf-client-bin/home-module.nix). Оба системных модуля Proton используют общую конфигурацию Steam. При переносе существующей конфигурации сверяй службы, хуки, игровую интеграцию и файлы рабочего стола вместе с рецептом пакета.
 - Держи установки декларативными. Описывай runtime-зависимости средствами Nixpkgs и создавай обёртки в derivation. Если доступен рабочий рецепт в `/etc/nixos`, сверяй с ним зависимости и запуск. Личные пути, игровые префиксы, настройки и данные авторизации остаются в конфигурации пользователя.
@@ -29,7 +29,7 @@
 
 Готовые артефакты upstream копируются в Releases. Для сборок HEAD CI публикует переносимые результаты. Перепривязку динамических библиотек выполняет установочный рецепт с помощью `autoPatchelfHook`. Сохраняй лицензии и ссылки на исходники и исключай зависимости от путей Nix store раннера в распространяемых файлах.
 
-У Apple Emoji `mirror: false`. CI пропускает сборку и записывает URL релиза upstream и SHA-256 в каталог после проверки установки через `fc-scan`. Модули NixOS и Home Manager ставят шрифт и задают Apple первым в Fontconfig с запасным Noto.
+У Apple Emoji `mirror: false`. CI пропускает сборку и записывает URL релиза upstream и SHA-256 в каталог после проверки установки через `fc-scan`. Записи типа `font` предоставляют пакет с файлом шрифта. Настройки Fontconfig задаёт пользователь.
 
 Serena использует отдельный [`install.nix`](packages/serena/install.nix). [`ci/build-serena.py`](ci/build-serena.py) и [`packages/serena/bundle.sh`](packages/serena/bundle.sh) собирают runtime по upstream `uv.lock`. Держи `archive.python` согласованным с ABI в архиве. Текущие архивы используют `python314`, для старых записей без поля сохранён `python311`.
 

@@ -70,13 +70,17 @@ inputs.nix-repo.url = "github:Frysuni/nix-repo";
 
 Для FAF импортируйте `inputs.nix-repo.homeModules.faf-client-bin` и включите `programs.nix-repo.faf-client-bin.enable`. Модуль добавляет `faf-game` с UMU и Proton-GE, подставляет пути игры и `Game.prefs` после первого запуска игры в Steam. Для другой библиотеки укажите `.game.steamRoot`, для другого Proton укажите `.game.protonPackage`. Для установки одного клиента задайте `.game.enable = false` или используйте `home.packages`.
 
-Для Apple Emoji импортируйте `inputs.nix-repo.nixosModules.apple-emoji` или `inputs.nix-repo.homeModules.apple-emoji` и включите `programs.nix-repo.apple-emoji.enable = true;`. Модуль устанавливает шрифты и задаёт порядок Fontconfig. `Apple Color Emoji` используется первым, `Noto Color Emoji` остаётся запасным. Если нужен только TTF, добавьте `packages.x86_64-linux.apple-emoji` в `fonts.packages` NixOS.
+Apple Emoji добавляется в `fonts.packages` в NixOS или `home.packages` в Home Manager. Настройки Fontconfig задаются в вашей конфигурации.
+
+```nix
+fonts.packages = [ inputs.nix-repo.packages.${pkgs.stdenv.hostPlatform.system}.apple-emoji ];
+```
 
 ## Что скачивается
 
 | Пакет | Источник и упаковка |
 | --- | --- |
-| Apple Emoji | Готовый `AppleColorEmoji-Linux.ttf` скачивается напрямую из релиза `samuelngs/apple-emoji-ttf` по закреплённому SHA-256 и устанавливается как `AppleColorEmoji.ttf`. Noto поставляется из Nixpkgs. |
+| Apple Emoji | Готовый `AppleColorEmoji-Linux.ttf` скачивается напрямую из релиза `samuelngs/apple-emoji-ttf` по закреплённому SHA-256 и устанавливается как `AppleColorEmoji.ttf`. |
 | Codex ChatGPT Web | Официальный Linux AppImage или AppImage из upstream-сборки HEAD. CI извлекает его, патчит интерпретатор Bun и пересчитывает манифест runtime. В пакет входят команда `codex-web-gpt`, desktop entry и иконка. |
 | Strata | Официальный tarball с готовым ELF или сборка по upstream-рецепту. Nix-обёртка подключает GTK и GStreamer. Системный модуль включает GVfs по умолчанию и ставит вспомогательные команды, которые Strata ищет в системном профиле. |
 | Serena | Готовый архив из нашего GitHub Release с Serena и зависимостями из upstream `uv.lock`. Python 3.14, PyGObject и GTK приходят из Nixpkgs. В Home Manager команда `serena start-mcp-server` регистрируется с контекстом Codex. |
