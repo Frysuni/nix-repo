@@ -12,7 +12,11 @@
         builtins.fromJSON (builtins.readFile ./published.json)
       );
       system = "x86_64-linux";
-      pkgs = nixpkgs.legacyPackages.${system};
+      pkgs = nixpkgs.legacyPackages.${system}.extend (
+        _: prev: {
+          buildFHSEnv = import ./lib/build-fhs-env.nix { pkgs = prev; };
+        }
+      );
 
       install =
         name: entry:

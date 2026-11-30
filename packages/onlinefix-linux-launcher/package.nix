@@ -9,6 +9,7 @@ let
   javaVersion = "8u514+5";
   runtimePkgs = import pkgs.path {
     inherit (pkgs.stdenv.hostPlatform) system;
+    overlays = [ (_: _: { inherit (pkgs) buildFHSEnv; }) ];
     config.allowUnfreePredicate =
       pkg:
       builtins.elem (lib.getName pkg) [
