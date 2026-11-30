@@ -1,0 +1,9 @@
+{
+  "digest": "sha256:35e16eab636724e3ed7aa8e2dbc33eb8e102e0c63bbc28b5a39af544c75d5bd3",
+  "kind": "release",
+  "sha": "26827b131c93a1ef9e29f27e0260f1051fccbff5",
+  "tag": "cachyos-11.0-20261015-slr",
+  "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261015-slr/proton-cachyos-11.0-20261015-slr-x86_64.tar.xz",
+  "version": "cachyos-11.0-20261015-slr",
+  "hash": "sha256-NeFuq2NnJOPteqji28M+uOEC4MY7vCi1o5r1RMddW9M="
+}
