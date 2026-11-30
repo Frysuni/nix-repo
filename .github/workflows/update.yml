@@ -183,3 +183,21 @@ jobs:
         run: |
           python3 ci/publish.py promote "$SITE" staged.json
           bash ci/site.sh push 'Report public cache verification'
+
+  cleanup:
+    needs: [build, promote]
+    if: needs.promote.result == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - name: Remove temporary artifacts for this run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          endpoint="repos/$GITHUB_REPOSITORY/actions"
+          gh api --paginate "$endpoint/runs/$GITHUB_RUN_ID/artifacts" --jq '.artifacts[].id' |
+            while read -r artifact; do
+              gh api --method DELETE "$endpoint/artifacts/$artifact"
+            done
