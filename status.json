@@ -4,14 +4,14 @@
     "checkedAt": "2026-11-30T01:04:00+00:00",
     "fingerprint": "5055be86790d2e930883",
     "lastBuildAt": "2026-11-30T01:04:00+00:00",
-    "message": "",
+    "message": "Public cache index deployment failed",
     "published": {
       "publishedAt": "2026-11-30T00:56:43+00:00",
       "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-d5e39e5a4838-5055be86790d2e930883",
       "version": "unstable-d5e39e5a4838"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46332596672",
-    "status": "verifying",
+    "status": "error",
     "upstream": {
       "ahead": 1684,
       "branch": "main",
@@ -25,14 +25,14 @@
     "checkedAt": "2026-11-30T01:04:00+00:00",
     "fingerprint": "9a5d60eb1d88a05a7bb0",
     "lastBuildAt": "2026-11-30T01:04:00+00:00",
-    "message": "",
+    "message": "Public cache index deployment failed",
     "published": {
       "publishedAt": "2026-11-30T00:56:43+00:00",
       "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codex-chatgpt-web-6.2.0-9a5d60eb1d88a05a7bb0",
       "version": "6.2.0"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46332596672",
-    "status": "verifying",
+    "status": "error",
     "upstream": {
       "ahead": 1,
       "branch": "main",
@@ -46,14 +46,14 @@
     "checkedAt": "2026-11-30T01:04:00+00:00",
     "fingerprint": "8b94c66d94d180a836b6",
     "lastBuildAt": "2026-11-30T01:04:00+00:00",
-    "message": "",
+    "message": "Public cache index deployment failed",
     "published": {
       "publishedAt": "2026-11-30T00:56:43+00:00",
       "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codex-switch-20261001.5.0-8b94c66d94d180a836b6",
       "version": "20261001.5.0"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46332596672",
-    "status": "verifying",
+    "status": "error",
     "upstream": {
       "ahead": 1,
       "branch": "master",
@@ -67,14 +67,14 @@
     "checkedAt": "2026-11-30T01:04:00+00:00",
     "fingerprint": "bf037c2cbf1147e8c792",
     "lastBuildAt": "2026-11-30T01:04:00+00:00",
-    "message": "",
+    "message": "Public cache index deployment failed",
     "published": {
       "publishedAt": "2026-11-30T00:56:43+00:00",
       "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/faf-client-bin-2026.11.2-bf037c2cbf1147e8c792",
       "version": "2026.11.2"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46332596672",
-    "status": "verifying",
+    "status": "error",
     "upstream": {
       "ahead": 5,
       "branch": "develop",
@@ -88,14 +88,14 @@
     "checkedAt": "2026-11-30T01:04:00+00:00",
     "fingerprint": "8caa968e9529839f71e2",
     "lastBuildAt": "2026-11-30T01:04:00+00:00",
-    "message": "",
+    "message": "Public cache index deployment failed",
     "published": {
       "publishedAt": "2026-11-30T00:56:43+00:00",
       "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/onlinefix-linux-launcher-2.7.1-8caa968e9529839f71e2",
       "version": "2.7.1"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46332596672",
-    "status": "verifying",
+    "status": "error",
     "upstream": {
       "ahead": 0,
       "branch": "main",
@@ -109,14 +109,14 @@
     "checkedAt": "2026-11-30T01:04:00+00:00",
     "fingerprint": "e22f39c745acf98ca56b",
     "lastBuildAt": "2026-11-30T01:04:00+00:00",
-    "message": "",
+    "message": "Public cache index deployment failed",
     "published": {
       "publishedAt": "2026-11-30T00:56:43+00:00",
       "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-cachyos-11.0-20261015-slr-e22f39c745acf98ca56b",
       "version": "cachyos-11.0-20261015-slr"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46332596672",
-    "status": "verifying",
+    "status": "error",
     "upstream": {
       "ahead": null,
       "branch": "cachyos_main",
@@ -130,14 +130,14 @@
     "checkedAt": "2026-11-30T01:04:00+00:00",
     "fingerprint": "cb5ea9428923f89b0bcf",
     "lastBuildAt": "2026-11-30T01:04:00+00:00",
-    "message": "",
+    "message": "Public cache index deployment failed",
     "published": {
       "publishedAt": "2026-11-30T00:56:43+00:00",
       "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-proton-11.0-1-nightly-cb5ea9428923f89b0bcf",
       "version": "proton-11.0-1-nightly"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46332596672",
-    "status": "verifying",
+    "status": "error",
     "upstream": {
       "ahead": null,
       "branch": "cachyos_11.0_release/dev",
@@ -172,14 +172,14 @@
     "checkedAt": "2026-11-30T01:04:00+00:00",
     "fingerprint": "4bb3ed0e696f9e97778d",
     "lastBuildAt": "2026-11-30T01:04:00+00:00",
-    "message": "",
+    "message": "Public cache index deployment failed",
     "published": {
       "publishedAt": "2026-11-30T00:56:43+00:00",
       "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-1.2.2-4bb3ed0e696f9e97778d",
       "version": "1.2.2"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46332596672",
-    "status": "verifying",
+    "status": "error",
     "upstream": {
       "ahead": 3,
       "branch": "main",

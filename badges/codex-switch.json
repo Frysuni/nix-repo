@@ -1,6 +1,6 @@
 {
-  "color": "lightgrey",
-  "label": "verifying",
+  "color": "critical",
+  "label": "error",
   "message": "20261001.5.0 \u00b7 11-30 00:56 UTC",
   "schemaVersion": 1
 }
