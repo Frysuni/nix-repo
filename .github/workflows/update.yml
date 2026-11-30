@@ -74,8 +74,8 @@ jobs:
       - uses: ./.github/actions/setup-nix
         with:
           config: |
-            extra-substituters = https://nix-gaming.cachix.org
-            extra-trusted-public-keys = nix-gaming.cachix.org-1:nbjlureqMbRAxR1gJ/f3hxemL9svXaZF/Ees8vCUUs4=
+            extra-substituters = https://nix-gaming.cachix.org${{ matrix.candidate.name == 'sshub' && ' https://sshub.cachix.org' || '' }}
+            extra-trusted-public-keys = nix-gaming.cachix.org-1:nbjlureqMbRAxR1gJ/f3hxemL9svXaZF/Ees8vCUUs4=${{ matrix.candidate.name == 'sshub' && ' sshub.cachix.org-1:yniNe6K3gkRhTgoJL6Rh2Kvqjfaw7ZjTYEFTwIpYjKA=' || '' }}
       - uses: oven-sh/setup-bun@v2
         if: matrix.candidate.source.kind == 'head' && matrix.candidate.headMode == 'appimage'
         with:
@@ -108,11 +108,11 @@ jobs:
         env:
           CANDIDATE: ${{ toJSON(matrix.candidate) }}
         run: |
-          if [[ "$(jq -r .headMode <<< "$CANDIDATE")" == python-archive ]]; then
-            python3 ci/build-serena.py "$CANDIDATE" "$RUNNER_TEMP/package"
-          else
-            python3 ci/build.py "$CANDIDATE" "$RUNNER_TEMP/package"
-          fi
+          case "$(jq -r .headMode <<< "$CANDIDATE")" in
+            python-archive) python3 ci/build-serena.py "$CANDIDATE" "$RUNNER_TEMP/package" ;;
+            nix-bundle) python3 ci/build-nix-bundle.py "$CANDIDATE" "$RUNNER_TEMP/package" ;;
+            *) python3 ci/build.py "$CANDIDATE" "$RUNNER_TEMP/package" ;;
+          esac
       - uses: actions/upload-artifact@v7
         with:
           name: package-${{ matrix.candidate.name }}

@@ -37,6 +37,11 @@
       "--open-web-dashboard=false"
     ]
   },
+  "sshub": {
+    "repo": "Petyok/SSHub",
+    "head": "nix-bundle",
+    "mainProgram": "sshub"
+  },
   "codebase-memory-mcp": {
     "repo": "DeusData/codebase-memory-mcp",
     "asset": "^codebase-memory-mcp-linux-amd64-portable[.]tar[.]gz$",

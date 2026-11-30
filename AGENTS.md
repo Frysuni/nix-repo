@@ -33,6 +33,8 @@
 
 Serena использует отдельный [`install.nix`](packages/serena/install.nix). [`ci/build-serena.py`](ci/build-serena.py) и [`packages/serena/bundle.sh`](packages/serena/bundle.sh) собирают runtime по upstream `uv.lock`. Держи `archive.python` согласованным с ABI в архиве. Текущие архивы используют `python314`, для старых записей без поля сохранён `python311`.
 
+SSHub использует `head: nix-bundle` и выбирает HEAD основной ветки. [`packages/sshub/flake.nix`](packages/sshub/flake.nix) переиспользует закреплённый upstream flake и создаёт переносимый архив из его пакета. Береги upstream pin Nixpkgs для совпадения с `sshub.cachix.org`. Кэш подключается в CI сборки SSHub. [`packages/sshub/package.nix`](packages/sshub/package.nix) ставит готовый бинарник, man-страницу, ярлык и иконку, привязывает библиотеки и сохраняет обёртку OpenSSH.
+
 ## Как версия доходит до пользователей
 
 1. **`discover`**. [`ci/update.py`](ci/update.py) каждые 30 минут опрашивает GitHub с ETag и фиксирует SHA кандидата. При отставании релиза до пяти коммитов включительно используется готовый asset по регулярному выражению. Когда сопоставимый HEAD дальше пяти коммитов или нет релиза либо правила `asset`, используется HEAD при заданном `head`. Совпадение asset должно быть единственным. Proton stable и nightly следуют своим каналам релизов. Обычный запуск объединяет частые обновления HEAD и повторы в двухчасовом окне и защищает от отката уже опубликованного HEAD.

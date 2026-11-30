@@ -176,10 +176,14 @@ def plan(site, selected, force):
             directory = spec.get("directory", name)
             recipe = run("git", "ls-tree", "-r", "HEAD", f"packages/{directory}")
             recipe = "\n".join(line for line in recipe.splitlines() if not line.endswith("/source.json"))
+            builder = {
+                "python-archive": "ci/build-serena.py",
+                "nix-bundle": "ci/build-nix-bundle.py",
+            }.get(spec.get("head"), "ci/build.py")
             # Pin the immutable upstream source and the recipe as separate inputs.
             identity = {
                 "source": source, "recipe": recipe,
-                **({"builder": run("git", "hash-object", "ci/build-serena.py" if spec.get("head") == "python-archive" else "ci/build.py")}
+                **({"builder": run("git", "hash-object", builder)}
                    if spec.get("mirror", True) else {"mirror": False}),
                 **({"appimageBuilder": run("git", "hash-object", "ci/build-codex-appimage.sh")}
                    if source["kind"] == "head" and spec.get("head") == "appimage" else {}),
