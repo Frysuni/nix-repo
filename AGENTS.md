@@ -31,6 +31,8 @@
 
 У Apple Emoji `mirror: false`. CI пропускает сборку и записывает URL релиза upstream и SHA-256 в каталог после проверки установки через `fc-scan`. Записи типа `font` предоставляют пакет с файлом шрифта. Настройки Fontconfig задаёт пользователь.
 
+Vicinae использует готовый Linux-архив. [`packages/vicinae/native.nix`](packages/vicinae/native.nix) привязывает библиотеки и оборачивает только `vicinae-server` для Qt. Сам `bin/vicinae` остаётся нативным клиентом для быстрых команд и биндов. Старые записи с AppImage продолжают устанавливаться через прежний рецепт.
+
 Serena использует отдельный [`install.nix`](packages/serena/install.nix). [`ci/build-serena.py`](ci/build-serena.py) и [`packages/serena/bundle.sh`](packages/serena/bundle.sh) собирают runtime по upstream `uv.lock`. Держи `archive.python` согласованным с ABI в архиве. Текущие архивы используют `python314`, для старых записей без поля сохранён `python311`.
 
 SSHub использует `head: nix-bundle` и выбирает HEAD основной ветки. [`packages/sshub/flake.nix`](packages/sshub/flake.nix) переиспользует закреплённый upstream flake и создаёт переносимый архив из его пакета. Береги upstream pin Nixpkgs для совпадения с `sshub.cachix.org`. Кэш подключается в CI сборки SSHub. [`packages/sshub/package.nix`](packages/sshub/package.nix) ставит готовый бинарник, man-страницу, ярлык и иконку, привязывает библиотеки и сохраняет обёртку OpenSSH.

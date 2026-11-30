@@ -93,7 +93,7 @@ fonts.packages = [ inputs.nix-repo.packages.${pkgs.stdenv.hostPlatform.system}.a
 | OnlineFix Linux Launcher | Официальный `OFMELauncher.jar` и закреплённый Liberica Full JRE 8 с JavaFX из AUR-метаданных. Обёртка запускает Java через `steam-run`. Источник обновлений — релизы, поскольку upstream описывает ручную сборку в DevelNext. |
 | FAF Client | Готовый `faf_unix_*.tar.gz`, wrapper из nix-gaming и OpenJDK. Для HEAD CI использует upstream Gradle и его кэш. Пакет включает desktop entry и `faf-client-setup`. Модуль Home Manager подключает запуск игры через UMU. |
 | Proton-CachyOS | Готовый x86_64 архив upstream для Steam Linux Runtime. Stable и nightly имеют свои атрибуты. Оба предоставляют `steamcompattool` без изменений в самом Proton. |
-| Vicinae | Официальный x86_64 AppImage. Обёртка добавляет desktop-файлы, иконку и браузерный native-messaging helper. Обновляется по стабильным релизам. |
+| Vicinae | Официальный Linux x86_64 архив со стабильного релиза. Нативный CLI обращается к серверу напрямую. Пакет привязывает Qt и системные библиотеки, устанавливает темы, ярлыки, иконку и браузерный native-messaging helper. |
 
 ## Как работает публикация
 

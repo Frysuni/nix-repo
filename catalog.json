@@ -8,7 +8,7 @@
   },
   "vicinae": {
     "repo": "vicinaehq/vicinae",
-    "asset": "^Vicinae-x86_64[.]AppImage$",
+    "asset": "^vicinae-linux-x86_64-v.*[.]tar[.]gz$",
     "mainProgram": "vicinae",
     "integration": "vicinae",
     "args": ["version"]
