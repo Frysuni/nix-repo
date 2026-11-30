@@ -389,11 +389,26 @@
       }
     },
     "repos/ZzEdovec/onlinefix-linux": {
-      "etag": "\"59645491455011c80f23146403d56da8158582e7ca3d7b9c9c132fcfd7544ba9\"",
+      "etag": "\"d08415fdd3562353b739304b680c12a91b1a3700b829f0e64a05328e9eba3988\"",
       "result": "main"
     },
+    "repos/ZzEdovec/onlinefix-linux/commits/main": {
+      "etag": "\"9125a0186cc6276611fcdaea3fe9baa4bd33cfe26995566f596a1a873ddcaaf6\"",
+      "result": "86528986f71c3da0972a670c08feb0bb70a3dbe2"
+    },
+    "repos/ZzEdovec/onlinefix-linux/commits/v2.7.1": {
+      "etag": "\"9125a0186cc6276611fcdaea3fe9baa4bd33cfe26995566f596a1a873ddcaaf6\"",
+      "result": "86528986f71c3da0972a670c08feb0bb70a3dbe2"
+    },
+    "repos/ZzEdovec/onlinefix-linux/compare/86528986f71c3da0972a670c08feb0bb70a3dbe2...86528986f71c3da0972a670c08feb0bb70a3dbe2?per_page=1": {
+      "etag": "\"47c1c93c07f6e41098468cada251dad1bdeb91956ae66dfe960d13ac757bdd83\"",
+      "result": [
+        0,
+        0
+      ]
+    },
     "repos/ZzEdovec/onlinefix-linux/releases/latest": {
-      "etag": "\"6df48288c1f9b757a82deba429cb5a06901bee938ffc9e711ecda2549b60ea33\"",
+      "etag": "\"37d835a6278eba52734b2d33d2452a98be8c48065d391087c2b042a20ccbf449\"",
       "result": {
         "assets": [
           {
@@ -612,21 +627,6 @@
     "repos/vicinaehq/vicinae": {
       "etag": "\"cf1b78398ab3f914b62f386e80c50cc1cfb726067bbd637b8b5b85a0fd359ff9\"",
       "result": "main"
-    },
-    "repos/vicinaehq/vicinae/commits/main": {
-      "etag": "\"2436d00843ccfac11079a918abbd7206bbb229a6691f2a1b39207457891d67ef\"",
-      "result": "40888d7f1d6d86d4eed9359105dc1d788990faa9"
-    },
-    "repos/vicinaehq/vicinae/commits/v0.30.1": {
-      "etag": "\"70d6b13cceeb54259d013699d8718c2c8939f49bbeb383cf584ef6ecb744c71d\"",
-      "result": "23fec1e1da14c422fba01db5c286589b6e946d06"
-    },
-    "repos/vicinaehq/vicinae/compare/23fec1e1da14c422fba01db5c286589b6e946d06...40888d7f1d6d86d4eed9359105dc1d788990faa9?per_page=1": {
-      "etag": "\"7bce4ce5a502ee7924a696fccfb7d35fe51cad82f9c2e0a7a282a15ae36641cb\"",
-      "result": [
-        35,
-        0
-      ]
     },
     "repos/vicinaehq/vicinae/releases/latest": {
       "etag": "\"14705e51106b024f8884519116a1e911336a01ab196c1f95e9dd46bfdd18aef3\"",
@@ -847,18 +847,18 @@
       }
     },
     "onlinefix-linux-launcher": {
-      "attemptedAt": "2026-11-30T01:18:13+00:00",
-      "checkedAt": "2026-11-30T01:18:13+00:00",
-      "fingerprint": "8caa968e9529839f71e2",
-      "lastBuildAt": "2026-11-30T01:18:13+00:00",
+      "attemptedAt": "2026-11-30T03:54:06+00:00",
+      "checkedAt": "2026-11-30T03:54:06+00:00",
+      "fingerprint": "cbee0410128936521bc4",
+      "lastBuildAt": "2026-11-30T03:54:06+00:00",
       "message": "",
       "published": {
-        "publishedAt": "2026-11-30T01:21:31+00:00",
-        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/onlinefix-linux-launcher-2.7.1-8caa968e9529839f71e2",
+        "publishedAt": "2026-11-30T03:19:08+00:00",
+        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/onlinefix-linux-launcher-2.7.1-725791ba13d492fb2d9a-9cae4f2cc066",
         "version": "2.7.1"
       },
-      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46334051330",
-      "status": "distributing",
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46349882368",
+      "status": "building",
       "upstream": {
         "ahead": 0,
         "branch": "main",
