@@ -610,26 +610,26 @@
       }
     },
     "repos/samuelngs/apple-emoji-ttf": {
-      "etag": "\"c70946eff963e2b575f2a81724b36428ea5f90a17151e58c08c613032466dcb2\"",
+      "etag": "\"720d49efd4479c3e1ffb1b045e189676dde5d563e04e053d93aee6fd7255e9d4\"",
       "result": "v2"
     },
     "repos/samuelngs/apple-emoji-ttf/commits/macos-26-20260722-484daf4e": {
-      "etag": "\"8e02ac3ff4a3b95806d9664ff0afa11501a53f1ce663b1e83d46e431eec64c24\"",
+      "etag": "\"707313ccf1fd4f32a2680d78ed28a87a2de1fe661a0d6e2878f9288f95eda780\"",
       "result": "484daf4e13942437e083d881cae39fbc92d837e1"
     },
     "repos/samuelngs/apple-emoji-ttf/commits/v2": {
-      "etag": "\"8e02ac3ff4a3b95806d9664ff0afa11501a53f1ce663b1e83d46e431eec64c24\"",
+      "etag": "\"707313ccf1fd4f32a2680d78ed28a87a2de1fe661a0d6e2878f9288f95eda780\"",
       "result": "484daf4e13942437e083d881cae39fbc92d837e1"
     },
     "repos/samuelngs/apple-emoji-ttf/compare/484daf4e13942437e083d881cae39fbc92d837e1...484daf4e13942437e083d881cae39fbc92d837e1?per_page=1": {
-      "etag": "\"4aeff2515ad9432dd00464e118cd37d345cc01ebd2c1fb60c3e76dec3ad64720\"",
+      "etag": "\"11d351e5a7ff6c88c4131d8e44d17a57be7dc83845094b9f53211c0103a02f5a\"",
       "result": [
         0,
         0
       ]
     },
     "repos/samuelngs/apple-emoji-ttf/releases/latest": {
-      "etag": "\"4113c47ff36327878cb5ba6befa0b4fc2fae10505cdf1725eb46e5f8174270bf\"",
+      "etag": "\"5de337d18121bf2ace2ad12e22f5254fc7dbfe4fec5590762f6b56d00456619f\"",
       "result": {
         "assets": [
           {
@@ -801,18 +801,18 @@
   },
   "packages": {
     "apple-emoji": {
-      "attemptedAt": "2026-11-30T04:33:57+00:00",
-      "checkedAt": "2026-11-30T04:33:57+00:00",
+      "attemptedAt": "2026-11-30T04:36:09+00:00",
+      "checkedAt": "2026-11-30T04:36:09+00:00",
       "fingerprint": "1cabc4e62baef848bfd3",
-      "lastBuildAt": "2026-11-30T04:33:57+00:00",
+      "lastBuildAt": "2026-11-30T04:36:09+00:00",
       "message": "",
       "published": {
         "publishedAt": "2026-11-30T04:34:11+00:00",
         "releaseUrl": "https://github.com/samuelngs/apple-emoji-ttf/releases/tag/macos-26-20260722-484daf4e",
         "version": "macos-26-20260722-484daf4e"
       },
-      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46354046880",
-      "status": "distributing",
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46354274749",
+      "status": "building",
       "upstream": {
         "ahead": 0,
         "branch": "v2",
