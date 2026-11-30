@@ -13,6 +13,7 @@
  | `faf-client-bin` | [![Published](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrysuni%2Fnix-repo%2Fgh-pages%2Fbadges%2Ffaf-client-bin.json)](https://frysuni.github.io/nix-repo/) | [![Upstream](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrysuni%2Fnix-repo%2Fgh-pages%2Fbadges%2Ffaf-client-bin-upstream.json)](https://github.com/FAForever/downlords-faf-client) |
  | `proton-cachyos` | [![Published](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrysuni%2Fnix-repo%2Fgh-pages%2Fbadges%2Fproton-cachyos.json)](https://frysuni.github.io/nix-repo/) | [![Upstream](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrysuni%2Fnix-repo%2Fgh-pages%2Fbadges%2Fproton-cachyos-upstream.json)](https://github.com/CachyOS/proton-cachyos) |
  | `proton-cachyos-nightly` | [![Published](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrysuni%2Fnix-repo%2Fgh-pages%2Fbadges%2Fproton-cachyos-nightly.json)](https://frysuni.github.io/nix-repo/) | [![Upstream](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrysuni%2Fnix-repo%2Fgh-pages%2Fbadges%2Fproton-cachyos-nightly-upstream.json)](https://github.com/CachyOS/proton-cachyos) |
+ | `vicinae` | [![Published](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrysuni%2Fnix-repo%2Fgh-pages%2Fbadges%2Fvicinae.json)](https://frysuni.github.io/nix-repo/) | [![Upstream](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrysuni%2Fnix-repo%2Fgh-pages%2Fbadges%2Fvicinae-upstream.json)](https://github.com/vicinaehq/vicinae) |
 
 `distributing` означает, что опубликованная версия установилась через клиентский flake из публичного кэша на новом раннере. `building` и `error` описывают нового кандидата. Прошлая рабочая версия остаётся доступна. Время в бейджах указано в UTC.
 
@@ -64,6 +65,8 @@ inputs.nix-repo.url = "github:Frysuni/nix-repo";
 
 Доступны также отдельные модули `nixosModules.<пакет>` и `homeModules.<пакет>`. Пакет Proton можно напрямую передать в `programs.steam.extraCompatPackages`. Модуль Home Manager кладёт ссылку на выход `steamcompattool` в `$XDG_DATA_HOME/Steam/compatibilitytools.d`. Для обновления input выполните `nix flake update nix-repo`.
 
+Для Vicinae импортируйте `inputs.nix-repo.homeModules.vicinae` и включите `programs.nix-repo.vicinae.enable`. Модуль подключает `programs.vicinae` с готовым пакетом, пользовательским systemd-сервисом и штатным хуком обновления списка приложений после установки профиля.
+
 ## Что скачивается
 
 | Пакет | Источник и упаковка |
@@ -76,6 +79,7 @@ inputs.nix-repo.url = "github:Frysuni/nix-repo";
 | OnlineFix Linux Launcher | Официальный `OFMELauncher.jar` и закреплённый Liberica Full JRE 8 с JavaFX из AUR-метаданных. Обёртка запускает Java через `steam-run`. Источник обновлений — релизы, поскольку upstream описывает ручную сборку в DevelNext. |
 | FAF Client | Готовый `faf_unix_*.tar.gz`, wrapper из nix-gaming и OpenJDK. Для HEAD CI использует upstream Gradle и его кэш. Пакет включает desktop entry и `faf-client-setup`. Пути к игре, Wine prefix и Proton задаются в настройках FAF. |
 | Proton-CachyOS | Готовый x86_64 архив upstream для Steam Linux Runtime. Stable и nightly имеют свои атрибуты. Оба предоставляют `steamcompattool` без изменений в самом Proton. |
+| Vicinae | Официальный x86_64 AppImage. Обёртка добавляет desktop-файлы, иконку и браузерный native-messaging helper. Обновляется по стабильным релизам. |
 
 ## Как работает публикация
 

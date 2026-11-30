@@ -68,6 +68,14 @@
                     extraCompatPackages = [ cfg.package ];
                   };
                 }
+            else if home && integration == "vicinae" then
+              {
+                programs.vicinae = {
+                  enable = true;
+                  package = cfg.package;
+                  systemd.enable = lib.mkDefault true;
+                };
+              }
             else if home then
               {
                 home.packages = [ cfg.package ];

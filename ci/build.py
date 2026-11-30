@@ -68,7 +68,7 @@ def smoke(candidate, outputs, *, stderr=None):
                             server.kill()
                             server.wait()
         else:
-            subprocess.run([command, "--version"], check=True, timeout=30, env=env, stderr=stderr)
+            subprocess.run([command, *candidate.get("args", ["--version"])], check=True, timeout=30, env=env, stderr=stderr)
 
 
 def prefetch(url, *, unpack=False, expected=None):

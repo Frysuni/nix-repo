@@ -1,4 +1,11 @@
 {
+  "vicinae": {
+    "repo": "vicinaehq/vicinae",
+    "asset": "^Vicinae-x86_64[.]AppImage$",
+    "mainProgram": "vicinae",
+    "integration": "vicinae",
+    "args": ["version"]
+  },
   "codex-chatgpt-web": {
     "repo": "miuuyy/codex-chatgpt-web",
     "asset": "^codex-web-gpt-.*-linux-x64[.]AppImage$",
