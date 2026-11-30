@@ -14,7 +14,7 @@
  | `proton-cachyos` | [![Published](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrysuni%2Fnix-repo%2Fgh-pages%2Fbadges%2Fproton-cachyos.json)](https://frysuni.github.io/nix-repo/) | [![Upstream](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrysuni%2Fnix-repo%2Fgh-pages%2Fbadges%2Fproton-cachyos-upstream.json)](https://github.com/CachyOS/proton-cachyos) |
  | `proton-cachyos-nightly` | [![Published](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrysuni%2Fnix-repo%2Fgh-pages%2Fbadges%2Fproton-cachyos-nightly.json)](https://frysuni.github.io/nix-repo/) | [![Upstream](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrysuni%2Fnix-repo%2Fgh-pages%2Fbadges%2Fproton-cachyos-nightly-upstream.json)](https://github.com/CachyOS/proton-cachyos) |
 
-`distributing` означает, что опубликованная версия скачалась из публичного кэша в чистый Nix store. `building` и `error` описывают нового кандидата. Прошлая рабочая версия остаётся доступна. Время в бейджах указано в UTC.
+`distributing` означает, что опубликованная версия установилась через клиентский flake из публичного кэша на новом раннере. `building` и `error` описывают нового кандидата. Прошлая рабочая версия остаётся доступна. Время в бейджах указано в UTC.
 
 ## Установка
 

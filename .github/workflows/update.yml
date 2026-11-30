@@ -170,9 +170,15 @@ jobs:
       - uses: actions/download-artifact@v8
         with:
           name: staged
+      - name: Read the public cache key
+        id: cache
+        run: printf 'key=%s\n' "$(cat cache.pub)" >> "$GITHUB_OUTPUT"
       - uses: cachix/install-nix-action@v31
         with:
           install_url: https://releases.nixos.org/nix/nix-2.35.6/install
+          extra_nix_config: |
+            extra-experimental-features = fetch-closure
+            extra-trusted-public-keys = ${{ steps.cache.outputs.key }}
       - name: Restore published closures and update the catalog
         run: |
           python3 ci/publish.py promote "$SITE" staged.json

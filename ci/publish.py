@@ -11,7 +11,6 @@ import time
 from update import CATALOG, NOW, PUBLISHED, public_status, read, run, write
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "Frysuni/nix-repo")
-CACHE = "https://frysuni.github.io/nix-repo/cache"
 
 
 def commit(*files, message, repo=Path("."), destination):
@@ -138,28 +137,35 @@ def promote(site, staged_path):
     state = read(site / ".state.json", {"packages": {}, "http": {}})
     published = read(PUBLISHED, {})
     published = {name: entry for name, entry in published.items() if name in CATALOG}
-    key = Path("cache.pub").read_text().strip()
-    config = [
-        "--extra-trusted-public-keys", key,
-        "--option", "narinfo-cache-negative-ttl", "0",
-    ]
-    with tempfile.TemporaryDirectory() as store:
-        for entry in read(staged_path, []):
-            name = entry["name"]
-            row = state["packages"][name]
-            verify = ["nix", "copy", "--store", f"local?root={store}", "--from", CACHE, *config, *entry["outputs"].values()]
-            # A publication is selectable only after the public cache restores every output.
-            restored = subprocess.run(verify).returncode == 0
-            if not restored:
-                time.sleep(15)
-                restored = subprocess.run(verify).returncode == 0
-            if not restored:
-                row.update(status="error", message="Public cache restore failed")
-                continue
-            published[name] = {key: value for key, value in entry.items() if key != "name"}
-            row.update(status="distributing", message="", published={
-                key: entry[key] for key in ("version", "publishedAt", "releaseUrl")
-            })
+    for entry in read(staged_path, []):
+        name = entry["name"]
+        row = state["packages"][name]
+        candidate = {key: value for key, value in entry.items() if key != "name"}
+        write(PUBLISHED, {**published, name: candidate})
+        verify = [
+            "nix", "build", f".#{name}^*", "--no-link", "--json", "--no-update-lock-file",
+            "--option", "narinfo-cache-negative-ttl", "0",
+        ]
+        # Exercise the public consumer flake on a new runner before promoting the catalog entry.
+        result = subprocess.run(verify, text=True, stdout=subprocess.PIPE)
+        if result.returncode:
+            time.sleep(15)
+            result = subprocess.run(verify, text=True, stdout=subprocess.PIPE)
+        if result.returncode:
+            row.update(status="error", message="Public flake could not restore the package")
+            continue
+        outputs = json.loads(result.stdout)[0]["outputs"]
+        if outputs.keys() != entry["outputs"].keys() or any(
+            not Path(path).is_symlink() or os.readlink(path) != entry["outputs"][output]
+            for output, path in outputs.items()
+        ):
+            row.update(status="error", message="Public flake returned unexpected outputs")
+            continue
+        published[name] = candidate
+        row.update(status="distributing", message="", published={
+            key: entry[key] for key in ("version", "publishedAt", "releaseUrl")
+        })
+        print(f"Verified {name}: {outputs}", flush=True)
     write(PUBLISHED, published)
     commit(PUBLISHED, message="Publish verified packages", destination="main")
     public_status(site, state)
