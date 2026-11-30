@@ -1,6 +1,6 @@
 {
-  "color": "lightgrey",
-  "label": "verifying",
+  "color": "critical",
+  "label": "error",
   "message": "\u2014 \u00b7 pending",
   "schemaVersion": 1
 }
