@@ -15,13 +15,13 @@
   "codebase-memory-mcp": {
     "archive": {
       "hash": "sha256-acH27F0dpPmmhPpsUYSUrl+VkcZUs5JD5kY4g2MF8V8=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/codebase-memory-mcp-unstable-d5e39e5a4838-38844b6c419788a23649-69c1f6ec5d1d/codebase-memory-mcp-linux-x64.tar.gz"
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/codebase-memory-mcp-unstable-d5e39e5a4838-d6285658e21d3e654530-69c1f6ec5d1d/codebase-memory-mcp-linux-x64.tar.gz"
     },
-    "fingerprint": "38844b6c419788a23649",
+    "fingerprint": "d6285658e21d3e654530",
     "kind": "head",
     "mainProgram": "codebase-memory-mcp",
-    "publishedAt": "2026-11-30T03:00:03+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-d5e39e5a4838-38844b6c419788a23649-69c1f6ec5d1d",
+    "publishedAt": "2026-11-30T08:12:50+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-d5e39e5a4838-d6285658e21d3e654530-69c1f6ec5d1d",
     "repo": "DeusData/codebase-memory-mcp",
     "sha": "d5e39e5a4838bbc6988dae487dbdb75fa914b64f",
     "version": "unstable-d5e39e5a4838"
@@ -29,13 +29,13 @@
   "codex-chatgpt-web": {
     "archive": {
       "hash": "sha256-ttVjoD5NnfgA+SgO1TDh1O8FPl9fRzriLWFWPYFUTQM=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/codex-chatgpt-web-6.2.0-3273ab99fc2082be3606-b6d563a03e4d/codex-web-gpt-6.2.0-linux-x64.AppImage"
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/codex-chatgpt-web-6.2.0-87fc3f2828503c8c3008-b6d563a03e4d/codex-web-gpt-6.2.0-linux-x64.AppImage"
     },
-    "fingerprint": "3273ab99fc2082be3606",
+    "fingerprint": "87fc3f2828503c8c3008",
     "kind": "release",
     "mainProgram": "codex-web-gpt",
-    "publishedAt": "2026-11-30T03:17:11+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codex-chatgpt-web-6.2.0-3273ab99fc2082be3606-b6d563a03e4d",
+    "publishedAt": "2026-11-30T08:12:50+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codex-chatgpt-web-6.2.0-87fc3f2828503c8c3008-b6d563a03e4d",
     "repo": "miuuyy/codex-chatgpt-web",
     "sha": "fc701f6fbcff9fb65f679445389aca0c60410271",
     "version": "6.2.0"
@@ -43,13 +43,13 @@
   "codex-switch": {
     "archive": {
       "hash": "sha256-WRpFM2bDIvJ6vVHsb1S0IkzSBR6rgyWAfMmbhwwmJe0=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/codex-switch-20261001.5.0-ffbbd4ca6b2ec7d2672a-591a453366c3/cs-linux-amd64.tar.gz"
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/codex-switch-20261001.5.0-9a90cdacf16502771d36-591a453366c3/cs-linux-amd64.tar.gz"
     },
-    "fingerprint": "ffbbd4ca6b2ec7d2672a",
+    "fingerprint": "9a90cdacf16502771d36",
     "kind": "release",
     "mainProgram": "codex-switch",
-    "publishedAt": "2026-11-30T03:00:03+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codex-switch-20261001.5.0-ffbbd4ca6b2ec7d2672a-591a453366c3",
+    "publishedAt": "2026-11-30T08:12:50+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codex-switch-20261001.5.0-9a90cdacf16502771d36-591a453366c3",
     "repo": "xjoker/codex-switch",
     "sha": "629d3b6c26036d1bd46898591a1a5e64544bc045",
     "version": "20261001.5.0"
@@ -85,40 +85,40 @@
   "proton-cachyos": {
     "archive": {
       "hash": "sha256-NeFuq2NnJOPteqji28M+uOEC4MY7vCi1o5r1RMddW9M=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/proton-cachyos-cachyos-11.0-20261015-slr-e75df60b0b250c7d22e2-35e16eab6367/proton-cachyos-11.0-20261015-slr-x86_64.tar.xz"
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/proton-cachyos-cachyos-11.0-20261015-slr-d7c4e26e94869da2e48c-35e16eab6367/proton-cachyos-11.0-20261015-slr-x86_64.tar.xz"
     },
-    "fingerprint": "e75df60b0b250c7d22e2",
+    "fingerprint": "d7c4e26e94869da2e48c",
     "kind": "release",
-    "publishedAt": "2026-11-30T03:00:03+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-cachyos-11.0-20261015-slr-e75df60b0b250c7d22e2-35e16eab6367",
+    "publishedAt": "2026-11-30T08:12:50+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-cachyos-11.0-20261015-slr-d7c4e26e94869da2e48c-35e16eab6367",
     "repo": "CachyOS/proton-cachyos",
     "sha": "26827b131c93a1ef9e29f27e0260f1051fccbff5",
     "version": "cachyos-11.0-20261015-slr"
   },
   "proton-cachyos-nightly": {
     "archive": {
-      "hash": "sha256-r4jYcAScElOEMjk/wYeMPU+yE6RbFy6cKEPy44OXLJE=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/proton-cachyos-nightly-proton-11.0-1-nightly-1b14ab17ebf6621df502-af88d870049c/proton-proton-11.0-1-beta1-378-g1f529faf-x86_64.tar.xz"
+      "hash": "sha256-J5wydJRk8qlfPzwJtcacOnAm6/jn4lHEpWKPFPCf/b8=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/proton-cachyos-nightly-cachyos-11.0-20261129-nightly-da6df6eaa4d62a144857-279c32749464/proton-cachyos-11.0-20261129-base-232-g7aefaa7f-x86_64.tar.xz"
     },
-    "fingerprint": "1b14ab17ebf6621df502",
+    "fingerprint": "da6df6eaa4d62a144857",
     "kind": "release",
-    "publishedAt": "2026-11-30T03:00:03+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-proton-11.0-1-nightly-1b14ab17ebf6621df502-af88d870049c",
+    "publishedAt": "2026-11-30T08:12:50+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261129-nightly-da6df6eaa4d62a144857-279c32749464",
     "repo": "CachyOS/proton-cachyos",
-    "sha": "1f529faf1c5065afaee1864f2089cbdf11b4920b",
-    "version": "proton-11.0-1-nightly"
+    "sha": "7aefaa7f55cf1c34667c014cbd25885a0ea607a4",
+    "version": "cachyos-11.0-20261129-nightly"
   },
   "serena": {
     "archive": {
-      "hash": "sha256-o5fX8kzhZrrO3Lh5795lGcfRkT9V2WOZ8MKxWnofsBQ=",
+      "hash": "sha256-9n7jeM9Waj4GQL82TpXCPdpSfpabErLyyK7M6H7/ulY=",
       "python": "python314",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-e33407eb02f9bb67dcaa-a397d7f24ce1/serena-runtime.tar.gz"
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-7c315f3f801a83f356d5-f67ee378cf56/serena-runtime.tar.gz"
     },
-    "fingerprint": "e33407eb02f9bb67dcaa",
+    "fingerprint": "7c315f3f801a83f356d5",
     "kind": "head",
     "mainProgram": "serena",
-    "publishedAt": "2026-11-30T03:00:03+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/serena-unstable-46f5dca7a084-e33407eb02f9bb67dcaa-a397d7f24ce1",
+    "publishedAt": "2026-11-30T08:12:50+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/serena-unstable-46f5dca7a084-7c315f3f801a83f356d5-f67ee378cf56",
     "repo": "oraios/serena",
     "sha": "46f5dca7a0847be965bee988b4efa3ca14cedb3b",
     "version": "unstable-46f5dca7a084"
@@ -140,13 +140,13 @@
   "strata": {
     "archive": {
       "hash": "sha256-OpVZKS/FzR4AOMV+7mUmke37o1Cb2sXqVUJNkbv5rfQ=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/strata-1.2.2-483b3b181b8a73d63c6f-3a9559292fc5/strata-1.2.2-x86_64-unknown-linux-gnu.tar.gz"
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/strata-1.2.2-9ac8a7d84f7c9e517f09-3a9559292fc5/strata-1.2.2-x86_64-unknown-linux-gnu.tar.gz"
     },
-    "fingerprint": "483b3b181b8a73d63c6f",
+    "fingerprint": "9ac8a7d84f7c9e517f09",
     "kind": "release",
     "mainProgram": "strata",
-    "publishedAt": "2026-11-30T03:05:13+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-1.2.2-483b3b181b8a73d63c6f-3a9559292fc5",
+    "publishedAt": "2026-11-30T08:12:50+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-1.2.2-9ac8a7d84f7c9e517f09-3a9559292fc5",
     "repo": "lgse/strata",
     "sha": "ed544cf3bbb3968299ed8223148a65823739d48f",
     "version": "1.2.2"
