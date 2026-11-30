@@ -24,7 +24,9 @@
 inputs.nix-repo.url = "github:Frysuni/nix-repo";
 ```
 
-На NixOS сначала добавьте `inputs.nix-repo.nixosModules.cache` в список модулей и активируйте конфигурацию. Модуль включает `fetch-closure` и добавляет публичный ключ нашего кэша. При standalone Home Manager внесите эти параметры в конфигурацию Nix на хосте. Ключ лежит в [cache.pub](cache.pub).
+Serena можно подключить сразу через `packages`, `nixosModules.serena` или `homeModules.serena`. Flake скачивает её готовый архив по SHA-256.
+
+Для остальных пакетов на NixOS сначала добавьте `inputs.nix-repo.nixosModules.cache` в список модулей и активируйте конфигурацию. Модуль включает `fetch-closure` и добавляет публичный ключ нашего кэша. При standalone Home Manager внесите эти параметры в конфигурацию Nix на хосте. Ключ лежит в [cache.pub](cache.pub).
 
 ```ini
 extra-experimental-features = fetch-closure
@@ -77,7 +79,7 @@ extra-trusted-public-keys = <строка из cache.pub>
 | --- | --- |
 | Codex ChatGPT Web | Официальный Linux AppImage или AppImage из upstream-сборки HEAD. CI извлекает его, патчит интерпретатор Bun и пересчитывает манифест runtime. В пакет входят команда `codex-web-gpt`, desktop entry и иконка. |
 | Strata | Официальный tarball с готовым ELF или сборка по upstream flake. Nix-обёртка подключает GTK и GStreamer. Системный модуль включает GVfs по умолчанию. |
-| Serena | Опубликованный upstream flake на закреплённом HEAD с Python-зависимостями из его lock. В Home Manager регистрируется команда `serena start-mcp-server` с контекстом Codex. |
+| Serena | Готовый архив из нашего GitHub Release с Serena и зависимостями из upstream `uv.lock`. Python 3.11, PyGObject и GTK приходят из Nixpkgs. В Home Manager команда `serena start-mcp-server` регистрируется с контекстом Codex. |
 | Codebase Memory MCP | Закреплённый HEAD, собранный через upstream `scripts/build.sh`, или официальный portable tarball при выборе релиза. Home Manager регистрирует MCP по stdio. Для Codex с Home Manager включите `programs.codex.enableMcpIntegration`. |
 | Codex Switch | Официальный `cs-linux-amd64.tar.gz` или сборка Cargo по HEAD. В архиве пакета остаются executable и лицензии. Рецепт находится здесь, upstream для обновлений — `xjoker/codex-switch`. |
 | OnlineFix Linux Launcher | Официальный `OFMELauncher.jar` и закреплённый Liberica Full JRE 8 с JavaFX из AUR-метаданных. Обёртка запускает Java через `steam-run`. Источник обновлений — релизы, поскольку upstream описывает ручную сборку в DevelNext. |
@@ -90,6 +92,8 @@ Actions каждые 30 минут проверяет релизы и ветки
 
 Рецепты используют `cache.nixos.org` и, при наличии подходящих путей, `nix-gaming.cachix.org`. Actions проверяет CLI и MCP-ответы либо структуру выходов для графических приложений и Proton. Временные Actions-артефакты удаляются после успешной публикации. Готовые NAR с отсутствующими в официальном кэше путями публикуются в GitHub Releases. Индекс `.narinfo` в GitHub Pages подписан ключом репозитория или официальным ключом NixOS. После скачивания всех выходов из публичного кэша workflow обновляет `published.json`.
 
-Корневой flake использует `fetchClosure` для получения конкретного готового замыкания при вычислении. Локальная derivation связывает готовые выходы, включая отдельный выход Proton. Источники приложений и инструменты их сборки не требуются при установке. Теги и ссылки на соответствующие исходники доступны в описаниях Releases.
+Для Serena CI собирает переносимый архив и проверяет, что в нём нет путей из Nix store сборочной машины. Flake скачивает файл по `fetchurl` с SHA-256 и создаёт обёртки для Python из Nixpkgs. Проверка публикации Serena запускается без `fetch-closure` и отдельного ключа.
+
+Для выпусков в формате NAR flake использует `fetchClosure` при вычислении, а локальная derivation связывает готовые выходы, включая отдельный выход Proton. Теги и ссылки на соответствующие исходники доступны в описаниях Releases.
 
 Для добавления пакета внесите запись в `catalog.json` и положите flake в `packages/<имя>`. CI передаёт ему зафиксированный `source.json`. `ci/update.py --self-test` проверяет правило выбора источника. Запуск [Update packages](https://github.com/Frysuni/nix-repo/actions/workflows/update.yml) вручную принимает имя одного пакета и флаг повтора.

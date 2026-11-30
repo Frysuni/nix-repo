@@ -83,10 +83,15 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y meson ninja-build pkg-config libglib2.0-dev libgdk-pixbuf-2.0-dev binutils
-      - name: Build and export runtime closure
+      - name: Build and export package
         env:
           CANDIDATE: ${{ toJSON(matrix.candidate) }}
-        run: python3 ci/build.py "$CANDIDATE" "$RUNNER_TEMP/package"
+        run: |
+          if [[ "$(jq -r .headMode <<< "$CANDIDATE")" == python-archive ]]; then
+            python3 ci/build-serena.py "$CANDIDATE" "$RUNNER_TEMP/package"
+          else
+            python3 ci/build.py "$CANDIDATE" "$RUNNER_TEMP/package"
+          fi
       - uses: actions/upload-artifact@v7
         with:
           name: package-${{ matrix.candidate.name }}
@@ -105,6 +110,7 @@ jobs:
       pages: read
     outputs:
       upload: ${{ steps.stage.outputs.upload }}
+      deploy-cache: ${{ steps.stage.outputs.deploy-cache }}
     steps:
       - uses: actions/checkout@v6
       - run: bash ci/site.sh checkout
@@ -120,7 +126,7 @@ jobs:
       - uses: cachix/install-nix-action@v31
         with:
           install_url: https://releases.nixos.org/nix/nix-2.35.6/install
-      - name: Sign and publish NARs
+      - name: Publish binary assets
         id: stage
         env:
           GH_TOKEN: ${{ github.token }}
@@ -130,6 +136,7 @@ jobs:
           bash ci/site.sh push 'Stage binary cache index'
           upload="$(jq -c 'length > 0' staged.json)"
           printf 'upload=%s\n' "$upload" >> "$GITHUB_OUTPUT"
+          printf 'deploy-cache=%s\n' "$(jq -c 'any(.[]; has("outputs"))' staged.json)" >> "$GITHUB_OUTPUT"
           test "$upload" == true
       - uses: actions/upload-artifact@v7
         if: steps.stage.outputs.upload == 'true'
@@ -138,13 +145,13 @@ jobs:
           path: staged.json
           retention-days: 1
       - uses: actions/upload-pages-artifact@v4
-        if: steps.stage.outputs.upload == 'true'
+        if: steps.stage.outputs.deploy-cache == 'true'
         with:
           path: ${{ env.SITE }}
 
   pages:
     needs: stage
-    if: needs.stage.outputs.upload == 'true'
+    if: needs.stage.outputs.deploy-cache == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:
@@ -159,7 +166,7 @@ jobs:
 
   promote:
     needs: [stage, pages]
-    if: needs.pages.result == 'success'
+    if: ${{ !cancelled() && needs.stage.result == 'success' && needs.stage.outputs.upload == 'true' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     permissions:
@@ -170,16 +177,19 @@ jobs:
       - uses: actions/download-artifact@v8
         with:
           name: staged
-      - name: Read the public cache key
+      - name: Configure the NAR cache for verification
+        if: needs.pages.result == 'success'
         id: cache
-        run: printf 'key=%s\n' "$(cat cache.pub)" >> "$GITHUB_OUTPUT"
+        run: |
+          printf '%s\n' 'settings<<EOF' 'extra-experimental-features = fetch-closure' \
+            "extra-trusted-public-keys = $(cat cache.pub)" 'EOF' >> "$GITHUB_OUTPUT"
       - uses: cachix/install-nix-action@v31
         with:
           install_url: https://releases.nixos.org/nix/nix-2.35.6/install
-          extra_nix_config: |
-            extra-experimental-features = fetch-closure
-            extra-trusted-public-keys = ${{ steps.cache.outputs.key }}
-      - name: Restore published closures and update the catalog
+          extra_nix_config: ${{ steps.cache.outputs.settings }}
+      - name: Install published packages and update the catalog
+        env:
+          CACHE_DEPLOYED: ${{ needs.pages.result == 'success' }}
         run: |
           python3 ci/publish.py promote "$SITE" staged.json
           bash ci/site.sh push 'Report public cache verification'

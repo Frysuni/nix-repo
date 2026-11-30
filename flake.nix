@@ -99,7 +99,16 @@
       modules = home: lib.mapAttrs (makeModule home) catalog;
     in
     {
-      packages.${system} = lib.mapAttrs unpack published;
+      packages.${system} = lib.mapAttrs (
+        name: entry:
+        if entry ? archive then
+          pkgs.callPackage (./packages + "/${name}/install.nix") {
+            inherit (entry) version;
+            src = pkgs.fetchurl { inherit (entry.archive) url hash; };
+          }
+        else
+          unpack name entry
+      ) published;
       apps.${system} = lib.mapAttrs (name: entry: {
         type = "app";
         program = lib.getExe self.packages.${system}.${name};

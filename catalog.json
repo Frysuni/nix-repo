@@ -13,7 +13,7 @@
   },
   "serena": {
     "repo": "oraios/serena",
-    "head": "upstream",
+    "head": "python-archive",
     "mainProgram": "serena",
     "integration": "mcp",
     "args": [

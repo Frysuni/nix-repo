@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 import argparse
+import base64
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -30,13 +32,20 @@ def stage_package(result, candidate, destination, key):
         raise ValueError(f"Unexpected candidate {name}")
     source = entry["source"]
     tag = f"{name}-{source['version']}-{entry['fingerprint']}"
+    archive = entry.get("archive")
+    if archive:
+        if Path(archive).name != archive:
+            raise ValueError(f"Unexpected archive filename {archive}")
+        with (result / archive).open("rb") as file:
+            digest = hashlib.file_digest(file, "sha256")
+        tag += f"-{digest.hexdigest()[:12]}"
     release_url = f"https://github.com/{REPO}/releases/tag/{tag}"
     asset_base = f"https://github.com/{REPO}/releases/download/{tag}/"
     cache = (result / "cache").resolve()
-    files = sorted((cache / "nar").glob("*.nar.*"))
+    files = [result / archive] if archive else sorted((cache / "nar").glob("*.nar.*"))
     assets = {asset.name: asset for asset in files}
     if any(asset.stat().st_size >= 2 * 1024**3 for asset in files):
-        raise ValueError("A NAR exceeds the GitHub Release asset limit")
+        raise ValueError("A file exceeds the GitHub Release asset limit")
 
     own = []
     for index in cache.glob("*.narinfo"):
@@ -97,7 +106,12 @@ def stage_package(result, candidate, destination, key):
         "sha": source["sha"],
         "kind": source["kind"],
         "fingerprint": entry["fingerprint"],
-        "outputs": entry["outputs"],
+        **({
+            "archive": {
+                "url": asset_base + archive,
+                "hash": "sha256-" + base64.b64encode(digest.digest()).decode(),
+            },
+        } if archive else {"outputs": entry["outputs"]}),
         "publishedAt": NOW.isoformat(),
         "releaseUrl": release_url if files else f"https://github.com/{entry['repo']}/tree/{source['sha']}",
         **({"mainProgram": entry["mainProgram"]} if "mainProgram" in entry else {}),
@@ -142,12 +156,17 @@ def promote(site, staged_path):
     for entry in read(staged_path, []):
         name = entry["name"]
         row = state["packages"][name]
+        if "archive" not in entry and os.environ.get("CACHE_DEPLOYED") != "true":
+            row.update(status="error", message="Public cache index deployment failed")
+            continue
         candidate = {key: value for key, value in entry.items() if key != "name"}
         write(PUBLISHED, {**published, name: candidate})
         verify = [
             "nix", "build", f".#{name}^*", "--no-link", "--json", "--no-update-lock-file",
             "--option", "narinfo-cache-negative-ttl", "0",
         ]
+        if "archive" in entry:
+            verify.extend(["--option", "experimental-features", "nix-command flakes"])
         # Exercise the public consumer flake on a new runner before promoting the catalog entry.
         result = subprocess.run(verify, text=True, stdout=subprocess.PIPE)
         if result.returncode:
@@ -157,10 +176,15 @@ def promote(site, staged_path):
             row.update(status="error", message="Public flake could not restore the package")
             continue
         outputs = json.loads(result.stdout)[0]["outputs"]
-        if outputs.keys() != entry["outputs"].keys() or any(
-            not Path(path).is_symlink() or os.readlink(path) != entry["outputs"][output]
-            for output, path in outputs.items()
-        ):
+        if "archive" in entry:
+            valid = set(outputs) == {"out"} and os.access(Path(outputs["out"]) / "bin" / entry["mainProgram"], os.X_OK)
+        else:
+            expected = entry["outputs"]
+            valid = outputs.keys() == expected.keys() and all(
+                Path(path).is_symlink() and os.readlink(path) == expected[output]
+                for output, path in outputs.items()
+            )
+        if not valid:
             row.update(status="error", message="Public flake returned unexpected outputs")
             continue
         published[name] = candidate

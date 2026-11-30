@@ -179,7 +179,7 @@ def plan(site, selected, force):
             # Pin the immutable upstream source and the recipe as separate inputs.
             identity = {
                 "source": source, "recipe": recipe,
-                "builder": run("git", "hash-object", "ci/build.py"),
+                "builder": run("git", "hash-object", "ci/build-serena.py" if spec.get("head") == "python-archive" else "ci/build.py"),
                 **({"appimageBuilder": run("git", "hash-object", "ci/build-codex-appimage.sh")}
                    if source["kind"] == "head" and spec.get("head") == "appimage" else {}),
             }
