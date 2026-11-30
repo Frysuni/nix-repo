@@ -161,6 +161,8 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v6
+        with:
+          ref: main
       - run: bash ci/site.sh checkout
       - uses: actions/download-artifact@v8
         with:

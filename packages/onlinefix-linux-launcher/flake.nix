@@ -21,6 +21,7 @@
               "unrar"
               "steam-run"
               "steam"
+            "steam-unwrapped"
             ];
         }).callPackage
           ./package.nix
