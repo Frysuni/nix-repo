@@ -106,11 +106,10 @@ jobs:
     timeout-minutes: 60
     permissions:
       contents: write
-      pages: read
       actions: read
     outputs:
       upload: ${{ steps.stage.outputs.upload }}
-      deploy-cache: ${{ steps.stage.outputs.deploy-cache }}
+      deploy-site: ${{ steps.stage.outputs.deploy-site }}
       pages-artifact: ${{ steps.pages-artifact.outputs.artifact_id }}
     steps:
       - uses: actions/checkout@v6
@@ -122,18 +121,20 @@ jobs:
           bash ci/download-artifacts.sh "$RUNNER_TEMP/input" plan
           cp "$RUNNER_TEMP/input/plan/plan.json" plan.json
           bash ci/download-artifacts.sh "$RUNNER_TEMP/results" 'package-*' optional
-      - uses: ./.github/actions/setup-nix
       - name: Publish binary assets
         id: stage
         env:
           GH_TOKEN: ${{ github.token }}
-          NIX_CACHE_SIGNING_KEY: ${{ secrets.NIX_CACHE_SIGNING_KEY }}
         run: |
           python3 ci/publish.py stage "$SITE" "$RUNNER_TEMP/results"
-          bash ci/site.sh push 'Stage binary cache index'
+          deploy_site=false
+          if [[ "$GITHUB_REF_NAME" == main ]] && ! git -C "$SITE" diff --quiet -- index.html; then
+            deploy_site=true
+          fi
+          bash ci/site.sh push 'Stage binary release status'
           upload="$(jq -c 'length > 0' staged.json)"
           printf 'upload=%s\n' "$upload" >> "$GITHUB_OUTPUT"
-          printf 'deploy-cache=%s\n' "$(jq -c 'any(.[]; has("outputs"))' staged.json)" >> "$GITHUB_OUTPUT"
+          printf 'deploy-site=%s\n' "$deploy_site" >> "$GITHUB_OUTPUT"
           test "$upload" == true
       - uses: actions/upload-artifact@v7
         if: steps.stage.outputs.upload == 'true'
@@ -143,13 +144,13 @@ jobs:
           retention-days: 1
       - uses: actions/upload-pages-artifact@v5
         id: pages-artifact
-        if: steps.stage.outputs.deploy-cache == 'true'
+        if: steps.stage.outputs.deploy-site == 'true'
         with:
           path: ${{ env.SITE }}
 
   pages:
     needs: stage
-    if: ${{ !cancelled() && needs.stage.result == 'success' && needs.stage.outputs.deploy-cache == 'true' }}
+    if: ${{ !cancelled() && needs.stage.result == 'success' && needs.stage.outputs.deploy-site == 'true' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:
@@ -201,7 +202,7 @@ jobs:
           exit 1
 
   verify:
-    needs: [stage, pages]
+    needs: stage
     if: ${{ !cancelled() && needs.stage.result == 'success' && needs.stage.outputs.upload == 'true' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 45
@@ -216,18 +217,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: bash ci/download-artifacts.sh "$RUNNER_TEMP/input" staged
-      - name: Configure the NAR cache for verification
-        if: needs.pages.result == 'success'
-        id: cache
-        run: |
-          printf '%s\n' 'settings<<EOF' 'extra-experimental-features = fetch-closure' 'narinfo-cache-negative-ttl = 0' \
-            "extra-trusted-public-keys = $(cat cache.pub)" 'EOF' >> "$GITHUB_OUTPUT"
       - uses: ./.github/actions/setup-nix
-        with:
-          config: ${{ steps.cache.outputs.settings }}
       - name: Install and run the published packages
-        env:
-          CACHE_DEPLOYED: ${{ needs.pages.result == 'success' }}
         run: python3 ci/verify.py "$RUNNER_TEMP/input/staged/staged.json" "$RUNNER_TEMP/verified.json"
       - uses: actions/upload-artifact@v7
         with:
@@ -254,7 +245,7 @@ jobs:
           bash ci/download-artifacts.sh "$RUNNER_TEMP/input" verified
       - name: Publish only verified packages
         run: |
-          git fetch origin main
+          git fetch origin "$GITHUB_REF_NAME"
           git worktree add --detach "$RUNNER_TEMP/catalog" FETCH_HEAD
           status=0
           python3 ci/publish.py promote "$SITE" "$RUNNER_TEMP/input/staged/staged.json" \

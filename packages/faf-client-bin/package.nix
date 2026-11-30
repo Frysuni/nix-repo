@@ -2,6 +2,10 @@
   lib,
 
   fetchurl,
+  autoPatchelfHook,
+  jsoncpp,
+  cryptopp,
+  stdenv,
   stdenvNoCC,
   makeWrapper,
   makeDesktopItem,
@@ -26,12 +30,14 @@
 }:
 let
   pname = "faf-client-bin";
+  head = source.kind == "head";
 
   meta = {
     description = "Official client for Forged Alliance Forever";
     homepage = "https://github.com/FAForever/downlords-faf-client";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ chayleaf ];
+    mainProgram = "faf-client";
   };
 
   icon = "faf-client";
@@ -94,30 +100,57 @@ stdenvNoCC.mkDerivation rec {
   inherit (source) version;
   src = fetchurl { inherit (source) url hash; };
 
-  openjdk = if lib.versionAtLeast version "2025.9.3" then openjdk25 else openjdk21;
+  openjdk = if head || lib.versionAtLeast version "2025.9.3" then openjdk25 else openjdk21;
 
   preferLocalBuild = true;
-  nativeBuildInputs = [ makeWrapper ];
+  nativeBuildInputs = [ makeWrapper ] ++ lib.optional head autoPatchelfHook;
+  buildInputs = lib.optionals head [
+    jsoncpp
+    cryptopp
+    stdenv.cc.cc.lib
+  ];
 
   installPhase = ''
     runHook preInstall
 
-    mkdir -p $out/lib/faf-client
-    cp -rf * .install4j $out/lib/faf-client
+    mkdir -p "$out/lib/faf-client" "$out/bin"
+    ${
+      if head then
+        ''
+          cp -r lib natives steam_appid.txt "$out/lib/faf-client/"
+          ln -s ../natives/faf-uid "$out/lib/faf-client/lib/faf-uid"
+          wrapProgram "$out/lib/faf-client/natives/faf-uid" --suffix PATH : ${lib.makeBinPath path}
 
-    mkdir $out/bin
-    makeWrapper $out/lib/faf-client/faf-client $out/bin/faf-client \
-      --chdir $out/lib/faf-client \
-      --set-default INSTALL4J_ADD_VM_PARAMS '~/.cache/openjfx' \
-      --set-default LOG_DIR '~/.faforever/logs' \
-      --set INSTALL4J_JAVA_HOME ${openjdk} \
-      --suffix PATH : ${lib.makeBinPath path} \
-      --suffix LD_LIBRARY_PATH : ${lib.makeLibraryPath libs}
-    sed -i "s#'~/.faforever/logs'#"'"$HOME/.faforever/logs"#' $out/bin/faf-client
-    sed -i "s#'~/.cache/openjfx'#"'"-Djavafx.cachedir=''${XDG_CACHE_HOME:-$HOME/.cache}/openjfx"#' $out/bin/faf-client
+          makeWrapper ${openjdk}/bin/java "$out/bin/faf-client" \
+            --chdir "$out/lib/faf-client" \
+            --run 'export LOG_DIR="''${LOG_DIR:-$HOME/.faforever/logs}"' \
+            --run 'export FAF_JFX_CACHE="''${XDG_CACHE_HOME:-$HOME/.cache}/openjfx"' \
+            --suffix LD_LIBRARY_PATH : ${lib.makeLibraryPath libs} \
+            --add-flags "-Xmx712m -XX:ConcGCThreads=1 -XX:ParallelGCThreads=1 -XX:+UseG1GC -XX:+HeapDumpOnOutOfMemoryError" \
+            --add-flags "-Djava.net.preferIPv4Stack=true -DnativeDir=$out/lib/faf-client/natives -Dprism.forceGPU=true" \
+            --add-flags "-Djava.library.path=$out/lib/faf-client/lib --add-opens=java.base/java.lang=ALL-UNNAMED" \
+            --add-flags '-Djavafx.cachedir="$FAF_JFX_CACHE"' \
+            --add-flags "-classpath '$out/lib/faf-client/lib/*' com.faforever.client.Main"
+          install -Dm644 LICENSE "$out/share/licenses/faf-client/LICENSE"
+        ''
+      else
+        ''
+          cp -rf * .install4j $out/lib/faf-client
 
-    rm $out/lib/faf-client/natives/faf-uid.exe
-    ln -s ../natives/faf-uid $out/lib/faf-client/lib/faf-uid
+          makeWrapper $out/lib/faf-client/faf-client $out/bin/faf-client \
+            --chdir $out/lib/faf-client \
+            --set-default INSTALL4J_ADD_VM_PARAMS '~/.cache/openjfx' \
+            --set-default LOG_DIR '~/.faforever/logs' \
+            --set INSTALL4J_JAVA_HOME ${openjdk} \
+            --suffix PATH : ${lib.makeBinPath path} \
+            --suffix LD_LIBRARY_PATH : ${lib.makeLibraryPath libs}
+          sed -i "s#'~/.faforever/logs'#"'"$HOME/.faforever/logs"#' $out/bin/faf-client
+          sed -i "s#'~/.cache/openjfx'#"'"-Djavafx.cachedir=''${XDG_CACHE_HOME:-$HOME/.cache}/openjfx"#' $out/bin/faf-client
+
+          rm $out/lib/faf-client/natives/faf-uid.exe
+          ln -s ../natives/faf-uid $out/lib/faf-client/lib/faf-uid
+        ''
+    }
     cp ${./faf-client-setup.py} $out/bin/faf-client-setup
     chmod +x $out/bin/faf-client-setup
     sed -i '1,2c\#!${
@@ -127,20 +160,30 @@ stdenvNoCC.mkDerivation rec {
       ])
     }/bin/python3' "$out/bin/faf-client-setup"
 
-    mkdir $out/share
+    mkdir -p $out/share
     cp -r ${desktopItem}/share/* $out/share/
-    ${lib.concatStringsSep "\n" (
-      lib.mapAttrsToList (
-        res: file:
-        let
-          dir = "$out/share/icons/hicolor/${res}x${res}/apps";
-        in
+    ${
+      if head then
         ''
-          mkdir -p ${dir}
-          cp ${file} ${dir}/${icon}.png
+          for file in icons/*.png; do
+            size="$(basename "$file" .png)"
+            install -Dm644 "$file" "$out/share/icons/hicolor/''${size}x''${size}/apps/${icon}.png"
+          done
         ''
-      ) icons
-    )}
+      else
+        lib.concatStringsSep "\n" (
+          lib.mapAttrsToList (
+            res: file:
+            let
+              dir = "$out/share/icons/hicolor/${res}x${res}/apps";
+            in
+            ''
+              mkdir -p ${dir}
+              cp ${file} ${dir}/${icon}.png
+            ''
+          ) icons
+        )
+    }
 
     runHook postInstall
   '';

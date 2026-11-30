@@ -10,6 +10,7 @@
     {
       packages.${system}.default = nixpkgs.legacyPackages.${system}.callPackage ./package.nix {
         inherit source;
+        buildFromSource = source.kind == "head";
       };
     };
 }

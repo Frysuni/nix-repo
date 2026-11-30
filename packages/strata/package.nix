@@ -74,6 +74,8 @@ let
         gdk-pixbuf
         fontconfig
         poppler
+        librsvg
+        adwaita-icon-theme
 
         wayland
         libxkbcommon
@@ -135,6 +137,12 @@ let
           SOURCE_COMMIT \
           "$out/share/strata/SOURCE_COMMIT"
       fi
+
+      for notice in LICENSE THIRD_PARTY_LICENSES.md UnRAR.txt; do
+        if [ -f "$notice" ]; then
+          install -Dm644 -t "$out/share/licenses/strata" "$notice"
+        fi
+      done
 
       runHook postInstall
     '';

@@ -1,5 +1,7 @@
 {
   lib,
+  autoPatchelfHook,
+  stdenv,
   stdenvNoCC,
   fetchurl,
   source,
@@ -21,6 +23,8 @@ stdenvNoCC.mkDerivation {
   # Preserve the attested upstream executable byte-for-byte.
   dontStrip = true;
   dontPatchELF = true;
+  nativeBuildInputs = lib.optional (source.kind == "head") autoPatchelfHook;
+  buildInputs = lib.optional (source.kind == "head") stdenv.cc.cc.lib;
 
   installPhase = ''
     runHook preInstall

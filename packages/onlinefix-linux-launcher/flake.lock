@@ -18,25 +18,7 @@
     },
     "root": {
       "inputs": {
-        "nixpkgs": "nixpkgs",
-        "liberica": "liberica"
-      }
-    },
-    "liberica": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795050229,
-        "narHash": "sha256-1IPulQbG+ywhLWFLbCsQvoR53s1qsQohDz13nJlFssQ=",
-        "ref": "master",
-        "rev": "11242b667d1915e46436c4c19002c86f8e5ed701",
-        "revCount": 41,
-        "type": "git",
-        "url": "https://aur.archlinux.org/liberica-jdk-8-full-bin.git"
-      },
-      "original": {
-        "ref": "master",
-        "type": "git",
-        "url": "https://aur.archlinux.org/liberica-jdk-8-full-bin.git"
+        "nixpkgs": "nixpkgs"
       }
     }
   },

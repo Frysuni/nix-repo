@@ -2,8 +2,9 @@
 set -euo pipefail
 
 source_url=$1
-package_dir=$2
+archive=$2
 work=$(mktemp -d)
+trap 'rm -rf -- "$work"' EXIT
 cd "$work"
 curl --fail --silent --show-error --location "$source_url" | tar --extract --gzip --strip-components=1
 bun install --frozen-lockfile
@@ -14,4 +15,4 @@ bun run app:package
 shopt -s nullglob
 assets=(launcher/artifacts/*-linux-x64.AppImage)
 test "${#assets[@]}" -eq 1
-cp "${assets[0]}" "$package_dir/payload.AppImage"
+cp "${assets[0]}" "$archive"

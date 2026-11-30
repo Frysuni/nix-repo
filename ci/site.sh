@@ -14,6 +14,7 @@ case "$1" in
     fi
     ;;
   push)
+    [[ "$GITHUB_REF_NAME" == main ]] || exit 0
     git -C "$SITE" add --all
     if ! git -C "$SITE" diff --cached --quiet; then
       git -C "$SITE" commit -m "$2"

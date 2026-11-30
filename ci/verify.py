@@ -21,16 +21,12 @@ def check_warnings(log):
 
 def verify_package(tree, entry):
     name = entry["name"]
-    archive = "archive" in entry
-    if not archive and os.environ.get("CACHE_DEPLOYED") != "true":
-        raise ValueError("Public cache index deployment failed")
-
+    spec = CATALOG[name]
     command = [
         "nix", "build", f"path:{tree}#{name}^*", "--no-link", "--json",
         "--no-update-lock-file", "--print-build-logs",
+        "--option", "experimental-features", "nix-command flakes",
     ]
-    if archive:
-        command.extend(["--option", "experimental-features", "nix-command flakes"])
     result = subprocess.run(command, text=True, capture_output=True)
     if result.returncode:
         print(result.stderr, end="", file=sys.stderr)
@@ -42,19 +38,13 @@ def verify_package(tree, entry):
     result.check_returncode()
     check_warnings(result.stderr)
     outputs = json.loads(result.stdout)[0]["outputs"]
-    if archive and set(outputs) != {"out"}:
+    expected = {"out", "steamcompattool"} if spec.get("integration") == "steam" else {"out"}
+    if outputs.keys() != expected:
         raise ValueError("Public flake returned unexpected outputs")
-    if not archive:
-        expected = entry["outputs"]
-        if outputs.keys() != expected.keys() or any(
-            not Path(path).is_symlink() or os.readlink(path) != expected[output]
-            for output, path in outputs.items()
-        ):
-            raise ValueError("Public flake returned unexpected outputs")
 
     with tempfile.TemporaryFile(mode="w+") as log, tempfile.TemporaryDirectory() as home:
         try:
-            smoke({"name": name, **CATALOG[name]}, outputs, stderr=log)
+            smoke({"name": name, **spec}, outputs, stderr=log)
             if name == "serena":
                 env = {
                     **os.environ,

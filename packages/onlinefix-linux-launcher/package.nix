@@ -2,33 +2,32 @@
   lib,
   pkgs,
   source,
-  liberica,
 }:
 
 let
-  # Use the AUR package metadata to find BellSoft's binary release.
-  metadata = lib.splitString "\n" (builtins.readFile "${liberica}/.SRCINFO");
-  field =
-    name:
-    let
-      prefix = "\t${name} = ";
-    in
-    lib.removePrefix prefix (
-      lib.findFirst (lib.hasPrefix prefix) (throw "Missing ${name} in Liberica metadata") metadata
-    );
-  archive = field "source_x86_64";
+  # AUR liberica-jdk-8-full-bin at 11242b667d1915e46436c4c19002c86f8e5ed701.
+  javaVersion = "8u514+5";
+  runtimePkgs = import pkgs.path {
+    inherit (pkgs.stdenv.hostPlatform) system;
+    config.allowUnfreePredicate =
+      pkg:
+      builtins.elem (lib.getName pkg) [
+        "unrar"
+        "steam-run"
+        "steam"
+        "steam-unwrapped"
+      ];
+  };
 
   # BellSoft Full includes JavaFX 8.
   libericaJre8Full = pkgs.stdenvNoCC.mkDerivation {
     pname = "liberica-jre8-full";
-    version = lib.replaceStrings [ "+" ] [ "-" ] (field "pkgver");
+    version = lib.replaceStrings [ "+" ] [ "-" ] javaVersion;
 
-    src =
-      assert lib.hasPrefix "https://download.bell-sw.com/java/" archive;
-      pkgs.fetchurl {
-        url = archive;
-        sha1 = field "sha1sums_x86_64";
-      };
+    src = pkgs.fetchurl {
+      url = "https://download.bell-sw.com/java/${javaVersion}/bellsoft-jdk${javaVersion}-linux-amd64-full.tar.gz";
+      sha1 = "a611d052fc5dc3171e8c4d6e12fbe42af2b8c367";
+    };
 
     nativeBuildInputs = [ pkgs.autoPatchelfHook ];
     buildInputs = with pkgs; [
@@ -81,8 +80,8 @@ let
       aria2
       ffmpeg
       icoextract
-      steam-run
-      unrar
+      runtimePkgs.steam-run
+      runtimePkgs.unrar
       winetricks
     ];
     text = ''
@@ -94,7 +93,7 @@ let
         export LANG="en_US.UTF-8"
       fi
 
-      exec ${pkgs.steam-run}/bin/steam-run ${libericaJre8Full}/bin/java \
+      exec ${runtimePkgs.steam-run}/bin/steam-run ${libericaJre8Full}/bin/java \
         -Djdk.gtk.version=3 \
         -Dprism.forceGPU=true \
         -jar ${pkgs.fetchurl { inherit (source) url hash; }} "$@"

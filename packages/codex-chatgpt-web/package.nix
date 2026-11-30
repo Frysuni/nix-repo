@@ -13,7 +13,7 @@
 let
   pname = "codex-web-gpt";
   inherit (source) version;
-  src = if source.kind == "head" then ./payload.AppImage else fetchurl { inherit (source) url hash; };
+  src = fetchurl { inherit (source) url hash; };
   extracted = appimageTools.extract { inherit pname version src; };
 
   patched =

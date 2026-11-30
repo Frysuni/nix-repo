@@ -1,32 +1,35 @@
 {
+  lib,
   stdenv,
   stdenvNoCC,
+  autoPatchelfHook,
   fetchurl,
   zlib,
   ccache,
   pkg-config,
   source,
+  buildFromSource ? false,
 }:
-let
-  head = source.kind == "head";
-in
-(if head then stdenv.mkDerivation else stdenvNoCC.mkDerivation) {
+(if buildFromSource then stdenv.mkDerivation else stdenvNoCC.mkDerivation) {
   pname = "codebase-memory-mcp";
   inherit (source) version;
   src = fetchurl { inherit (source) url hash; };
-  sourceRoot = if head then null else ".";
+  sourceRoot = if buildFromSource then null else ".";
   nativeBuildInputs =
-    if head then
+    if buildFromSource then
       [
         pkg-config
         ccache
       ]
     else
-      [ ];
-  buildInputs = if head then [ zlib ] else [ ];
-  dontBuild = !head;
-  dontStrip = !head;
-  dontPatchELF = !head;
+      lib.optional (source.kind == "head") autoPatchelfHook;
+  buildInputs = lib.optionals (source.kind == "head") [
+    zlib
+    stdenv.cc.cc.lib
+  ];
+  dontBuild = !buildFromSource;
+  dontStrip = !buildFromSource;
+  dontPatchELF = !buildFromSource;
   buildPhase = ''
     runHook preBuild
     patchShebangs scripts
@@ -37,7 +40,7 @@ in
   installPhase = ''
     runHook preInstall
     install -Dm755 ${
-      if head then "build/c/codebase-memory-mcp" else "codebase-memory-mcp"
+      if buildFromSource then "build/c/codebase-memory-mcp" else "codebase-memory-mcp"
     } "$out/bin/codebase-memory-mcp"
     for notice in LICENSE THIRD_PARTY_NOTICES.md; do
       if [ -f "$notice" ]; then

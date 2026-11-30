@@ -15,15 +15,17 @@ let
     };
   };
 in
-client.overrideAttrs (old: {
-  postInstall = (old.postInstall or "") + ''
-    rm -f "$out/lib/faf-client/lib/faf-ice-adapter.jar"
-    sed -i '1,2c\#!${
-      pkgs.python3.withPackages (ps: [
-        ps.vdf
-        ps.xdg
-      ])
-    }/bin/python3' "$out/bin/faf-client-setup"
+client.overrideAttrs (_: {
+  installPhase = ''
+    mkdir -p "$out/lib" "$out/natives" "$out/icons"
+    find build/install/faf-client -type f -name '*.jar' ! -name 'faf-ice-adapter.jar' \
+      -exec install -m644 -t "$out/lib" {} +
+    test -n "$(ls -A "$out/lib")"
+    install -m755 ${client.uid}/bin/.faf-uid-wrapped "$out/natives/faf-uid"
+    install -m644 ${client.ice-adapter} "$out/natives/faf-ice-adapter.jar"
+    install -m644 build/resources/main/steam_appid.txt "$out/steam_appid.txt"
+    cp src/media/appicon/*.png "$out/icons/"
+    install -m644 LICENSE "$out/LICENSE"
   '';
-  meta.mainProgram = "faf-client";
+  dontFixup = true;
 })

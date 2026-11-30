@@ -1,21 +1,17 @@
 #!/usr/bin/env python3
 import argparse
-from concurrent.futures import ThreadPoolExecutor
 import json
 import os
+import shutil
 from pathlib import Path
 import subprocess
 import tempfile
 import time
-import urllib.error
 import urllib.parse
-import urllib.request
 
 from update import run, write
 
-OFFICIAL = "https://cache.nixos.org/"
 CI_CACHIX = "https://nix-gaming.cachix.org"
-PUBLISHED_CACHE = "https://frysuni.github.io/nix-repo/cache"
 
 
 def nix(*args, **kwargs):
@@ -78,70 +74,88 @@ def smoke(candidate, outputs, *, stderr=None):
             subprocess.run([command, "--version"], check=True, timeout=30, env=env, stderr=stderr)
 
 
-def absolute_narinfo(text, base):
-    return "\n".join(
-        "URL: " + urllib.parse.urljoin(base, line[5:]) if line.startswith("URL: ") else line
-        for line in text.splitlines()
-    ) + "\n"
+def prefetch(url, *, unpack=False, expected=None):
+    flags = ["--unpack"] if unpack else []
+    checksum = [expected.removeprefix("sha256:")] if expected else []
+    digest, path = run("nix-prefetch-url", "--type", "sha256", "--print-path", *flags, url, *checksum).splitlines()
+    return run("nix", "hash", "convert", "--hash-algo", "sha256", "--to", "sri", digest), Path(path)
 
 
-def official_info(path):
-    filename = Path(path).name.split("-", 1)[0] + ".narinfo"
-    try:
-        with urllib.request.urlopen(OFFICIAL + filename, timeout=15) as response:
-            info = response.read().decode()
-    except urllib.error.HTTPError as error:
-        if error.code != 404:
-            raise
-        return filename, None
-    if f"StorePath: {path}" not in info.splitlines():
-        raise RuntimeError(f"Unexpected upstream narinfo for {path}")
-    return filename, absolute_narinfo(info, OFFICIAL)
+def portable_head(candidate, directory, archive):
+    source = candidate["source"].copy()
+    source["hash"], _ = prefetch(source["url"], unpack=candidate["headMode"] in ("unpacked", "upstream"))
+    write(directory / "source.json", source)
 
+    # The supplied Nixpkgs cache is active by default.
+    result = nix(
+        "build", "--no-link", "--json", "--print-build-logs", "--no-update-lock-file", f"path:{directory.resolve()}#default",
+        "--extra-substituters", CI_CACHIX, "--extra-trusted-public-keys",
+        "nix-gaming.cachix.org-1:nbjlureqMbRAxR1gJ/f3hxemL9svXaZF/Ees8vCUUs4=",
+        stdout=subprocess.PIPE,
+    )
+    output = Path(json.loads(result.stdout)[0]["outputs"]["out"])
+    name = candidate["name"]
+    with tempfile.TemporaryDirectory() as work:
+        root = Path(work)
+        if name == "strata":
+            payload = root / name
+            shutil.copytree(output / "assets", payload)
+            payload.chmod(0o755)
+            (payload / "SOURCE_COMMIT").write_text(source["sha"] + "\n")
+        elif name == "faf-client-bin":
+            payload = root / name
+            shutil.copytree(output, payload)
+        else:
+            payload = root
 
-def export_cache(outputs, cache):
-    cache.mkdir(parents=True)
-    (cache / "nix-cache-info").write_text("StoreDir: /nix/store\nWantMassQuery: 0\nPriority: 50\n")
-    paths = json.loads(run("nix", "path-info", "--json", "--json-format", "1", "-r", *outputs.values()))
-    with ThreadPoolExecutor(max_workers=12) as pool:
-        for name, info in pool.map(official_info, paths):
-            if info is not None:
-                (cache / name).write_text(info)
-    nix("copy", "--to", cache.resolve().as_uri() + "?compression=zstd", *outputs.values())
+        if name == "faf-client-bin":
+            binary = payload / "natives/faf-uid"
+            binary.chmod(0o755)
+        else:
+            program = candidate["mainProgram"]
+            binary = payload / program
+            shutil.copy2(output / "bin" / program, binary)
+            binary.chmod(0o755)
+            notices = output / "share/licenses" / name
+            if notices.is_dir():
+                shutil.copytree(notices, payload, dirs_exist_ok=True)
+                payload.chmod(0o755)
+
+        # Remove the build machine's ELF linkage. The Nix install recipe supplies runtime deps.
+        shell = ["nix", "shell", "--inputs-from", "path:.", "nixpkgs#patchelf", "--command", "patchelf"]
+        interpreter = subprocess.run(
+            [*shell, "--print-interpreter", binary], text=True, capture_output=True, check=False,
+        )
+        if interpreter.returncode == 0:
+            subprocess.run(
+                [*shell, "--set-interpreter", "/lib64/ld-linux-x86-64.so.2", "--remove-rpath", binary], check=True,
+            )
+        elif "cannot find section '.interp'" not in interpreter.stderr:
+            raise RuntimeError(interpreter.stderr)
+        files = [name] if payload != root else sorted(p.name for p in root.iterdir())
+        subprocess.run(
+            ["tar", "--sort=name", "--mtime=@0", "--owner=0", "--group=0", "-czf", archive, "-C", root, *files],
+            check=True,
+        )
 
 
 def build(candidate, destination):
-    name = candidate["name"]
-    source = candidate["source"]
     directory = Path("packages") / candidate["directory"]
-    target = f"path:{directory.resolve()}#default^*"
-    extra = ["--no-update-lock-file"]
-    if source["kind"] == "head" and candidate["headMode"] == "upstream":
-        extra = ["--override-input", "upstream", f"github:{candidate['repo']}/{source['sha']}"]
-    elif source["kind"] == "head" and candidate["headMode"] == "appimage":
-        subprocess.run(["bash", "ci/build-codex-appimage.sh", source["url"], str(directory.resolve())], check=True)
+    source = candidate["source"]
+    destination = destination.resolve()
+    destination.mkdir(parents=True, exist_ok=True)
+    if source["kind"] == "release":
+        _, download = prefetch(source["url"], expected=source.get("digest"))
+        filename = Path(urllib.parse.unquote(urllib.parse.urlsplit(source["url"]).path)).name
+        archive = destination / filename
+        shutil.copyfile(download, archive)
+    elif candidate["headMode"] == "appimage":
+        archive = destination / "codex-web-gpt-linux-x64.AppImage"
+        subprocess.run(["bash", "ci/build-codex-appimage.sh", source["url"], str(archive)], check=True)
     else:
-        digest = source.get("digest")
-        if digest and digest.startswith("sha256:"):
-            source["hash"] = run("nix", "hash", "convert", "--hash-algo", "sha256", "--to", "sri", digest.split(":", 1)[1])
-        else:
-            unpack = ["--unpack"] if source["kind"] == "head" and candidate["headMode"] == "unpacked" else []
-            digest = run("nix-prefetch-url", "--type", "sha256", *unpack, source["url"])
-            source["hash"] = run("nix", "hash", "convert", "--hash-algo", "sha256", "--to", "sri", digest)
-    write(directory / "source.json", source)
-
-    published_key = Path("cache.pub").read_text().strip()
-    cache_args = [
-        "--extra-substituters", f"{CI_CACHIX} {PUBLISHED_CACHE}",
-        "--extra-trusted-public-keys",
-        f"nix-gaming.cachix.org-1:nbjlureqMbRAxR1gJ/f3hxemL9svXaZF/Ees8vCUUs4= {published_key}",
-    ]
-    result = nix("build", "--no-link", "--json", "--print-build-logs", target, *extra, *cache_args, stdout=subprocess.PIPE)
-    outputs = json.loads(result.stdout)[0]["outputs"]
-    print(f"{name}: {outputs}", flush=True)
-    smoke(candidate, outputs)
-    export_cache(outputs, destination / "cache")
-    write(destination / "package.json", {**candidate, "outputs": outputs})
+        archive = destination / f"{candidate['name']}-linux-x64.tar.gz"
+        portable_head(candidate, directory, archive)
+    write(destination / "package.json", {**candidate, "archive": archive.name})
 
 
 if __name__ == "__main__":

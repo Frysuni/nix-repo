@@ -8,38 +8,30 @@
     let
       inherit (nixpkgs) lib;
       catalog = builtins.fromJSON (builtins.readFile ./catalog.json);
-      published = lib.filterAttrs (name: _: builtins.hasAttr name catalog) (
+      published = lib.filterAttrs (name: entry: builtins.hasAttr name catalog && entry ? archive) (
         builtins.fromJSON (builtins.readFile ./published.json)
       );
-      cache = "https://frysuni.github.io/nix-repo/cache";
-      key = lib.trim (builtins.readFile ./cache.pub);
       system = "x86_64-linux";
       pkgs = nixpkgs.legacyPackages.${system};
 
-      unpack =
+      install =
         name: entry:
         let
-          fetch =
-            fromPath:
-            builtins.fetchClosure {
-              fromStore = cache;
-              inherit fromPath;
-              inputAddressed = true;
-            };
-          installOutput = output: path: ''
-            ln -s ${fetch path} "${"$"}${output}"
-          '';
+          directory = catalog.${name}.directory or name;
+          recipe = ./packages + "/${directory}";
+          source = {
+            inherit (entry) version kind;
+            inherit (entry.archive) url hash;
+          };
         in
-        pkgs.runCommand "${name}-${entry.version}" {
-          pname = name;
-          inherit (entry) version;
-          outputs = [ "out" ] ++ lib.remove "out" (builtins.attrNames entry.outputs);
-          meta = {
-            platforms = [ system ];
-            homepage = "https://github.com/${entry.repo}";
+        if catalog.${name}.head or null == "python-archive" then
+          pkgs.callPackage (recipe + "/install.nix") {
+            inherit (entry) version;
+            python = pkgs.${entry.archive.python or "python311"};
+            src = pkgs.fetchurl { inherit (source) url hash; };
           }
-          // lib.optionalAttrs (entry ? mainProgram) { inherit (entry) mainProgram; };
-        } (lib.concatStrings (lib.mapAttrsToList installOutput entry.outputs));
+        else
+          pkgs.callPackage (recipe + "/package.nix") { inherit source; };
 
       makeModule =
         home: name: spec:
@@ -99,17 +91,7 @@
       modules = home: lib.mapAttrs (makeModule home) catalog;
     in
     {
-      packages.${system} = lib.mapAttrs (
-        name: entry:
-        if entry ? archive then
-          pkgs.callPackage (./packages + "/${name}/install.nix") {
-            inherit (entry) version;
-            python = pkgs.${entry.archive.python or "python311"};
-            src = pkgs.fetchurl { inherit (entry.archive) url hash; };
-          }
-        else
-          unpack name entry
-      ) published;
+      packages.${system} = lib.mapAttrs install published;
       apps.${system} = lib.mapAttrs (name: entry: {
         type = "app";
         program = lib.getExe self.packages.${system}.${name};
@@ -118,12 +100,8 @@
 
       formatter.${system} = pkgs.nixfmt;
       nixosModules = modules false // {
-        cache = {
-          nix.settings.extra-experimental-features = [ "fetch-closure" ];
-          nix.settings.extra-trusted-public-keys = [ key ];
-        };
         default = {
-          imports = [ self.nixosModules.cache ] ++ lib.attrValues (modules false);
+          imports = lib.attrValues (modules false);
         };
       };
       homeModules = modules true // {
