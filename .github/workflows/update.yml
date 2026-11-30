@@ -149,7 +149,7 @@ jobs:
 
   pages:
     needs: stage
-    if: needs.stage.outputs.deploy-cache == 'true'
+    if: ${{ !cancelled() && needs.stage.result == 'success' && needs.stage.outputs.deploy-cache == 'true' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:
