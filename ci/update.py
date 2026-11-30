@@ -182,6 +182,8 @@ def plan(site, selected, force):
                 "builder": run("git", "hash-object", "ci/build-serena.py" if spec.get("head") == "python-archive" else "ci/build.py"),
                 **({"appimageBuilder": run("git", "hash-object", "ci/build-codex-appimage.sh")}
                    if source["kind"] == "head" and spec.get("head") == "appimage" else {}),
+                **({"gradleBuilder": run("git", "hash-object", "ci/build-faf-client.sh")}
+                   if source["kind"] == "head" and spec.get("head") == "gradle" else {}),
             }
             fingerprint = hashlib.sha256(json.dumps(identity, sort_keys=True).encode()).hexdigest()[:20]
             if not force and current.get("fingerprint") == fingerprint:

@@ -46,7 +46,7 @@
     "repo": "FAForever/downlords-faf-client",
     "asset": "^faf_unix_.*[.]tar[.]gz$",
     "mainProgram": "faf-client",
-    "head": "unpacked"
+    "head": "gradle"
   },
   "proton-cachyos": {
     "repo": "CachyOS/proton-cachyos",

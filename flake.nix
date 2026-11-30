@@ -80,7 +80,10 @@
               }
             else
               {
-                environment.systemPackages = [ cfg.package ];
+                environment.systemPackages = [
+                  cfg.package
+                ]
+                ++ lib.optionals (name == "strata") (cfg.package.hostTools or [ ]);
               }
               // lib.optionalAttrs (name == "strata") {
                 services.gvfs.enable = lib.mkDefault true;

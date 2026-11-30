@@ -82,6 +82,25 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y meson ninja-build pkg-config libglib2.0-dev libgdk-pixbuf-2.0-dev binutils
+      - name: Fetch the pinned FAF source
+        if: matrix.candidate.source.kind == 'head' && matrix.candidate.headMode == 'gradle'
+        env:
+          SOURCE_URL: ${{ matrix.candidate.source.url }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/faf-source"
+          curl --fail --silent --show-error --location "$SOURCE_URL" |
+            tar -xz --strip-components=1 -C "$RUNNER_TEMP/faf-source"
+      - uses: actions/setup-java@v6
+        if: matrix.candidate.source.kind == 'head' && matrix.candidate.headMode == 'gradle'
+        with:
+          distribution: temurin
+          java-version: '25'
+          cache: gradle
+          cache-dependency-path: |
+            ${{ runner.temp }}/faf-source/*.gradle.kts
+            ${{ runner.temp }}/faf-source/gradle.properties
+            ${{ runner.temp }}/faf-source/gradle/**/*.toml
+            ${{ runner.temp }}/faf-source/gradle/**/gradle-wrapper.properties
       - name: Build and export package
         env:
           CANDIDATE: ${{ toJSON(matrix.candidate) }}
@@ -177,8 +196,7 @@ jobs:
             '$ARGS.named' | gh api --method POST "$endpoint" --input -)
           unset token
           id=$(jq -er '.id // (.status_url | split("/") | last)' <<< "$deployment")
-          cancel() { gh api --method POST "$endpoint/$id/cancel" >/dev/null 2>&1 || true; }
-          trap cancel EXIT
+          trap 'gh api --method POST "$endpoint/$id/cancel" >/dev/null 2>&1 || true' EXIT
           trap 'exit 130' INT
           trap 'exit 143' TERM
           for ((attempt = 0; attempt < 60; attempt++)); do

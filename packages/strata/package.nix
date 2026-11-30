@@ -31,6 +31,8 @@ let
 
     # Strata требует tar для ряда операций и ищет его как trusted helper.
     gnutar
+    util-linux
+    coreutils
 
     # Video/audio previews + metadata.
     ffmpeg
@@ -152,17 +154,21 @@ let
     # Explicitly provide GStreamer plugin discovery because on NixOS
     # plugins do not live in a global /usr/lib/gstreamer-1.0 directory.
     #
-    # PATH here is still useful for helpers that Strata intentionally
-    # treats as sandbox-internal; host-side trusted helper lookup is
-    # handled by environment.systemPackages below.
+    # Host-side helpers are exported separately for the NixOS module.
     preFixup = ''
       gappsWrapperArgs+=(
         --prefix PATH : "${lib.makeBinPath runtimeTools}"
+        --set STRATA_SANDBOX_ROOT /nix/store
+        --set STRATA_SANDBOX_PATH "${lib.makeBinPath runtimeTools}"
+        --set STRATA_SANDBOX_PRLIMIT "${pkgs.util-linux}/bin/prlimit"
+        --set STRATA_SANDBOX_GDK_PIXBUF_MODULE_FILE "${pkgs.librsvg}/lib/gdk-pixbuf-2.0/2.10.0/loaders.cache"
         --prefix GST_PLUGIN_SYSTEM_PATH_1_0 : "${
           lib.makeSearchPathOutput "lib" "lib/gstreamer-1.0" gstPlugins
         }"
       )
     '';
+
+    passthru.hostTools = runtimeTools;
 
     meta = {
       description = "Fast, keyboard-first file manager for modern Linux desktops";

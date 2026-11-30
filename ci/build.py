@@ -102,24 +102,17 @@ def portable_head(candidate, directory, archive):
             shutil.copytree(output / "assets", payload)
             payload.chmod(0o755)
             (payload / "SOURCE_COMMIT").write_text(source["sha"] + "\n")
-        elif name == "faf-client-bin":
-            payload = root / name
-            shutil.copytree(output, payload)
         else:
             payload = root
 
-        if name == "faf-client-bin":
-            binary = payload / "natives/faf-uid"
-            binary.chmod(0o755)
-        else:
-            program = candidate["mainProgram"]
-            binary = payload / program
-            shutil.copy2(output / "bin" / program, binary)
-            binary.chmod(0o755)
-            notices = output / "share/licenses" / name
-            if notices.is_dir():
-                shutil.copytree(notices, payload, dirs_exist_ok=True)
-                payload.chmod(0o755)
+        program = candidate["mainProgram"]
+        binary = payload / program
+        shutil.copy2(output / "bin" / program, binary)
+        binary.chmod(0o755)
+        notices = output / "share/licenses" / name
+        if notices.is_dir():
+            shutil.copytree(notices, payload, dirs_exist_ok=True)
+            payload.chmod(0o755)
 
         # Remove the build machine's ELF linkage. The Nix install recipe supplies runtime deps.
         shell = ["nix", "shell", "--inputs-from", "path:.", "nixpkgs#patchelf", "--command", "patchelf"]
@@ -152,6 +145,10 @@ def build(candidate, destination):
     elif candidate["headMode"] == "appimage":
         archive = destination / "codex-web-gpt-linux-x64.AppImage"
         subprocess.run(["bash", "ci/build-codex-appimage.sh", source["url"], str(archive)], check=True)
+    elif candidate["headMode"] == "gradle":
+        archive = destination / "faf-client-linux-x64.tar.gz"
+        directory = Path(os.environ["RUNNER_TEMP"]) / "faf-source"
+        subprocess.run(["bash", "ci/build-faf-client.sh", directory, archive, source["version"]], check=True)
     else:
         archive = destination / f"{candidate['name']}-linux-x64.tar.gz"
         portable_head(candidate, directory, archive)
