@@ -48,7 +48,7 @@ def stage_package(result, candidate):
     )
     if previous.returncode:
         run("gh", "release", "create", tag, "--repo", REPO,
-            "--draft", "--latest=false", "--target", os.environ["GITHUB_SHA"],
+            "--draft", "--latest=false",
             "--title", f"{name} {source['version']}",
             "--notes", (
                 f"Upstream: https://github.com/{entry['repo']}/tree/{source['sha']}\n"
