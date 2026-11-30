@@ -63,18 +63,18 @@
     }
   },
   "faf-client-bin": {
-    "attemptedAt": "2026-11-30T01:18:13+00:00",
-    "checkedAt": "2026-11-30T01:18:13+00:00",
-    "fingerprint": "bf037c2cbf1147e8c792",
-    "lastBuildAt": "2026-11-30T01:18:13+00:00",
+    "attemptedAt": "2026-11-30T03:56:44+00:00",
+    "checkedAt": "2026-11-30T03:56:44+00:00",
+    "fingerprint": "33e65dd17110b5748dc5",
+    "lastBuildAt": "2026-11-30T03:56:44+00:00",
     "message": "",
     "published": {
-      "publishedAt": "2026-11-30T01:21:31+00:00",
-      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/faf-client-bin-2026.11.2-bf037c2cbf1147e8c792",
+      "publishedAt": "2026-11-30T03:00:03+00:00",
+      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/faf-client-bin-2026.11.2-34ded38e1fb44c9b8470-90dec7a4fd58",
       "version": "2026.11.2"
     },
-    "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46334051330",
-    "status": "distributing",
+    "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46350016576",
+    "status": "building",
     "upstream": {
       "ahead": 5,
       "branch": "develop",

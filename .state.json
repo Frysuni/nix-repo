@@ -361,11 +361,26 @@
       }
     },
     "repos/FAForever/downlords-faf-client": {
-      "etag": "\"e4fb8fd3383c18b55fc49bdbaee1aa3241a49fd3d18b36258e02ffec6f2b45d7\"",
+      "etag": "\"23cb68198331edf25b00d3e0ad1d0e967dd57271a6c437b89382e27a0554f445\"",
       "result": "develop"
     },
+    "repos/FAForever/downlords-faf-client/commits/develop": {
+      "etag": "\"5527678b88e06f57be935e4d18b4bd6470f66c6ce14a6905fe7a65aac2e80ae9\"",
+      "result": "42d8350877255adb98b4b881658592fe19d2552c"
+    },
+    "repos/FAForever/downlords-faf-client/commits/v2026.11.2": {
+      "etag": "\"7ef46b3539ad22f3923bec7137be016be8e2e99ec98a3d97aa8d54c847a9ef49\"",
+      "result": "347cb15d94e6e5dfd76145a371c8b13eab81ffa9"
+    },
+    "repos/FAForever/downlords-faf-client/compare/347cb15d94e6e5dfd76145a371c8b13eab81ffa9...42d8350877255adb98b4b881658592fe19d2552c?per_page=1": {
+      "etag": "\"b7ea137cd7e0d93f885febe749375581aa7cf9ee7eaf366218d09d8914d36ef4\"",
+      "result": [
+        5,
+        0
+      ]
+    },
     "repos/FAForever/downlords-faf-client/releases/latest": {
-      "etag": "\"38e1c051cbc801f6c6a2e83711dbad6d3eaf4dd6d869e9b827749bbe05437878\"",
+      "etag": "\"40aed78a7ecf2dc501a2274b7f82656a47f8fd5b8a55e6fc8158fcb173dcedbd\"",
       "result": {
         "assets": [
           {
@@ -391,21 +406,6 @@
     "repos/ZzEdovec/onlinefix-linux": {
       "etag": "\"d08415fdd3562353b739304b680c12a91b1a3700b829f0e64a05328e9eba3988\"",
       "result": "main"
-    },
-    "repos/ZzEdovec/onlinefix-linux/commits/main": {
-      "etag": "\"9125a0186cc6276611fcdaea3fe9baa4bd33cfe26995566f596a1a873ddcaaf6\"",
-      "result": "86528986f71c3da0972a670c08feb0bb70a3dbe2"
-    },
-    "repos/ZzEdovec/onlinefix-linux/commits/v2.7.1": {
-      "etag": "\"9125a0186cc6276611fcdaea3fe9baa4bd33cfe26995566f596a1a873ddcaaf6\"",
-      "result": "86528986f71c3da0972a670c08feb0bb70a3dbe2"
-    },
-    "repos/ZzEdovec/onlinefix-linux/compare/86528986f71c3da0972a670c08feb0bb70a3dbe2...86528986f71c3da0972a670c08feb0bb70a3dbe2?per_page=1": {
-      "etag": "\"47c1c93c07f6e41098468cada251dad1bdeb91956ae66dfe960d13ac757bdd83\"",
-      "result": [
-        0,
-        0
-      ]
     },
     "repos/ZzEdovec/onlinefix-linux/releases/latest": {
       "etag": "\"37d835a6278eba52734b2d33d2452a98be8c48065d391087c2b042a20ccbf449\"",
@@ -826,18 +826,18 @@
       }
     },
     "faf-client-bin": {
-      "attemptedAt": "2026-11-30T01:18:13+00:00",
-      "checkedAt": "2026-11-30T01:18:13+00:00",
-      "fingerprint": "bf037c2cbf1147e8c792",
-      "lastBuildAt": "2026-11-30T01:18:13+00:00",
+      "attemptedAt": "2026-11-30T03:56:44+00:00",
+      "checkedAt": "2026-11-30T03:56:44+00:00",
+      "fingerprint": "33e65dd17110b5748dc5",
+      "lastBuildAt": "2026-11-30T03:56:44+00:00",
       "message": "",
       "published": {
-        "publishedAt": "2026-11-30T01:21:31+00:00",
-        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/faf-client-bin-2026.11.2-bf037c2cbf1147e8c792",
+        "publishedAt": "2026-11-30T03:00:03+00:00",
+        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/faf-client-bin-2026.11.2-34ded38e1fb44c9b8470-90dec7a4fd58",
         "version": "2026.11.2"
       },
-      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46334051330",
-      "status": "distributing",
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46350016576",
+      "status": "building",
       "upstream": {
         "ahead": 5,
         "branch": "develop",
