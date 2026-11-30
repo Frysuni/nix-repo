@@ -1,11 +1,27 @@
 {
   "http": {
     "repos/CachyOS/proton-cachyos": {
-      "etag": "\"adfa8cd12e5f245d59ce951af90facde4aec9c4ce013a9492d6d3721e31cee4a\"",
+      "etag": "\"9ceb62c5d60828b7f7108339f9b4aee13ab6211836af4d69f1c0bc274a832505\"",
       "result": "cachyos_main"
     },
+    "repos/CachyOS/proton-cachyos/commits/cachyos-11.0-20261015-slr": {
+      "etag": "\"8641aa9a1ba204994c96a28937be9a544b3a3c4f5b9fbe8a61a1782738e8533a\"",
+      "result": "26827b131c93a1ef9e29f27e0260f1051fccbff5"
+    },
+    "repos/CachyOS/proton-cachyos/commits/cachyos_11.0_release%2Fdev": {
+      "etag": "\"0e1924070d4c88e8021fdc74861f7072ff81e5686a45ab129cd3991efbed2378\"",
+      "result": "1f529faf1c5065afaee1864f2089cbdf11b4920b"
+    },
+    "repos/CachyOS/proton-cachyos/commits/cachyos_main": {
+      "etag": "\"e3da46b84e09d429c65131533f680e72c811797b4f7591ab7244bff74a0a7643\"",
+      "result": "55e91915c43ab921778f57b358a27eee30705a0f"
+    },
+    "repos/CachyOS/proton-cachyos/commits/proton-11.0-1-nightly": {
+      "etag": "\"0e1924070d4c88e8021fdc74861f7072ff81e5686a45ab129cd3991efbed2378\"",
+      "result": "1f529faf1c5065afaee1864f2089cbdf11b4920b"
+    },
     "repos/CachyOS/proton-cachyos/releases/latest": {
-      "etag": "\"fa04e914111db5d20f2ca8e3e11f4dbeeb51496242d3baa6a7f5d6ea677b61da\"",
+      "etag": "\"91a9d01faae030a098775c9280278e9467331b977428ff454444549ddc8edbea\"",
       "result": {
         "assets": [
           {
@@ -44,7 +60,7 @@
       }
     },
     "repos/CachyOS/proton-cachyos/releases?per_page=30": {
-      "etag": "\"40264b820cabedfe8045c5a67937257a8d3cdcf661fa248d4d757bbbd14f6f7c\"",
+      "etag": "\"5ae24207c6e06b981de75b34212dcfd6d027e474b86c7abc21e01d2f922c0622\"",
       "result": {
         "assets": [
           {
@@ -103,11 +119,26 @@
       }
     },
     "repos/DeusData/codebase-memory-mcp": {
-      "etag": "\"87a24b39915e847ab2a26d9ca10db62b60d0dfce0ff5642816c870ee660d2c75\"",
+      "etag": "\"b6347ccff24d9f0d0b5da8789a50785db695c18131e0538cf8a984f47b823a9d\"",
       "result": "main"
     },
+    "repos/DeusData/codebase-memory-mcp/commits/main": {
+      "etag": "\"5bf48820787969326fb76e0a3513fcfdf9a54a618629b15606a0df4ab7613daa\"",
+      "result": "d5e39e5a4838bbc6988dae487dbdb75fa914b64f"
+    },
+    "repos/DeusData/codebase-memory-mcp/commits/v0.12.1": {
+      "etag": "\"8398824821e98f634f962fa0f5df19ed2c6c0fe728c14f05e3ac6a9628f5d691\"",
+      "result": "a7158ac2f48ca646b4527341b76f930f2aeff87e"
+    },
+    "repos/DeusData/codebase-memory-mcp/compare/a7158ac2f48ca646b4527341b76f930f2aeff87e...d5e39e5a4838bbc6988dae487dbdb75fa914b64f?per_page=1": {
+      "etag": "\"5196ead813a27c49e7421cc6a5748563b63d450eca723fbeaee257621bf18db0\"",
+      "result": [
+        1684,
+        0
+      ]
+    },
     "repos/DeusData/codebase-memory-mcp/releases/latest": {
-      "etag": "\"56e59f5be7ea904aceb58da7d78bc9587ae4eefb65ce211923e570ad68f3b51b\"",
+      "etag": "\"d9d7179ca62820aeb4eed0f91a8eaaee1950176ae2613c432c8506d9f2a9e712\"",
       "result": {
         "assets": [
           {
@@ -361,11 +392,26 @@
       }
     },
     "repos/FAForever/downlords-faf-client": {
-      "etag": "\"fdb2662bce4aadafd9cd0ffe685cd7a59e4f6b0b5d78884a9bb529293a045c0f\"",
+      "etag": "\"6586ef6889dac4b304b531568da37334b7e1b07bdf509140c1da16f20128b6b8\"",
       "result": "develop"
     },
+    "repos/FAForever/downlords-faf-client/commits/develop": {
+      "etag": "\"00fe667acd22e62000e7b00250f1055d0caa429e306839c6f52ef0be83f24579\"",
+      "result": "42d8350877255adb98b4b881658592fe19d2552c"
+    },
+    "repos/FAForever/downlords-faf-client/commits/v2026.11.2": {
+      "etag": "\"9946f833d6b1848336ee94bd4c8e60e345d967bee360e014a95ef53cca4eb740\"",
+      "result": "347cb15d94e6e5dfd76145a371c8b13eab81ffa9"
+    },
+    "repos/FAForever/downlords-faf-client/compare/347cb15d94e6e5dfd76145a371c8b13eab81ffa9...42d8350877255adb98b4b881658592fe19d2552c?per_page=1": {
+      "etag": "\"bb6fb5d325c929dc70323d41a14f8e93a3c5d8a1627f094c7645209ce4b0c868\"",
+      "result": [
+        5,
+        0
+      ]
+    },
     "repos/FAForever/downlords-faf-client/releases/latest": {
-      "etag": "\"5c4049c8b2973367278c70d143128bd9da38d30029c8f593898dc03e79d88758\"",
+      "etag": "\"682fa2e643a5c3c7c4f372bdcacc3b498399f347d942eb123b6065612f5322a5\"",
       "result": {
         "assets": [
           {
@@ -389,11 +435,26 @@
       }
     },
     "repos/ZzEdovec/onlinefix-linux": {
-      "etag": "\"a8d2896129e26c02024c7d5f111d01881e2d1371773ce51caaa4a95a1419e73d\"",
+      "etag": "\"ff2650931a1f7e511a2d0a923c4efa0d605f05b0d06832d9d427077a0ff0e3dd\"",
       "result": "main"
     },
+    "repos/ZzEdovec/onlinefix-linux/commits/main": {
+      "etag": "\"82d6c87754a0523d63ef6350c8f445174f27df5b024ab5b32855143c5f904cd9\"",
+      "result": "86528986f71c3da0972a670c08feb0bb70a3dbe2"
+    },
+    "repos/ZzEdovec/onlinefix-linux/commits/v2.7.1": {
+      "etag": "\"82d6c87754a0523d63ef6350c8f445174f27df5b024ab5b32855143c5f904cd9\"",
+      "result": "86528986f71c3da0972a670c08feb0bb70a3dbe2"
+    },
+    "repos/ZzEdovec/onlinefix-linux/compare/86528986f71c3da0972a670c08feb0bb70a3dbe2...86528986f71c3da0972a670c08feb0bb70a3dbe2?per_page=1": {
+      "etag": "\"7cfa2b555441fbfab06bb6282dfc547229321472bbdc1a3341e377f96ff5ec52\"",
+      "result": [
+        0,
+        0
+      ]
+    },
     "repos/ZzEdovec/onlinefix-linux/releases/latest": {
-      "etag": "\"f932a7b4cf2e869193ccb89c603c2587801ec3949a2b92eff32ffba08a0a876f\"",
+      "etag": "\"8f0ac242ab3c836bb8b3fddb5f43afc8779fc1703f256293f1740082c8fd7b0b\"",
       "result": {
         "assets": [
           {
@@ -412,11 +473,26 @@
       }
     },
     "repos/lgse/strata": {
-      "etag": "\"490888f4e3ef6fc087098e6c4e0f88ff53dbbb93c1c8f63ba3bd7b77a3ae227a\"",
+      "etag": "\"7f2d93b54a5f4c766c01804607ebb87af834fa646219c504838e6e6274f7c44a\"",
       "result": "main"
     },
+    "repos/lgse/strata/commits/main": {
+      "etag": "\"43a22747998d62d206f222191c992784fa66cf2b737a70d36bf32fe9a9496989\"",
+      "result": "53fbf4034631a59da34fa904a63e5d319ac5734d"
+    },
+    "repos/lgse/strata/commits/v1.2.2": {
+      "etag": "\"eafbba397e3b79ece0e6496e4d066570c9f15fbb68c85ff12d6755019e2c19c3\"",
+      "result": "ed544cf3bbb3968299ed8223148a65823739d48f"
+    },
+    "repos/lgse/strata/compare/ed544cf3bbb3968299ed8223148a65823739d48f...53fbf4034631a59da34fa904a63e5d319ac5734d?per_page=1": {
+      "etag": "\"f05abf0ba96195575b8b939b9bb319635467234c5ee7cfc7337de12ff199d0c6\"",
+      "result": [
+        3,
+        0
+      ]
+    },
     "repos/lgse/strata/releases/latest": {
-      "etag": "\"9a320c78245d4266bb96e608374bae786fd24106b0f330a9b6b05477cc42eccf\"",
+      "etag": "\"b0e310abe25623aa2eb336f2fc0882683bd39246eebb264497499b17f1de162f\"",
       "result": {
         "assets": [
           {
@@ -485,11 +561,26 @@
       }
     },
     "repos/miuuyy/codex-chatgpt-web": {
-      "etag": "\"d9aabbe71d87359e98ba8801e420b17f68b1268546af234b0bc7dbbb535bd547\"",
+      "etag": "\"4e4fd611e7b91954a0ef0924361c8733065d13f42add77ec8d06b0ebdef52c8f\"",
       "result": "main"
     },
+    "repos/miuuyy/codex-chatgpt-web/commits/main": {
+      "etag": "\"163e958ec7a930647c4f62a458ca127aab2471115077a24a18f8d40b338ed5ff\"",
+      "result": "065a478e380c75080d2d304db5db46915a160a92"
+    },
+    "repos/miuuyy/codex-chatgpt-web/commits/v6.2.0": {
+      "etag": "\"031d5754a13ecedfc448279326225080e063521bddb85c520a7a3933bdcdff34\"",
+      "result": "fc701f6fbcff9fb65f679445389aca0c60410271"
+    },
+    "repos/miuuyy/codex-chatgpt-web/compare/fc701f6fbcff9fb65f679445389aca0c60410271...065a478e380c75080d2d304db5db46915a160a92?per_page=1": {
+      "etag": "\"0948ea8d7c873b73ac87ead0fb2adc32002da64e26c3050e7adba85a8dae6ba7\"",
+      "result": [
+        1,
+        0
+      ]
+    },
     "repos/miuuyy/codex-chatgpt-web/releases/latest": {
-      "etag": "\"956a8c64593ff0f02b449450c7550a4b76de0d56f41c2a6a0ab9fa7a806ae45a\"",
+      "etag": "\"c425cee66e0da675f433aebd85440811aefee0479065ca0581dbb1bb1d307736\"",
       "result": {
         "assets": [
           {
@@ -598,11 +689,26 @@
       }
     },
     "repos/oraios/serena": {
-      "etag": "\"aab5c3467b0562b515460e87e871bd1e751a083a78430ed2aac88b119908a09e\"",
+      "etag": "\"05449f56e70918cd0b7c6ccfa9aad4673137b9da5b9fa741f265c36f01faa432\"",
       "result": "main"
     },
+    "repos/oraios/serena/commits/main": {
+      "etag": "\"24f2a51adfe73e60ddce11d0be1912a3b6c1723669bb333d11d2f25cdb376458\"",
+      "result": "46f5dca7a0847be965bee988b4efa3ca14cedb3b"
+    },
+    "repos/oraios/serena/commits/v2.1.0": {
+      "etag": "\"43b12fed859936a46bd3d0f2039331d2c0c91b15f6b9c3f99427cfcbd78de049\"",
+      "result": "5e4f5cd173c7ff3eed37ee3f1de6c266b937c5dc"
+    },
+    "repos/oraios/serena/compare/5e4f5cd173c7ff3eed37ee3f1de6c266b937c5dc...46f5dca7a0847be965bee988b4efa3ca14cedb3b?per_page=1": {
+      "etag": "\"690c991e23417db04df2f9d3a6cab6aaece97c25c5b77d3678cb535a5cf35396\"",
+      "result": [
+        79,
+        0
+      ]
+    },
     "repos/oraios/serena/releases/latest": {
-      "etag": "\"214834e59326f3caf7b5f495f4d405169dac0c39d42f90ab21a3bffd8ded626d\"",
+      "etag": "\"881f7c1604c622e81bda57db32993d0cb44d0d5423593e64354c81475f9dccdf\"",
       "result": {
         "assets": [],
         "date": "2026-10-19T17:30:43Z",
@@ -610,26 +716,26 @@
       }
     },
     "repos/xjoker/codex-switch": {
-      "etag": "\"29538440466a91e4cbdda2c18949382d1b3c7e244af7f67b6cc3511f6a3659f6\"",
+      "etag": "\"22b8b4082487b16b252440e51a9fea3851800a2158a846a17d695b670bb02aa5\"",
       "result": "master"
     },
     "repos/xjoker/codex-switch/commits/master": {
-      "etag": "\"c8a58d80b405336619402a9fa6ffa806abd46c75caef38c622161b94f79535dc\"",
+      "etag": "\"f8c67f30192b697d11cf9ed59810c0eb84782d1ef33f0b68c576aee1f5e99c24\"",
       "result": "fe14af0d6b9317a464493816f8bd074eccfae785"
     },
     "repos/xjoker/codex-switch/commits/v20261001.5.0": {
-      "etag": "\"3fce6d6edc94bf3cbd72d00cf2b236244f970b25bb91a4b035b550d1edaaa78f\"",
+      "etag": "\"cc7b89b12ca0302ffb90fcd8bd9a37d5f12c199cb4fa3a4f82a995962d91b5b5\"",
       "result": "629d3b6c26036d1bd46898591a1a5e64544bc045"
     },
     "repos/xjoker/codex-switch/compare/629d3b6c26036d1bd46898591a1a5e64544bc045...fe14af0d6b9317a464493816f8bd074eccfae785?per_page=1": {
-      "etag": "\"a05152505ba865e20d770be8b78ee0dfba2d1d85ce5e43c03410c82d56c32cb2\"",
+      "etag": "\"5a442150b0bc5e3eeb0e9f5d6079020e03bf08b7b748380a294e7d6df0f8173f\"",
       "result": [
         1,
         0
       ]
     },
     "repos/xjoker/codex-switch/releases/latest": {
-      "etag": "\"e493b97ea070366cc70157728d33a7fa388ca15d4e92dfecbc22cfad0de61c20\"",
+      "etag": "\"f8c2e2b9a4f30f379c8af11605e130635830fe793fa550935dcf20e32737817a\"",
       "result": {
         "assets": [
           {
@@ -720,14 +826,14 @@
   },
   "packages": {
     "codebase-memory-mcp": {
-      "attemptedAt": "2026-11-30T00:02:52+00:00",
-      "checkedAt": "2026-11-30T00:02:52+00:00",
-      "fingerprint": "ffba468688dbc3fa3ec0",
-      "lastBuildAt": "2026-11-30T00:02:52+00:00",
-      "message": "Release upload or cache export failed",
+      "attemptedAt": "2026-11-30T00:12:29+00:00",
+      "checkedAt": "2026-11-30T00:12:29+00:00",
+      "fingerprint": "327433a839c5c10c9f2e",
+      "lastBuildAt": "2026-11-30T00:12:29+00:00",
+      "message": "",
       "published": {},
-      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326522232",
-      "status": "error",
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46327480589",
+      "status": "building",
       "upstream": {
         "ahead": 1684,
         "branch": "main",
@@ -737,14 +843,14 @@
       }
     },
     "codex-chatgpt-web": {
-      "attemptedAt": "2026-11-30T00:02:52+00:00",
-      "checkedAt": "2026-11-30T00:02:52+00:00",
-      "fingerprint": "035d9ae937ef8e61d127",
-      "lastBuildAt": "2026-11-30T00:02:52+00:00",
-      "message": "Release upload or cache export failed",
+      "attemptedAt": "2026-11-30T00:12:29+00:00",
+      "checkedAt": "2026-11-30T00:12:29+00:00",
+      "fingerprint": "46e0331eceaf0a747596",
+      "lastBuildAt": "2026-11-30T00:12:29+00:00",
+      "message": "",
       "published": {},
-      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326522232",
-      "status": "error",
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46327480589",
+      "status": "building",
       "upstream": {
         "ahead": 1,
         "branch": "main",
@@ -754,14 +860,14 @@
       }
     },
     "codex-switch": {
-      "attemptedAt": "2026-11-30T00:11:10+00:00",
-      "checkedAt": "2026-11-30T00:11:10+00:00",
-      "fingerprint": "f76a8354540cf556ac60",
-      "lastBuildAt": "2026-11-30T00:11:10+00:00",
-      "message": "Release upload or cache export failed",
+      "attemptedAt": "2026-11-30T00:12:29+00:00",
+      "checkedAt": "2026-11-30T00:12:29+00:00",
+      "fingerprint": "0d66d8f0f50ae03651bf",
+      "lastBuildAt": "2026-11-30T00:12:29+00:00",
+      "message": "",
       "published": {},
-      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326691583",
-      "status": "error",
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46327480589",
+      "status": "building",
       "upstream": {
         "ahead": 1,
         "branch": "master",
@@ -771,14 +877,14 @@
       }
     },
     "faf-client-bin": {
-      "attemptedAt": "2026-11-30T00:02:52+00:00",
-      "checkedAt": "2026-11-30T00:02:52+00:00",
-      "fingerprint": "fee4304df8cf0b8c12d8",
-      "lastBuildAt": "2026-11-30T00:02:52+00:00",
-      "message": "Release upload or cache export failed",
+      "attemptedAt": "2026-11-30T00:12:29+00:00",
+      "checkedAt": "2026-11-30T00:12:29+00:00",
+      "fingerprint": "f9bbeec1f3e68376fbfa",
+      "lastBuildAt": "2026-11-30T00:12:29+00:00",
+      "message": "",
       "published": {},
-      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326522232",
-      "status": "error",
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46327480589",
+      "status": "building",
       "upstream": {
         "ahead": 5,
         "branch": "develop",
@@ -788,14 +894,14 @@
       }
     },
     "onlinefix-linux-launcher": {
-      "attemptedAt": "2026-11-30T00:02:52+00:00",
-      "checkedAt": "2026-11-30T00:02:52+00:00",
-      "fingerprint": "8286ef952e2731eaf3ff",
-      "lastBuildAt": "2026-11-30T00:02:52+00:00",
-      "message": "Build or smoke test failed",
+      "attemptedAt": "2026-11-30T00:12:29+00:00",
+      "checkedAt": "2026-11-30T00:12:29+00:00",
+      "fingerprint": "52413b92fe4f37d5e283",
+      "lastBuildAt": "2026-11-30T00:12:29+00:00",
+      "message": "",
       "published": {},
-      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326522232",
-      "status": "error",
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46327480589",
+      "status": "building",
       "upstream": {
         "ahead": 0,
         "branch": "main",
@@ -805,14 +911,14 @@
       }
     },
     "proton-cachyos": {
-      "attemptedAt": "2026-11-30T00:02:52+00:00",
-      "checkedAt": "2026-11-30T00:02:52+00:00",
-      "fingerprint": "a4cdd7e6b79415191ed6",
-      "lastBuildAt": "2026-11-30T00:02:52+00:00",
-      "message": "Release upload or cache export failed",
+      "attemptedAt": "2026-11-30T00:12:29+00:00",
+      "checkedAt": "2026-11-30T00:12:29+00:00",
+      "fingerprint": "1fac3da09e55bd68be80",
+      "lastBuildAt": "2026-11-30T00:12:29+00:00",
+      "message": "",
       "published": {},
-      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326522232",
-      "status": "error",
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46327480589",
+      "status": "building",
       "upstream": {
         "ahead": null,
         "branch": "cachyos_main",
@@ -822,14 +928,14 @@
       }
     },
     "proton-cachyos-nightly": {
-      "attemptedAt": "2026-11-30T00:02:52+00:00",
-      "checkedAt": "2026-11-30T00:02:52+00:00",
-      "fingerprint": "729cce2b81f02fc8ea88",
-      "lastBuildAt": "2026-11-30T00:02:52+00:00",
-      "message": "Release upload or cache export failed",
+      "attemptedAt": "2026-11-30T00:12:29+00:00",
+      "checkedAt": "2026-11-30T00:12:29+00:00",
+      "fingerprint": "b31643e80b72c858afc4",
+      "lastBuildAt": "2026-11-30T00:12:29+00:00",
+      "message": "",
       "published": {},
-      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326522232",
-      "status": "error",
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46327480589",
+      "status": "building",
       "upstream": {
         "ahead": null,
         "branch": "cachyos_11.0_release/dev",
@@ -839,14 +945,14 @@
       }
     },
     "serena": {
-      "attemptedAt": "2026-11-30T00:02:52+00:00",
-      "checkedAt": "2026-11-30T00:02:52+00:00",
-      "fingerprint": "8745505847024d2b9ed7",
-      "lastBuildAt": "2026-11-30T00:02:52+00:00",
-      "message": "Release upload or cache export failed",
+      "attemptedAt": "2026-11-30T00:12:29+00:00",
+      "checkedAt": "2026-11-30T00:12:29+00:00",
+      "fingerprint": "41df149d8262c56252e4",
+      "lastBuildAt": "2026-11-30T00:12:29+00:00",
+      "message": "",
       "published": {},
-      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326522232",
-      "status": "error",
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46327480589",
+      "status": "building",
       "upstream": {
         "ahead": 79,
         "branch": "main",
@@ -856,14 +962,14 @@
       }
     },
     "strata": {
-      "attemptedAt": "2026-11-30T00:02:52+00:00",
-      "checkedAt": "2026-11-30T00:02:52+00:00",
-      "fingerprint": "fcb544569fa9ee055864",
-      "lastBuildAt": "2026-11-30T00:02:52+00:00",
-      "message": "Release upload or cache export failed",
+      "attemptedAt": "2026-11-30T00:12:29+00:00",
+      "checkedAt": "2026-11-30T00:12:29+00:00",
+      "fingerprint": "a6b0998caa13bd7f9308",
+      "lastBuildAt": "2026-11-30T00:12:29+00:00",
+      "message": "",
       "published": {},
-      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326522232",
-      "status": "error",
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46327480589",
+      "status": "building",
       "upstream": {
         "ahead": 3,
         "branch": "main",
