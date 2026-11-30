@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>nix-repo package status</title>
+<style>
+  body { color-scheme: light dark; font: 1rem system-ui; max-width: 75rem; margin: 2rem auto; padding: 0 1rem; }
+  section { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; padding: .7rem; border-bottom: 1px solid GrayText; vertical-align: top; }
+  small { display: block; }
+</style>
+<h1>nix-repo package status</h1>
+<p><a href="https://github.com/Frysuni/nix-repo#readme">Install and configure</a></p>
+<p id="error" role="status"></p>
+<section>
+  <table>
+    <thead>
+      <tr><th>Package</th><th>Published</th><th>Build</th><th>Upstream</th><th>Checked</th></tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</section>
+<script>
+  function link(text, url) {
+    if (!url?.startsWith("https://github.com/")) return document.createTextNode(text);
+    const anchor = document.createElement("a");
+    anchor.textContent = text;
+    anchor.href = url;
+    return anchor;
+  }
+
+  function time(iso) {
+    return iso ? new Date(iso).toLocaleString() : "Pending";
+  }
+
+  function render(rows) {
+    const tbody = document.querySelector("tbody");
+    for (const [name, row] of Object.entries(rows)) {
+      const published = row.published ?? {};
+      const upstream = row.upstream ?? {};
+      const tr = tbody.insertRow();
+      tr.insertCell().textContent = name;
+      const release = tr.insertCell();
+      release.append(link(published.version ?? "Pending", published.releaseUrl));
+      if (published.publishedAt) release.append(document.createElement("small"));
+      if (published.publishedAt) release.lastChild.textContent = time(published.publishedAt);
+      const build = tr.insertCell();
+      build.append(link(row.status, row.runUrl));
+      if (row.message) {
+        const detail = document.createElement("small");
+        detail.textContent = row.message;
+        build.append(detail);
+      }
+      const origin = tr.insertCell();
+      if (upstream.repo) {
+        const repo = "https://github.com/" + upstream.repo;
+        origin.append(link(upstream.release ?? "Releases", repo + "/releases"));
+        if (upstream.head) {
+          origin.append(" · ", link(upstream.head.slice(0, 8), repo + "/commit/" + upstream.head));
+        }
+      }
+      tr.insertCell().textContent = time(row.checkedAt);
+    }
+  }
+
+  const data = "https://raw.githubusercontent.com/Frysuni/nix-repo/gh-pages/status.json";
+  fetch(data)
+    .then(response => {
+      if (!response.ok) throw new Error("Status is temporarily unavailable.");
+      return response.json();
+    })
+    .then(render)
+    .catch(error => { document.querySelector("#error").textContent = error.message; });
+</script>
+</html>

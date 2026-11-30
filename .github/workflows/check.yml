@@ -1,0 +1,26 @@
+name: Check repository
+
+on:
+  pull_request:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: cachix/install-nix-action@v31
+        with:
+          install_url: https://releases.nixos.org/nix/nix-2.35.6/install
+      - name: Check update policy and Nix syntax
+        run: |
+          python3 ci/update.py --self-test
+          git ls-files -z '*.nix' | xargs -0 -n1 nix-instantiate --parse >/dev/null
+          nix eval --json --no-update-lock-file .#packages.x86_64-linux --apply builtins.attrNames

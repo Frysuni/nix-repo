@@ -1,0 +1,56 @@
+{
+  "codex-chatgpt-web": {
+    "repo": "miuuyy/codex-chatgpt-web",
+    "asset": "^codex-web-gpt-.*-linux-x64[.]AppImage$",
+    "mainProgram": "codex-web-gpt"
+  },
+  "strata": {
+    "repo": "lgse/strata",
+    "asset": "^strata-.*-x86_64-unknown-linux-gnu[.]tar[.]gz$",
+    "head": "upstream",
+    "mainProgram": "strata"
+  },
+  "serena": {
+    "repo": "oraios/serena",
+    "head": "upstream",
+    "mainProgram": "serena",
+    "integration": "mcp",
+    "args": ["start-mcp-server", "--context=codex", "--project-from-cwd", "--open-web-dashboard=false"]
+  },
+  "codebase-memory-mcp": {
+    "repo": "DeusData/codebase-memory-mcp",
+    "asset": "^codebase-memory-mcp-linux-amd64-portable[.]tar[.]gz$",
+    "head": "nix",
+    "mainProgram": "codebase-memory-mcp",
+    "integration": "mcp",
+    "args": []
+  },
+  "codex-switch": {
+    "repo": "xjoker/codex-switch",
+    "asset": "^cs-linux-amd64[.]tar[.]gz$",
+    "mainProgram": "codex-switch"
+  },
+  "onlinefix-linux-launcher": {
+    "repo": "ZzEdovec/onlinefix-linux",
+    "asset": "^OFMELauncher[.]jar$",
+    "mainProgram": "onlinefix-linux-launcher"
+  },
+  "faf-client-bin": {
+    "repo": "FAForever/downlords-faf-client",
+    "asset": "^faf_unix_.*[.]tar[.]gz$",
+    "mainProgram": "faf-client"
+  },
+  "proton-cachyos": {
+    "repo": "CachyOS/proton-cachyos",
+    "asset": "^proton-.*-x86_64[.]tar[.]xz$",
+    "integration": "steam"
+  },
+  "proton-cachyos-nightly": {
+    "directory": "proton-cachyos",
+    "repo": "CachyOS/proton-cachyos",
+    "asset": "^proton-.*-x86_64[.]tar[.]xz$",
+    "channel": "nightly",
+    "branch": "cachyos_11.0_release/dev",
+    "integration": "steam"
+  }
+}

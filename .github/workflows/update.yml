@@ -1,0 +1,174 @@
+name: Update packages
+
+on:
+  schedule:
+    - cron: '13,43 * * * *'
+  workflow_dispatch:
+    inputs:
+      package:
+        description: Package name (empty checks the whole catalog)
+        type: string
+      force:
+        description: Retry even if the candidate was recently built
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-packages
+  cancel-in-progress: false
+
+env:
+  SITE: ${{ github.workspace }}/site
+
+jobs:
+  discover:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v6
+      - run: bash ci/site.sh checkout
+      - name: Discover upstream candidates
+        id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PACKAGE: ${{ inputs.package }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          args=(--site "$SITE")
+          if [[ -n "$PACKAGE" ]]; then args+=(--package "$PACKAGE"); fi
+          if [[ "$FORCE" == true ]]; then args+=(--force); fi
+          python3 ci/update.py "${args[@]}"
+          printf 'matrix=%s\n' "$(jq -c . plan.json)" >> "$GITHUB_OUTPUT"
+          bash ci/site.sh push 'Update upstream and build status'
+      - uses: actions/upload-artifact@v7
+        if: steps.plan.outputs.matrix != '[]'
+        with:
+          name: plan
+          path: plan.json
+          retention-days: 1
+
+  build:
+    needs: discover
+    if: needs.discover.outputs.matrix != '[]'
+    name: Build ${{ matrix.candidate.name }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        candidate: ${{ fromJSON(needs.discover.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: cachix/install-nix-action@v31
+        with:
+          install_url: https://releases.nixos.org/nix/nix-2.35.6/install
+          extra_nix_config: |
+            trusted-users = root runner
+      - name: Build and export runtime closure
+        env:
+          CANDIDATE: ${{ toJSON(matrix.candidate) }}
+        run: python3 ci/build.py "$CANDIDATE" "$RUNNER_TEMP/package"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: package-${{ matrix.candidate.name }}
+          path: ${{ runner.temp }}/package
+          if-no-files-found: error
+          retention-days: 1
+          compression-level: 0
+
+  stage:
+    needs: [discover, build]
+    if: ${{ !cancelled() && needs.discover.result == 'success' && needs.discover.outputs.matrix != '[]' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    permissions:
+      contents: write
+      pages: read
+    outputs:
+      upload: ${{ steps.stage.outputs.upload }}
+    steps:
+      - uses: actions/checkout@v6
+      - run: bash ci/site.sh checkout
+      - uses: actions/download-artifact@v8
+        with:
+          name: plan
+      - uses: actions/download-artifact@v8
+        if: needs.build.result != 'skipped'
+        continue-on-error: true
+        with:
+          pattern: package-*
+          path: ${{ runner.temp }}/results
+      - uses: cachix/install-nix-action@v31
+        with:
+          install_url: https://releases.nixos.org/nix/nix-2.35.6/install
+      - name: Sign and publish NARs
+        id: stage
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NIX_CACHE_SIGNING_KEY: ${{ secrets.NIX_CACHE_SIGNING_KEY }}
+        run: |
+          results="$RUNNER_TEMP/results"
+          if [[ -d "$results" ]]; then
+            for item in "$results"/package-*; do
+              if [[ -d "$item" ]]; then mv "$item" "$results/${item##*/package-}"; fi
+            done
+          fi
+          python3 ci/publish.py stage "$SITE" "$results"
+          bash ci/site.sh push 'Stage binary cache index'
+          printf 'upload=%s\n' "$(jq -c 'length > 0' staged.json)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v7
+        if: steps.stage.outputs.upload == 'true'
+        with:
+          name: staged
+          path: staged.json
+          retention-days: 1
+      - uses: actions/upload-pages-artifact@v4
+        if: steps.stage.outputs.upload == 'true'
+        with:
+          path: ${{ env.SITE }}
+
+  pages:
+    needs: stage
+    if: needs.stage.outputs.upload == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: pages
+
+  promote:
+    needs: [stage, pages]
+    if: needs.pages.result == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - run: bash ci/site.sh checkout
+      - uses: actions/download-artifact@v8
+        with:
+          name: staged
+      - uses: cachix/install-nix-action@v31
+        with:
+          install_url: https://releases.nixos.org/nix/nix-2.35.6/install
+      - name: Restore published closures and update the catalog
+        run: |
+          python3 ci/publish.py promote "$SITE" staged.json
+          bash ci/site.sh push 'Report public cache verification'
