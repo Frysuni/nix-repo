@@ -2,10 +2,6 @@
   lib,
 
   fetchurl,
-  autoPatchelfHook,
-  jsoncpp,
-  cryptopp,
-  stdenv,
   stdenvNoCC,
   makeWrapper,
   makeDesktopItem,
@@ -103,12 +99,7 @@ stdenvNoCC.mkDerivation rec {
   openjdk = if head || lib.versionAtLeast version "2025.9.3" then openjdk25 else openjdk21;
 
   preferLocalBuild = true;
-  nativeBuildInputs = [ makeWrapper ] ++ lib.optional head autoPatchelfHook;
-  buildInputs = lib.optionals head [
-    jsoncpp
-    cryptopp
-    stdenv.cc.cc.lib
-  ];
+  nativeBuildInputs = [ makeWrapper ];
 
   installPhase = ''
     runHook preInstall
