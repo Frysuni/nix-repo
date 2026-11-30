@@ -812,7 +812,7 @@
         "version": "macos-26-20260722-484daf4e"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46354274749",
-      "status": "building",
+      "status": "verifying",
       "upstream": {
         "ahead": 0,
         "branch": "v2",
