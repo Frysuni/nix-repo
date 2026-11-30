@@ -75,13 +75,13 @@ extra-trusted-public-keys = <строка из cache.pub>
 
 | Пакет | Источник и упаковка |
 | --- | --- |
-| Codex ChatGPT Web | Официальный Linux AppImage. CI извлекает его, патчит интерпретатор Bun и пересчитывает манифест runtime. В пакет входят команда `codex-web-gpt`, desktop entry и иконка. |
+| Codex ChatGPT Web | Официальный Linux AppImage или AppImage из upstream-сборки HEAD. CI извлекает его, патчит интерпретатор Bun и пересчитывает манифест runtime. В пакет входят команда `codex-web-gpt`, desktop entry и иконка. |
 | Strata | Официальный tarball с готовым ELF или сборка по upstream flake. Nix-обёртка подключает GTK и GStreamer. Системный модуль включает GVfs по умолчанию. |
 | Serena | Опубликованный upstream flake на закреплённом HEAD с Python-зависимостями из его lock. В Home Manager регистрируется команда `serena start-mcp-server` с контекстом Codex. |
-| Codebase Memory MCP | Закреплённый HEAD, собранный через upstream `scripts/build.sh`, или официальный portable tarball при выборе релиза. Home Manager регистрирует MCP по stdio. |
-| Codex Switch | Официальный `cs-linux-amd64.tar.gz`. В архиве пакета остаются executable и лицензии. Рецепт находится здесь, upstream для обновлений — `xjoker/codex-switch`. |
-| OnlineFix Linux Launcher | Официальный `OFMELauncher.jar` и закреплённый Liberica Full JRE 8 с JavaFX из AUR-метаданных. Обёртка запускает Java через `steam-run`. |
-| FAF Client | Готовый `faf_unix_*.tar.gz`, wrapper из nix-gaming и OpenJDK. Пакет включает desktop entry и `faf-client-setup`. Пути к игре, Wine prefix и Proton задаются в настройках FAF. |
+| Codebase Memory MCP | Закреплённый HEAD, собранный через upstream `scripts/build.sh`, или официальный portable tarball при выборе релиза. Home Manager регистрирует MCP по stdio. Для Codex с Home Manager включите `programs.codex.enableMcpIntegration`. |
+| Codex Switch | Официальный `cs-linux-amd64.tar.gz` или сборка Cargo по HEAD. В архиве пакета остаются executable и лицензии. Рецепт находится здесь, upstream для обновлений — `xjoker/codex-switch`. |
+| OnlineFix Linux Launcher | Официальный `OFMELauncher.jar` и закреплённый Liberica Full JRE 8 с JavaFX из AUR-метаданных. Обёртка запускает Java через `steam-run`. Источник обновлений — релизы, поскольку upstream описывает ручную сборку в DevelNext. |
+| FAF Client | Готовый `faf_unix_*.tar.gz`, wrapper из nix-gaming и OpenJDK. Для HEAD используется Gradle-рецепт nix-gaming. Пакет включает desktop entry и `faf-client-setup`. Пути к игре, Wine prefix и Proton задаются в настройках FAF. |
 | Proton-CachyOS | Готовый x86_64 архив upstream для Steam Linux Runtime. Stable и nightly имеют свои атрибуты. Оба предоставляют `steamcompattool` без изменений в самом Proton. |
 
 ## Как работает публикация

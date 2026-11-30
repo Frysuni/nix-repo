@@ -6,6 +6,7 @@ from pathlib import Path
 import shutil
 import subprocess
 import tempfile
+import time
 
 from update import CATALOG, NOW, PUBLISHED, public_status, read, run, write
 
@@ -148,7 +149,11 @@ def promote(site, staged_path):
             row = state["packages"][name]
             verify = ["nix", "copy", "--store", f"local?root={store}", "--from", CACHE, *config, *entry["outputs"].values()]
             # A publication is selectable only after the public cache restores every output.
-            if subprocess.run(verify).returncode:
+            restored = subprocess.run(verify).returncode == 0
+            if not restored:
+                time.sleep(15)
+                restored = subprocess.run(verify).returncode == 0
+            if not restored:
                 row.update(status="error", message="Public cache restore failed")
                 continue
             published[name] = {key: value for key, value in entry.items() if key != "name"}

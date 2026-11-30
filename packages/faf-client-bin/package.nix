@@ -22,6 +22,7 @@
   pciutils,
   util-linux,
   source,
+  python3,
 }:
 let
   pname = "faf-client-bin";
@@ -119,6 +120,12 @@ stdenvNoCC.mkDerivation rec {
     ln -s ../natives/faf-uid $out/lib/faf-client/lib/faf-uid
     cp ${./faf-client-setup.py} $out/bin/faf-client-setup
     chmod +x $out/bin/faf-client-setup
+    sed -i '1,2c\#!${
+      python3.withPackages (ps: [
+        ps.vdf
+        ps.xdg
+      ])
+    }/bin/python3' "$out/bin/faf-client-setup"
 
     mkdir $out/share
     cp -r ${desktopItem}/share/* $out/share/

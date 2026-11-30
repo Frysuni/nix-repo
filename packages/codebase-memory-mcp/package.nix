@@ -30,6 +30,7 @@ in
   buildPhase = ''
     runHook preBuild
     patchShebangs scripts
+    export CCACHE_DIR="$TMPDIR/ccache"
     scripts/build.sh --version "${source.version}" "CC=$CC" "CXX=$CXX"
     runHook postBuild
   '';

@@ -74,6 +74,15 @@ jobs:
           install_url: https://releases.nixos.org/nix/nix-2.35.6/install
           extra_nix_config: |
             trusted-users = root runner
+      - uses: oven-sh/setup-bun@v2
+        if: matrix.candidate.source.kind == 'head' && matrix.candidate.headMode == 'appimage'
+        with:
+          bun-version: 1.4.0
+      - name: Install upstream AppImage build dependencies
+        if: matrix.candidate.source.kind == 'head' && matrix.candidate.headMode == 'appimage'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y meson ninja-build pkg-config libglib2.0-dev libgdk-pixbuf-2.0-dev binutils
       - name: Build and export runtime closure
         env:
           CANDIDATE: ${{ toJSON(matrix.candidate) }}

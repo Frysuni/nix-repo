@@ -6,12 +6,12 @@ import os
 from pathlib import Path
 import subprocess
 import tempfile
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
 
 from update import run, write
-import time
 
 OFFICIAL = "https://cache.nixos.org/"
 CI_CACHIX = "https://nix-gaming.cachix.org"
@@ -117,12 +117,15 @@ def build(candidate, destination):
     extra = ["--no-update-lock-file"]
     if source["kind"] == "head" and candidate["headMode"] == "upstream":
         extra = ["--override-input", "upstream", f"github:{candidate['repo']}/{source['sha']}"]
+    elif source["kind"] == "head" and candidate["headMode"] == "appimage":
+        subprocess.run(["bash", "ci/build-codex-appimage.sh", source["url"], str(directory.resolve())], check=True)
     else:
         digest = source.get("digest")
         if digest and digest.startswith("sha256:"):
             source["hash"] = run("nix", "hash", "convert", "--hash-algo", "sha256", "--to", "sri", digest.split(":", 1)[1])
         else:
-            digest = run("nix-prefetch-url", "--type", "sha256", source["url"])
+            unpack = ["--unpack"] if source["kind"] == "head" and candidate["headMode"] == "unpacked" else []
+            digest = run("nix-prefetch-url", "--type", "sha256", *unpack, source["url"])
             source["hash"] = run("nix", "hash", "convert", "--hash-algo", "sha256", "--to", "sri", digest)
     write(directory / "source.json", source)
 

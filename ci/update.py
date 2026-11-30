@@ -144,7 +144,6 @@ def plan(site, selected, force):
         current = published.get(name, {})
         row["published"] = {key: val for key, val in current.items() if key in ("version", "publishedAt", "releaseUrl")}
         row["attemptedAt"] = NOW.isoformat()
-        row["runUrl"] = run_url
         if row.get("status") in ("building", "verifying"):
             row["status"] = "error"
             row["message"] = "Previous workflow ended before publication"
@@ -181,6 +180,8 @@ def plan(site, selected, force):
             identity = {
                 "source": source, "recipe": recipe,
                 "builder": run("git", "hash-object", "ci/build.py"),
+                **({"appimageBuilder": run("git", "hash-object", "ci/build-codex-appimage.sh")}
+                   if source["kind"] == "head" and spec.get("head") == "appimage" else {}),
             }
             fingerprint = hashlib.sha256(json.dumps(identity, sort_keys=True).encode()).hexdigest()[:20]
             if not force and current.get("fingerprint") == fingerprint:
@@ -199,7 +200,7 @@ def plan(site, selected, force):
                 age = NOW - datetime.fromisoformat(last_build)
                 if (source["kind"] == "head" or row.get("fingerprint") == fingerprint) and age < timedelta(hours=2):
                     continue
-            row.update(status="building", message="", fingerprint=fingerprint, lastBuildAt=NOW.isoformat())
+            row.update(status="building", message="", fingerprint=fingerprint, lastBuildAt=NOW.isoformat(), runUrl=run_url)
             candidates.append({
                 "name": name,
                 "directory": directory,
@@ -210,7 +211,7 @@ def plan(site, selected, force):
                 **{key: spec[key] for key in ("mainProgram", "integration", "args") if key in spec},
             })
         except (OSError, subprocess.CalledProcessError, ValueError, KeyError) as error:
-            row.update(status="error", message=str(error))
+            row.update(status="error", message=str(error), runUrl=run_url)
             print(f"{name}: {error}", flush=True)
 
     # Prevent a growing lookup cache from accumulating one entry per historical tag.

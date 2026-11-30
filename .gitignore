@@ -3,3 +3,4 @@
 __pycache__/
 /plan.json
 /site/
+/packages/codex-chatgpt-web/payload.AppImage
