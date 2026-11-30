@@ -123,6 +123,20 @@
     "sha": "46f5dca7a0847be965bee988b4efa3ca14cedb3b",
     "version": "unstable-46f5dca7a084"
   },
+  "sshub": {
+    "archive": {
+      "hash": "sha256-z/Fl/GUVpteYpV8XQep75Pn9QSCyBtfi0hhdOYc/6ww=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/sshub-unstable-2855853f206c-0f19ffd9d62ca420f818-cff165fc6515/sshub-linux-x64.tar.gz"
+    },
+    "fingerprint": "0f19ffd9d62ca420f818",
+    "kind": "head",
+    "mainProgram": "sshub",
+    "publishedAt": "2026-11-30T05:29:27+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/sshub-unstable-2855853f206c-0f19ffd9d62ca420f818-cff165fc6515",
+    "repo": "Petyok/SSHub",
+    "sha": "2855853f206c74872130ca9777cb81ba83c2b9aa",
+    "version": "unstable-2855853f206c"
+  },
   "strata": {
     "archive": {
       "hash": "sha256-OpVZKS/FzR4AOMV+7mUmke37o1Cb2sXqVUJNkbv5rfQ=",
