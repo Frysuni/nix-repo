@@ -72,7 +72,8 @@ jobs:
       - uses: ./.github/actions/setup-nix
         with:
           config: |
-            trusted-users = root runner
+            extra-substituters = https://nix-gaming.cachix.org
+            extra-trusted-public-keys = nix-gaming.cachix.org-1:nbjlureqMbRAxR1gJ/f3hxemL9svXaZF/Ees8vCUUs4=
       - uses: oven-sh/setup-bun@v2
         if: matrix.candidate.source.kind == 'head' && matrix.candidate.headMode == 'appimage'
         with:

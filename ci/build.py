@@ -11,9 +11,6 @@ import urllib.parse
 
 from update import run, write
 
-CI_CACHIX = "https://nix-gaming.cachix.org"
-
-
 def nix(*args, **kwargs):
     return subprocess.run(["nix", *args], check=True, text=True, **kwargs)
 
@@ -86,11 +83,8 @@ def portable_head(candidate, directory, archive):
     source["hash"], _ = prefetch(source["url"], unpack=candidate["headMode"] in ("unpacked", "upstream"))
     write(directory / "source.json", source)
 
-    # The supplied Nixpkgs cache is active by default.
     result = nix(
         "build", "--no-link", "--json", "--print-build-logs", "--no-update-lock-file", f"path:{directory.resolve()}#default",
-        "--extra-substituters", CI_CACHIX, "--extra-trusted-public-keys",
-        "nix-gaming.cachix.org-1:nbjlureqMbRAxR1gJ/f3hxemL9svXaZF/Ees8vCUUs4=",
         stdout=subprocess.PIPE,
     )
     output = Path(json.loads(result.stdout)[0]["outputs"]["out"])
