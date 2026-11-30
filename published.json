@@ -153,14 +153,14 @@
   },
   "vicinae": {
     "archive": {
-      "hash": "sha256-n1c90EOJaTobcGU91Mw4hqFiP8FZ1Q4gdIYWLmrpGrI=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/vicinae-0.30.1-1ed418d7a6979b653fc7-9f573dd04389/Vicinae-x86_64.AppImage"
+      "hash": "sha256-/E2/RirMJtz9zgbsW5tfYNTa7wyQJGL/wNN+x2zwBas=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/vicinae-0.30.1-e0ca010a53ecfc3d926d-fc4dbf462acc/vicinae-linux-x86_64-v0.30.1.tar.gz"
     },
-    "fingerprint": "1ed418d7a6979b653fc7",
+    "fingerprint": "e0ca010a53ecfc3d926d",
     "kind": "release",
     "mainProgram": "vicinae",
-    "publishedAt": "2026-11-30T03:33:20+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/vicinae-0.30.1-1ed418d7a6979b653fc7-9f573dd04389",
+    "publishedAt": "2026-11-30T06:34:09+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/vicinae-0.30.1-e0ca010a53ecfc3d926d-fc4dbf462acc",
     "repo": "vicinaehq/vicinae",
     "sha": "23fec1e1da14c422fba01db5c286589b6e946d06",
     "version": "0.30.1"
