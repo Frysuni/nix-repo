@@ -14,14 +14,15 @@
     "version": "unstable-d5e39e5a4838"
   },
   "codex-chatgpt-web": {
-    "fingerprint": "9a5d60eb1d88a05a7bb0",
+    "archive": {
+      "hash": "sha256-ttVjoD5NnfgA+SgO1TDh1O8FPl9fRzriLWFWPYFUTQM=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/codex-chatgpt-web-6.2.0-3273ab99fc2082be3606-b6d563a03e4d/codex-web-gpt-6.2.0-linux-x64.AppImage"
+    },
+    "fingerprint": "3273ab99fc2082be3606",
     "kind": "release",
     "mainProgram": "codex-web-gpt",
-    "outputs": {
-      "out": "/nix/store/4hxg4p5vhqpm6zy69ka4xsg8l9xpg795-codex-web-gpt-6.2.0"
-    },
-    "publishedAt": "2026-11-30T01:21:31+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codex-chatgpt-web-6.2.0-9a5d60eb1d88a05a7bb0",
+    "publishedAt": "2026-11-30T03:17:11+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codex-chatgpt-web-6.2.0-3273ab99fc2082be3606-b6d563a03e4d",
     "repo": "miuuyy/codex-chatgpt-web",
     "sha": "fc701f6fbcff9fb65f679445389aca0c60410271",
     "version": "6.2.0"
