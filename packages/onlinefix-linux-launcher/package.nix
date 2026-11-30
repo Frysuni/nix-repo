@@ -94,7 +94,10 @@ let
         export LANG="en_US.UTF-8"
       fi
 
-      exec ${runtimePkgs.steam-run}/bin/steam-run ${libericaJre8Full}/bin/java \
+      cd "$HOME"
+      # The launcher reads its PID file before writing it on first startup.
+      exec ${runtimePkgs.steam-run}/bin/steam-run ${pkgs.runtimeShell} \
+        -c 'touch /tmp/ofllpid && exec "$@"' -- ${libericaJre8Full}/bin/java \
         -Djdk.gtk.version=3 \
         -Dprism.forceGPU=true \
         -jar ${pkgs.fetchurl { inherit (source) url hash; }} "$@"

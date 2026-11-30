@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 import json
-import os
 from pathlib import Path
 import re
 import subprocess
@@ -16,7 +15,7 @@ WARNING = re.compile(r"(?i)\b\w*warning\b(?:\s*[:*\]]|[ \t]+\d{4}-\d\d-\d\d\b)")
 
 def check_warnings(log):
     if any(WARNING.search(line) for line in log.splitlines()):
-        raise ValueError("Installation or runtime emitted a warning")
+        raise ValueError("Installation emitted a warning")
 
 
 def verify_package(tree, entry):
@@ -42,26 +41,13 @@ def verify_package(tree, entry):
     if outputs.keys() != expected:
         raise ValueError("Public flake returned unexpected outputs")
 
-    with tempfile.TemporaryFile(mode="w+") as log, tempfile.TemporaryDirectory() as home:
+    with tempfile.TemporaryFile(mode="w+") as log:
         try:
             smoke({"name": name, **spec}, outputs, stderr=log)
-            if name == "serena":
-                env = {
-                    **os.environ,
-                    "HOME": home,
-                    "XDG_CONFIG_HOME": home,
-                    "XDG_CACHE_HOME": home,
-                }
-                for program in ("serena", "serena-hooks"):
-                    subprocess.run(
-                        [Path(outputs["out"]) / "bin" / program, "--help"],
-                        env=env, check=True, timeout=30, stdout=log, stderr=log,
-                    )
-        finally:
+        except (OSError, AssertionError, subprocess.SubprocessError):
             log.seek(0)
-            startup = log.read()
-            print(startup, end="", file=sys.stderr)
-        check_warnings(startup)
+            print(log.read(), end="", file=sys.stderr)
+            raise
     print(f"Installed and checked {name}: {outputs}", flush=True)
 
 

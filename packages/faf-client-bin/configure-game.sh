@@ -28,9 +28,14 @@ jq -e -s --arg game "$game" --arg prefs "$prefs" --arg launcher "$launcher" '
   .forgedAlliance.relativeGamePaths = true
 ' "$input" > "$newcfg"
 
-# Only migrate the old symlink. Keep existing regular preferences and their backups.
-if [[ -L "$prefs" && -f "$prefs" ]]; then
+# Migrate the old link while preserving the original preferences and client profile.
+if [[ -L "$prefs" ]]; then
+  if [[ ! -f "$prefs" ]]; then
+    printf 'FAF: Game.prefs symlink is broken: %s\n' "$prefs" >&2
+    exit 1
+  fi
   backup=$(mktemp -d "$HOME/.faforever/prefs-backup.XXXXXXXX")
+  if [[ -f "$cfg" ]]; then cp -pL -- "$cfg" "$backup/client.prefs"; fi
   cp -pL -- "$prefs" "$backup/Game.prefs"
   cp -P -- "$prefs" "$backup/Game.prefs.original-link"
   newprefs=$(mktemp "$prefs.new.XXXXXXXX")

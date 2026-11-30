@@ -15,7 +15,7 @@
  | `proton-cachyos-nightly` | [![Published](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrysuni%2Fnix-repo%2Fgh-pages%2Fbadges%2Fproton-cachyos-nightly.json)](https://frysuni.github.io/nix-repo/) | [![Upstream](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrysuni%2Fnix-repo%2Fgh-pages%2Fbadges%2Fproton-cachyos-nightly-upstream.json)](https://github.com/CachyOS/proton-cachyos) |
  | `vicinae` | [![Published](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrysuni%2Fnix-repo%2Fgh-pages%2Fbadges%2Fvicinae.json)](https://frysuni.github.io/nix-repo/) | [![Upstream](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrysuni%2Fnix-repo%2Fgh-pages%2Fbadges%2Fvicinae-upstream.json)](https://github.com/vicinaehq/vicinae) |
 
-`distributing` означает, что опубликованная версия установилась через клиентский flake из публичного кэша на новом раннере. `building` и `error` описывают нового кандидата. Прошлая рабочая версия остаётся доступна. Время в бейджах указано в UTC.
+`distributing` означает, что опубликованная версия установилась через клиентский flake из GitHub Releases на новом раннере. `building` и `error` описывают нового кандидата. Прошлая рабочая версия остаётся доступна. Время в бейджах указано в UTC.
 
 ## Установка
 
@@ -63,9 +63,9 @@ inputs.nix-repo.url = "github:Frysuni/nix-repo";
 }
 ```
 
-Доступны также отдельные модули `nixosModules.<пакет>` и `homeModules.<пакет>`. Пакет Proton можно напрямую передать в `programs.steam.extraCompatPackages`. Модуль Home Manager кладёт ссылку на выход `steamcompattool` в `$XDG_DATA_HOME/Steam/compatibilitytools.d`. Для обновления input выполните `nix flake update nix-repo`.
+Доступны также отдельные модули `nixosModules.<пакет>` и `homeModules.<пакет>`. Системный модуль любого канала Proton включает Steam и по умолчанию сохраняет Gamescope, правила firewall для Remote Play и выделенного сервера, а также дополнительные утилиты и 32-битные библиотеки Steam. Переопределяйте такие настройки через обычный `programs.steam`. Для подключения только совместимости передайте пакет напрямую в `programs.steam.extraCompatPackages`. Модуль Home Manager кладёт ссылку на выход `steamcompattool` в `$XDG_DATA_HOME/Steam/compatibilitytools.d`. Для обновления input выполните `nix flake update nix-repo`.
 
-Для Vicinae импортируйте `inputs.nix-repo.homeModules.vicinae` и включите `programs.nix-repo.vicinae.enable`. Модуль подключает `programs.vicinae` с готовым пакетом, пользовательским systemd-сервисом и штатным хуком обновления списка приложений после установки профиля.
+Для Vicinae импортируйте `inputs.nix-repo.homeModules.vicinae` и включите `programs.nix-repo.vicinae.enable`. Модуль подключает `programs.vicinae` с готовым пакетом и пользовательским systemd-сервисом. После установки профиля хук `vicinae-refresh-apps` отправляет сервису команду `vicinae://launch/core/refresh-apps`.
 
 Для FAF импортируйте `inputs.nix-repo.homeModules.faf-client-bin` и включите `programs.nix-repo.faf-client-bin.enable`. Модуль добавляет `faf-game` с UMU и Proton-GE, подставляет пути игры и `Game.prefs` после первого запуска игры в Steam. Для другой библиотеки укажите `.game.steamRoot`, для другого Proton укажите `.game.protonPackage`. Для установки одного клиента задайте `.game.enable = false` или используйте `home.packages`.
 
@@ -89,6 +89,6 @@ Actions каждые 30 минут проверяет релизы и ветки
 
 При сборке из HEAD CI использует `cache.nixos.org` и, при наличии подходящих путей, `nix-gaming.cachix.org`. Релизные файлы upstream переиспользуются, а сборки из HEAD упаковываются для скачивания. В GitHub Releases публикуются готовые AppImage, JAR или архивы. Репозиторий фиксирует их SHA-256.
 
-Перед обновлением `published.json` отдельный раннер устанавливает пакет из публичного GitHub Release с обычным Nix. Проверка запускает CLI и проверяет ответ MCP либо проверяет структуру выходов для графических приложений и Proton. Предупреждение установки или запуска останавливает продвижение пакета. Временные Actions-артефакты удаляются после успешной публикации.
+Перед обновлением `published.json` отдельный раннер устанавливает пакет из публичного GitHub Release с обычным Nix. CI проверяет предупреждения установки и запускает одну команду пакета максимум на три секунды. Графические команды запускаются на виртуальном X11-экране. Для Proton без Steam проверяется исполняемый файл. Временные Actions-артефакты удаляются после успешной публикации.
 
 Для добавления пакета внесите запись в `catalog.json` и положите flake в `packages/<имя>`. Для сборки из HEAD CI передаёт рецепту зафиксированный `source.json`. Корневой flake подключает готовые файлы через `package.nix` или `install.nix`. `ci/update.py --self-test` проверяет правило выбора источника. Запуск [Update packages](https://github.com/Frysuni/nix-repo/actions/workflows/update.yml) вручную принимает имя одного пакета и флаг повтора.

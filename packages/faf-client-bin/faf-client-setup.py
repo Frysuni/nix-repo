@@ -77,7 +77,7 @@ def find_path(id, name, default_path, multi=False):
             append_to.append((game_path, lib))
     if multi:
         return list(map(lambda x: x[0], ret + low_prio))
-    elif len(ret):
+    elif ret or low_prio:
         return (ret + low_prio)[0]
     else:
         return None, None
@@ -183,9 +183,9 @@ def find_base(name, id, human_name, path):
                 libs.append(folder['path'])
 
         for lib in libs:
-            path = join(lib, 'steamapps', 'common', rt_path)
-            if isdir(path):
-                ret.append(path)
+            candidate = join(lib, 'steamapps', 'common', path)
+            if isdir(candidate):
+                ret.append(candidate)
 
     return ret
 

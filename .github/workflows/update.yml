@@ -236,20 +236,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: bash ci/download-artifacts.sh "$RUNNER_TEMP/input" staged
-      - name: Allow Bubblewrap user namespaces for Vicinae on Ubuntu
-        run: |
-          if jq -e 'any(.[]; .name == "vicinae")' "$RUNNER_TEMP/input/staged/staged.json" >/dev/null; then
-            sudo apparmor_parser -r <<'EOF'
-          abi <abi/4.0>,
-          include <tunables/global>
-          /nix/store/*-bubblewrap-*/bin/bwrap flags=(unconfined) {
-            userns,
-          }
-          EOF
-          fi
       - uses: ./.github/actions/setup-nix
       - name: Install and run the published packages
-        run: python3 ci/verify.py "$RUNNER_TEMP/input/staged/staged.json" "$RUNNER_TEMP/verified.json"
+        run: bash ci/verify-on-runner.sh "$RUNNER_TEMP/input/staged/staged.json" "$RUNNER_TEMP/verified.json"
       - uses: actions/upload-artifact@v7
         with:
           name: verified

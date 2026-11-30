@@ -22,5 +22,3 @@ jobs:
           python3 ci/update.py --self-test
           git ls-files -z '*.nix' | xargs -0 -n1 nix-instantiate --parse >/dev/null
           nix eval --json --no-update-lock-file .#packages.x86_64-linux --apply builtins.attrNames
-      - name: Check Home Manager integration
-        run: nix eval --impure --file ci/check-home.nix

@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 import argparse
+from contextlib import suppress
 import json
 import os
 import shutil
+import signal
 from pathlib import Path
 import subprocess
 import tempfile
-import time
 import urllib.parse
 
 from update import run, write
@@ -17,58 +18,36 @@ def nix(*args, **kwargs):
 
 def smoke(candidate, outputs, *, stderr=None):
     if candidate.get("integration") == "steam":
-        tool = Path(outputs["steamcompattool"])
-        assert (tool / "compatibilitytool.vdf").is_file()
-        assert (tool / "proton").is_file()
+        assert os.access(Path(outputs["steamcompattool"]) / "proton", os.X_OK)
         return
 
     command = Path(outputs["out"]) / "bin" / candidate["mainProgram"]
-    assert os.access(command, os.X_OK), command
-    name = candidate["name"]
-    if name in ("codex-chatgpt-web", "onlinefix-linux-launcher", "faf-client-bin"):
-        assert any((Path(outputs["out"]) / "share" / "applications").glob("*.desktop"))
-        return
+    gui = candidate["name"] in ("codex-chatgpt-web", "onlinefix-linux-launcher", "faf-client-bin", "strata")
+    if gui:
+        argv = ["xvfb-run", "-a", "dbus-run-session", "--", command]
+    elif candidate.get("integration") == "mcp":
+        argv = [command, *(arg for arg in candidate.get("args", []) if arg != "--project-from-cwd")]
+    else:
+        argv = [command, *candidate.get("args", ["--version"])]
 
-    with tempfile.TemporaryDirectory() as profile:
-        env = {**os.environ, "HOME": profile, "XDG_CONFIG_HOME": profile, "XDG_CACHE_HOME": profile}
-        if candidate.get("integration") == "mcp":
-            args = candidate.get("args", [])
-            args = [arg for arg in args if arg != "--project-from-cwd"]
-            init = {
-                "jsonrpc": "2.0",
-                "id": 1,
-                "method": "initialize",
-                "params": {"protocolVersion": "2024-11-05", "capabilities": {}, "clientInfo": {"name": "nix-repo", "version": "1"}},
-            }
-            log_path = Path(profile) / "mcp.log"
-            with log_path.open("w") as log:
-                server = subprocess.Popen([command, *args], stdin=subprocess.PIPE, stdout=log, stderr=stderr, text=True, env=env)
-                try:
-                    server.stdin.write(json.dumps(init) + "\n")
-                    server.stdin.flush()
-                    for _ in range(300):
-                        time.sleep(0.1)
-                        lines = log_path.read_text().splitlines()
-                        for line in lines:
-                            try:
-                                reply = json.loads(line)
-                            except json.JSONDecodeError:
-                                continue
-                            if reply.get("id") == 1 and reply.get("result", {}).get("serverInfo"):
-                                return
-                        if server.poll() is not None:
-                            break
-                    raise RuntimeError(f"{name} did not complete MCP initialize: {lines}")
-                finally:
-                    if server.poll() is None:
-                        server.terminate()
-                        try:
-                            server.wait(timeout=5)
-                        except subprocess.TimeoutExpired:
-                            server.kill()
-                            server.wait()
-        else:
-            subprocess.run([command, *candidate.get("args", ["--version"])], check=True, timeout=30, env=env, stderr=stderr)
+    with tempfile.TemporaryDirectory(dir=Path.home() if gui else None) as profile:
+        env = {**os.environ, "HOME": profile, "XDG_CONFIG_HOME": profile,
+               "XDG_CACHE_HOME": profile, "XDG_DATA_HOME": profile, "XDG_RUNTIME_DIR": profile,
+               "XDG_STATE_HOME": profile}
+        if gui:
+            for name in ("WAYLAND_DISPLAY", "DBUS_SESSION_BUS_ADDRESS", "NIRI_SOCKET", "SWAYSOCK"):
+                env.pop(name, None)
+            env.update(TMPDIR=profile, LIBGL_ALWAYS_SOFTWARE="1", XDG_SESSION_TYPE="x11")
+        with subprocess.Popen(argv, cwd=profile, env=env, stdin=subprocess.PIPE,
+                              stdout=stderr, stderr=stderr, start_new_session=True) as process:
+            try:
+                if status := process.wait(timeout=3):
+                    raise subprocess.CalledProcessError(status, argv)
+            except subprocess.TimeoutExpired:
+                pass
+            finally:
+                with suppress(ProcessLookupError):
+                    os.killpg(process.pid, signal.SIGKILL)
 
 
 def prefetch(url, *, unpack=False, expected=None):

@@ -39,14 +39,21 @@
 
       makeModule =
         home: name: spec:
-        { config, pkgs, ... }:
+        {
+          config,
+          lib,
+          pkgs,
+          ...
+        }:
         let
           cfg = config.programs.nix-repo.${name};
           host = pkgs.stdenv.hostPlatform.system;
           integration = spec.integration or null;
         in
         {
-          imports = lib.optional (home && name == "faf-client-bin") ./packages/faf-client-bin/home-module.nix;
+          imports =
+            lib.optional (home && name == "faf-client-bin") ./packages/faf-client-bin/home-module.nix
+            ++ lib.optional (!home && integration == "steam") ./packages/proton-cachyos/nixos-module.nix;
 
           options.programs.nix-repo.${name} = {
             enable = lib.mkEnableOption name;
@@ -64,12 +71,7 @@
               if home then
                 { xdg.dataFile."Steam/compatibilitytools.d/${name}".source = cfg.package.steamcompattool; }
               else
-                {
-                  programs.steam = {
-                    enable = true;
-                    extraCompatPackages = [ cfg.package ];
-                  };
-                }
+                { programs.steam.extraCompatPackages = [ cfg.package ]; }
             else if home && integration == "vicinae" then
               {
                 programs.vicinae = {
@@ -77,6 +79,11 @@
                   package = cfg.package;
                   systemd.enable = lib.mkDefault true;
                 };
+                home.activation.vicinae-refresh-apps = lib.mkOverride 90 (
+                  lib.hm.dag.entryAfter [ "installPackages" ] ''
+                    run ${lib.getExe config.programs.vicinae.package} deeplink vicinae://launch/core/refresh-apps || true
+                  ''
+                );
               }
             else if home then
               {
