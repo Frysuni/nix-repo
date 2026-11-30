@@ -1025,7 +1025,7 @@
       "message": "",
       "published": {},
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46359817007",
-      "status": "building",
+      "status": "verifying",
       "upstream": {
         "ahead": 2,
         "branch": "main",
