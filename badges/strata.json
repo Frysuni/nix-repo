@@ -1,6 +1,6 @@
 {
-  "color": "lightgrey",
-  "label": "verifying",
-  "message": "1.2.2 \u00b7 11-30 03:05 UTC",
+  "color": "success",
+  "label": "distributing",
+  "message": "1.2.2 \u00b7 11-30 08:12 UTC",
   "schemaVersion": 1
 }
