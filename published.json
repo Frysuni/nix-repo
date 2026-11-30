@@ -1,4 +1,17 @@
 {
+  "apple-emoji": {
+    "archive": {
+      "hash": "sha256-43x69iZaxKCvbVe8ZehhCad22ZZug0MzRVf2PaSCUW8=",
+      "url": "https://github.com/samuelngs/apple-emoji-ttf/releases/download/macos-26-20260722-484daf4e/AppleColorEmoji-Linux.ttf"
+    },
+    "fingerprint": "1cabc4e62baef848bfd3",
+    "kind": "release",
+    "publishedAt": "2026-11-30T04:34:11+00:00",
+    "releaseUrl": "https://github.com/samuelngs/apple-emoji-ttf/releases/tag/macos-26-20260722-484daf4e",
+    "repo": "samuelngs/apple-emoji-ttf",
+    "sha": "484daf4e13942437e083d881cae39fbc92d837e1",
+    "version": "macos-26-20260722-484daf4e"
+  },
   "codebase-memory-mcp": {
     "archive": {
       "hash": "sha256-acH27F0dpPmmhPpsUYSUrl+VkcZUs5JD5kY4g2MF8V8=",
