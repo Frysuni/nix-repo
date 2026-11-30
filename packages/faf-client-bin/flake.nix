@@ -12,8 +12,8 @@
       recipe = if source.kind == "head" then ./source-package.nix else ./package.nix;
     in
     {
-      packages.${system}.default = nixpkgs.legacyPackages.${system}.callPackage recipe {
-        inherit source;
-      };
+      packages.${system}.default = nixpkgs.legacyPackages.${system}.callPackage recipe (
+        { inherit source; } // nixpkgs.lib.optionalAttrs (source.kind == "head") { inherit nix-gaming; }
+      );
     };
 }

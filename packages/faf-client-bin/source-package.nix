@@ -18,6 +18,12 @@ in
 client.overrideAttrs (old: {
   postInstall = (old.postInstall or "") + ''
     rm -f "$out/lib/faf-client/lib/faf-ice-adapter.jar"
+    sed -i '1,2c\#!${
+      pkgs.python3.withPackages (ps: [
+        ps.vdf
+        ps.xdg
+      ])
+    }/bin/python3' "$out/bin/faf-client-setup"
   '';
   meta.mainProgram = "faf-client";
 })

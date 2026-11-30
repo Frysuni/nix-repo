@@ -31,7 +31,7 @@ extra-experimental-features = fetch-closure
 extra-trusted-public-keys = <строка из cache.pub>
 ```
 
-После этого выберите подходящий способ подключения.
+После этого выберите способ подключения. В примерах `inputs` доступен из `outputs` вашего flake. Для отдельных файлов модулей его можно передать через `specialArgs` в NixOS или `extraSpecialArgs` в Home Manager.
 
 ```nix
 # NixOS
