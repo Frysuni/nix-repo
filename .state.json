@@ -364,21 +364,6 @@
       "etag": "\"23cb68198331edf25b00d3e0ad1d0e967dd57271a6c437b89382e27a0554f445\"",
       "result": "develop"
     },
-    "repos/FAForever/downlords-faf-client/commits/develop": {
-      "etag": "\"5527678b88e06f57be935e4d18b4bd6470f66c6ce14a6905fe7a65aac2e80ae9\"",
-      "result": "42d8350877255adb98b4b881658592fe19d2552c"
-    },
-    "repos/FAForever/downlords-faf-client/commits/v2026.11.2": {
-      "etag": "\"7ef46b3539ad22f3923bec7137be016be8e2e99ec98a3d97aa8d54c847a9ef49\"",
-      "result": "347cb15d94e6e5dfd76145a371c8b13eab81ffa9"
-    },
-    "repos/FAForever/downlords-faf-client/compare/347cb15d94e6e5dfd76145a371c8b13eab81ffa9...42d8350877255adb98b4b881658592fe19d2552c?per_page=1": {
-      "etag": "\"b7ea137cd7e0d93f885febe749375581aa7cf9ee7eaf366218d09d8914d36ef4\"",
-      "result": [
-        5,
-        0
-      ]
-    },
     "repos/FAForever/downlords-faf-client/releases/latest": {
       "etag": "\"40aed78a7ecf2dc501a2274b7f82656a47f8fd5b8a55e6fc8158fcb173dcedbd\"",
       "result": {
@@ -624,6 +609,59 @@
         "tag": "v2.1.0"
       }
     },
+    "repos/samuelngs/apple-emoji-ttf": {
+      "etag": "\"c70946eff963e2b575f2a81724b36428ea5f90a17151e58c08c613032466dcb2\"",
+      "result": "v2"
+    },
+    "repos/samuelngs/apple-emoji-ttf/commits/macos-26-20260722-484daf4e": {
+      "etag": "\"8e02ac3ff4a3b95806d9664ff0afa11501a53f1ce663b1e83d46e431eec64c24\"",
+      "result": "484daf4e13942437e083d881cae39fbc92d837e1"
+    },
+    "repos/samuelngs/apple-emoji-ttf/commits/v2": {
+      "etag": "\"8e02ac3ff4a3b95806d9664ff0afa11501a53f1ce663b1e83d46e431eec64c24\"",
+      "result": "484daf4e13942437e083d881cae39fbc92d837e1"
+    },
+    "repos/samuelngs/apple-emoji-ttf/compare/484daf4e13942437e083d881cae39fbc92d837e1...484daf4e13942437e083d881cae39fbc92d837e1?per_page=1": {
+      "etag": "\"4aeff2515ad9432dd00464e118cd37d345cc01ebd2c1fb60c3e76dec3ad64720\"",
+      "result": [
+        0,
+        0
+      ]
+    },
+    "repos/samuelngs/apple-emoji-ttf/releases/latest": {
+      "etag": "\"4113c47ff36327878cb5ba6befa0b4fc2fae10505cdf1725eb46e5f8174270bf\"",
+      "result": {
+        "assets": [
+          {
+            "digest": "sha256:e37c7af6265ac4a0af6d57bc65e86109a776d9966e8343334557f63da482516f",
+            "name": "AppleColorEmoji-Linux.ttf",
+            "url": "https://github.com/samuelngs/apple-emoji-ttf/releases/download/macos-26-20260722-484daf4e/AppleColorEmoji-Linux.ttf"
+          },
+          {
+            "digest": "sha256:18e48f1785564fbf511241e0963b265057bfe742036d8543406c6ce07e48ec0b",
+            "name": "AppleColorEmoji-Windows.ttf",
+            "url": "https://github.com/samuelngs/apple-emoji-ttf/releases/download/macos-26-20260722-484daf4e/AppleColorEmoji-Windows.ttf"
+          },
+          {
+            "digest": "sha256:6cfa9379fa71191bde6b6b3a98949c54b4b5bdae86bf77ca5268a91d637a852d",
+            "name": "fonts-apple-color-emoji.deb",
+            "url": "https://github.com/samuelngs/apple-emoji-ttf/releases/download/macos-26-20260722-484daf4e/fonts-apple-color-emoji.deb"
+          },
+          {
+            "digest": "sha256:4eca0753a6075f140de802689fa5b456397552af55967a08726a3959086163ed",
+            "name": "fonts-apple-color-emoji.rpm",
+            "url": "https://github.com/samuelngs/apple-emoji-ttf/releases/download/macos-26-20260722-484daf4e/fonts-apple-color-emoji.rpm"
+          },
+          {
+            "digest": "sha256:a5687bbb00127a7c9e8d994c883df7f7cdbf58bd310e92709247a278a79cc7d2",
+            "name": "ttf-apple-emoji.pkg.tar.zst",
+            "url": "https://github.com/samuelngs/apple-emoji-ttf/releases/download/macos-26-20260722-484daf4e/ttf-apple-emoji.pkg.tar.zst"
+          }
+        ],
+        "date": "2026-07-22T02:28:54Z",
+        "tag": "macos-26-20260722-484daf4e"
+      }
+    },
     "repos/vicinaehq/vicinae": {
       "etag": "\"cf1b78398ab3f914b62f386e80c50cc1cfb726067bbd637b8b5b85a0fd359ff9\"",
       "result": "main"
@@ -762,6 +800,23 @@
     }
   },
   "packages": {
+    "apple-emoji": {
+      "attemptedAt": "2026-11-30T04:33:57+00:00",
+      "checkedAt": "2026-11-30T04:33:57+00:00",
+      "fingerprint": "1cabc4e62baef848bfd3",
+      "lastBuildAt": "2026-11-30T04:33:57+00:00",
+      "message": "",
+      "published": {},
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46354046880",
+      "status": "building",
+      "upstream": {
+        "ahead": 0,
+        "branch": "v2",
+        "head": "484daf4e13942437e083d881cae39fbc92d837e1",
+        "release": "macos-26-20260722-484daf4e",
+        "repo": "samuelngs/apple-emoji-ttf"
+      }
+    },
     "codebase-memory-mcp": {
       "attemptedAt": "2026-11-30T01:18:13+00:00",
       "checkedAt": "2026-11-30T01:18:13+00:00",
