@@ -187,5 +187,22 @@
       "release": "v1.2.2",
       "repo": "lgse/strata"
     }
+  },
+  "vicinae": {
+    "attemptedAt": "2026-11-30T03:28:56+00:00",
+    "checkedAt": "2026-11-30T03:28:56+00:00",
+    "fingerprint": "1ed418d7a6979b653fc7",
+    "lastBuildAt": "2026-11-30T03:28:56+00:00",
+    "message": "",
+    "published": {},
+    "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46347322759",
+    "status": "building",
+    "upstream": {
+      "ahead": 35,
+      "branch": "main",
+      "head": "40888d7f1d6d86d4eed9359105dc1d788990faa9",
+      "release": "v0.30.1",
+      "repo": "vicinaehq/vicinae"
+    }
   }
 }
