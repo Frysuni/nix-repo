@@ -117,13 +117,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           NIX_CACHE_SIGNING_KEY: ${{ secrets.NIX_CACHE_SIGNING_KEY }}
         run: |
-          results="$RUNNER_TEMP/results"
-          if [[ -d "$results" ]]; then
-            for item in "$results"/package-*; do
-              if [[ -d "$item" ]]; then mv "$item" "$results/${item##*/package-}"; fi
-            done
-          fi
-          python3 ci/publish.py stage "$SITE" "$results"
+          python3 ci/publish.py stage "$SITE" "$RUNNER_TEMP/results"
           bash ci/site.sh push 'Stage binary cache index'
           printf 'upload=%s\n' "$(jq -c 'length > 0' staged.json)" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v7

@@ -22,9 +22,9 @@ def commit(*files, message, repo=Path("."), destination):
 
 
 def stage_package(result, destination, key):
-    name = result.name
     entry = json.loads((result / "package.json").read_text())
-    if name != entry["name"] or name not in CATALOG:
+    name = entry["name"]
+    if name not in CATALOG:
         raise ValueError(f"Unexpected candidate {name}")
     source = entry["source"]
     tag = f"{name}-{source['version']}-{entry['fingerprint']}"
@@ -105,6 +105,10 @@ def stage_package(result, destination, key):
 def stage(site, results):
     state = read(site / ".state.json", {"packages": {}, "http": {}})
     staged = []
+    built = {
+        json.loads(result.read_text())["name"]: result.parent
+        for result in results.rglob("package.json")
+    }
     cache = site / "cache"
     cache.mkdir(exist_ok=True)
     (cache / "nix-cache-info").write_text("StoreDir: /nix/store\nWantMassQuery: 0\nPriority: 50\n")
@@ -116,11 +120,11 @@ def stage(site, results):
         for candidate in read(Path("plan.json"), []):
             name = candidate["name"]
             row = state["packages"][name]
-            if not (results / name / "package.json").is_file():
+            if name not in built:
                 row.update(status="error", message="Build or smoke test failed")
                 continue
             try:
-                staged.append(stage_package(results / name, site, key))
+                staged.append(stage_package(built[name], site, key))
                 row["status"] = "verifying"
             except (OSError, KeyError, ValueError, subprocess.CalledProcessError) as error:
                 row.update(status="error", message="Release upload or cache export failed")
