@@ -1,6 +1,6 @@
 {
-  "color": "blue",
-  "label": "building",
+  "color": "critical",
+  "label": "error",
   "message": "\u2014 \u00b7 pending",
   "schemaVersion": 1
 }
