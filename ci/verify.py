@@ -41,13 +41,22 @@ def verify_package(tree, entry):
     if outputs.keys() != expected:
         raise ValueError("Public flake returned unexpected outputs")
 
-    with tempfile.TemporaryFile(mode="w+") as log:
-        try:
-            smoke({"name": name, **spec}, outputs, stderr=log)
-        except (OSError, AssertionError, subprocess.SubprocessError):
-            log.seek(0)
-            print(log.read(), end="", file=sys.stderr)
-            raise
+    if spec.get("integration") == "font":
+        font, = (Path(outputs["out"]) / "share/fonts/truetype").glob("*.ttf")
+        family = subprocess.check_output([
+            "nix", "shell", "--inputs-from", f"path:{tree}", "nixpkgs#fontconfig",
+            "--command", "timeout", "3s", "fc-scan", "--format", "%{family}", font,
+        ], text=True)
+        if family != spec["fontFamily"]:
+            raise ValueError(f"Unexpected font family: {family}")
+    else:
+        with tempfile.TemporaryFile(mode="w+") as log:
+            try:
+                smoke({"name": name, **spec}, outputs, stderr=log)
+            except (OSError, AssertionError, subprocess.SubprocessError):
+                log.seek(0)
+                print(log.read(), end="", file=sys.stderr)
+                raise
     print(f"Installed and checked {name}: {outputs}", flush=True)
 
 

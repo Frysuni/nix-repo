@@ -5,6 +5,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import re
 import shutil
 import subprocess
 
@@ -22,12 +23,8 @@ def commit(*files, message, repo=Path("."), destination):
     run("git", "-C", str(repo), "push", "origin", f"HEAD:refs/heads/{destination}")
 
 
-def stage_package(result, candidate):
-    entry = json.loads((result / "package.json").read_text())
+def mirror_asset(result, entry, source):
     name = entry["name"]
-    if name != candidate["name"] or entry["fingerprint"] != candidate["fingerprint"]:
-        raise ValueError(f"Unexpected candidate {name}")
-    source = candidate["source"]
     archive = entry["archive"]
     if Path(archive).name != archive or archive in ("", ".", "..", "package.json"):
         raise ValueError(f"Unexpected archive filename {archive}")
@@ -37,7 +34,7 @@ def stage_package(result, candidate):
         raise ValueError("Invalid GitHub Release asset size")
     with asset.open("rb") as file:
         digest = hashlib.file_digest(file, "sha256")
-    tag = f"{name}-{source['version']}-{candidate['fingerprint']}-{digest.hexdigest()[:12]}"
+    tag = f"{name}-{source['version']}-{entry['fingerprint']}-{digest.hexdigest()[:12]}"
     release_url = f"https://github.com/{REPO}/releases/tag/{tag}"
     asset_url = f"https://github.com/{REPO}/releases/download/{tag}/{archive}"
 
@@ -68,6 +65,26 @@ def stage_package(result, candidate):
     elif uploaded.get(archive) != size:
         raise ValueError(f"Published release {tag} has a different asset")
 
+    return asset_url, release_url, digest.digest()
+
+
+def stage_package(result, candidate):
+    name = candidate["name"]
+    source = candidate["source"]
+    entry = candidate
+    if candidate.get("mirror", True):
+        entry = json.loads((result / "package.json").read_text())
+        if entry["name"] != name or entry["fingerprint"] != candidate["fingerprint"]:
+            raise ValueError(f"Unexpected candidate {entry['name']}")
+        asset_url, release_url, digest = mirror_asset(result, entry, source)
+    else:
+        checksum = re.fullmatch(r"sha256:([0-9a-fA-F]{64})", source.get("digest") or "")
+        if source["kind"] != "release" or not checksum:
+            raise ValueError("Direct upstream asset requires a release SHA-256")
+        asset_url = source["url"]
+        release_url = f"https://github.com/{candidate['repo']}/releases/tag/{source['tag']}"
+        digest = bytes.fromhex(checksum[1])
+
     return {
         "name": name,
         "version": source["version"],
@@ -77,7 +94,7 @@ def stage_package(result, candidate):
         "fingerprint": entry["fingerprint"],
         "archive": {
             "url": asset_url,
-            "hash": "sha256-" + base64.b64encode(digest.digest()).decode(),
+            "hash": "sha256-" + base64.b64encode(digest).decode(),
             **({"python": entry["python"]} if candidate["headMode"] == "python-archive" else {}),
         },
         "publishedAt": NOW.isoformat(),
@@ -97,14 +114,14 @@ def stage(site, results):
     for candidate in read(Path("plan.json"), []):
         name = candidate["name"]
         row = state["packages"].setdefault(name, {})
-        if name not in built:
+        if candidate.get("mirror", True) and name not in built:
             row.update(status="error", message="Build failed")
             continue
         try:
-            staged.append(stage_package(built[name], candidate))
+            staged.append(stage_package(built.get(name), candidate))
             row["status"] = "verifying"
         except (OSError, KeyError, ValueError, subprocess.CalledProcessError) as error:
-            row.update(status="error", message="Release upload failed")
+            row.update(status="error", message="Release staging failed")
             print(f"{name}: {error}", flush=True)
     write(Path("staged.json"), staged)
     public_status(site, state)

@@ -29,6 +29,8 @@
 
 Готовые артефакты upstream копируются в Releases. Для сборок HEAD CI публикует переносимые результаты. Перепривязку динамических библиотек выполняет установочный рецепт с помощью `autoPatchelfHook`. Сохраняй лицензии и ссылки на исходники и исключай зависимости от путей Nix store раннера в распространяемых файлах.
 
+У Apple Emoji `mirror: false`. CI пропускает сборку и записывает URL релиза upstream и SHA-256 в каталог после проверки установки через `fc-scan`. Модули NixOS и Home Manager ставят шрифт и задают Apple первым в Fontconfig с запасным Noto.
+
 Serena использует отдельный [`install.nix`](packages/serena/install.nix). [`ci/build-serena.py`](ci/build-serena.py) и [`packages/serena/bundle.sh`](packages/serena/bundle.sh) собирают runtime по upstream `uv.lock`. Держи `archive.python` согласованным с ABI в архиве. Текущие архивы используют `python314`, для старых записей без поля сохранён `python311`.
 
 ## Как версия доходит до пользователей

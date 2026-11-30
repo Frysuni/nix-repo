@@ -31,6 +31,7 @@ jobs:
       contents: write
     outputs:
       matrix: ${{ steps.plan.outputs.matrix }}
+      has-candidates: ${{ steps.plan.outputs.has-candidates }}
     steps:
       - uses: actions/checkout@v6
       - run: bash ci/site.sh checkout
@@ -45,10 +46,11 @@ jobs:
           if [[ -n "$PACKAGE" ]]; then args+=(--package "$PACKAGE"); fi
           if [[ "$FORCE" == true ]]; then args+=(--force); fi
           python3 ci/update.py "${args[@]}"
-          printf 'matrix=%s\n' "$(jq -c . plan.json)" >> "$GITHUB_OUTPUT"
+          printf 'matrix=%s\n' "$(jq -c 'map(select(.mirror != false))' plan.json)" >> "$GITHUB_OUTPUT"
+          printf 'has-candidates=%s\n' "$(jq -c 'length > 0' plan.json)" >> "$GITHUB_OUTPUT"
           bash ci/site.sh push 'Update upstream and build status'
       - uses: actions/upload-artifact@v7
-        if: steps.plan.outputs.matrix != '[]'
+        if: steps.plan.outputs.has-candidates == 'true'
         with:
           name: plan
           path: plan.json
@@ -121,7 +123,7 @@ jobs:
 
   stage:
     needs: [discover, build]
-    if: ${{ !cancelled() && needs.discover.result == 'success' && needs.discover.outputs.matrix != '[]' }}
+    if: ${{ !cancelled() && needs.discover.result == 'success' && needs.discover.outputs.has-candidates == 'true' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     permissions:

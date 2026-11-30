@@ -4,6 +4,7 @@
 
 | Пакет | У нас | Upstream |
 | --- | --- | --- |
+ | `apple-emoji` | [![Published](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrysuni%2Fnix-repo%2Fgh-pages%2Fbadges%2Fapple-emoji.json)](https://frysuni.github.io/nix-repo/) | [![Upstream](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrysuni%2Fnix-repo%2Fgh-pages%2Fbadges%2Fapple-emoji-upstream.json)](https://github.com/samuelngs/apple-emoji-ttf) |
  | `codex-chatgpt-web` | [![Published](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrysuni%2Fnix-repo%2Fgh-pages%2Fbadges%2Fcodex-chatgpt-web.json)](https://frysuni.github.io/nix-repo/) | [![Upstream](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrysuni%2Fnix-repo%2Fgh-pages%2Fbadges%2Fcodex-chatgpt-web-upstream.json)](https://github.com/miuuyy/codex-chatgpt-web) |
  | `strata` | [![Published](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrysuni%2Fnix-repo%2Fgh-pages%2Fbadges%2Fstrata.json)](https://frysuni.github.io/nix-repo/) | [![Upstream](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrysuni%2Fnix-repo%2Fgh-pages%2Fbadges%2Fstrata-upstream.json)](https://github.com/lgse/strata) |
  | `serena` | [![Published](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrysuni%2Fnix-repo%2Fgh-pages%2Fbadges%2Fserena.json)](https://frysuni.github.io/nix-repo/) | [![Upstream](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrysuni%2Fnix-repo%2Fgh-pages%2Fbadges%2Fserena-upstream.json)](https://github.com/oraios/serena) |
@@ -15,7 +16,7 @@
  | `proton-cachyos-nightly` | [![Published](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrysuni%2Fnix-repo%2Fgh-pages%2Fbadges%2Fproton-cachyos-nightly.json)](https://frysuni.github.io/nix-repo/) | [![Upstream](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrysuni%2Fnix-repo%2Fgh-pages%2Fbadges%2Fproton-cachyos-nightly-upstream.json)](https://github.com/CachyOS/proton-cachyos) |
  | `vicinae` | [![Published](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrysuni%2Fnix-repo%2Fgh-pages%2Fbadges%2Fvicinae.json)](https://frysuni.github.io/nix-repo/) | [![Upstream](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FFrysuni%2Fnix-repo%2Fgh-pages%2Fbadges%2Fvicinae-upstream.json)](https://github.com/vicinaehq/vicinae) |
 
-`distributing` означает, что опубликованная версия установилась через клиентский flake из GitHub Releases на новом раннере. `building` и `error` описывают нового кандидата. Прошлая рабочая версия остаётся доступна. Время в бейджах указано в UTC.
+`distributing` означает, что опубликованная версия установилась через клиентский flake на новом раннере. `building` и `error` описывают нового кандидата. Прошлая рабочая версия остаётся доступна. Время в бейджах указано в UTC.
 
 ## Установка
 
@@ -69,10 +70,13 @@ inputs.nix-repo.url = "github:Frysuni/nix-repo";
 
 Для FAF импортируйте `inputs.nix-repo.homeModules.faf-client-bin` и включите `programs.nix-repo.faf-client-bin.enable`. Модуль добавляет `faf-game` с UMU и Proton-GE, подставляет пути игры и `Game.prefs` после первого запуска игры в Steam. Для другой библиотеки укажите `.game.steamRoot`, для другого Proton укажите `.game.protonPackage`. Для установки одного клиента задайте `.game.enable = false` или используйте `home.packages`.
 
+Для Apple Emoji импортируйте `inputs.nix-repo.nixosModules.apple-emoji` или `inputs.nix-repo.homeModules.apple-emoji` и включите `programs.nix-repo.apple-emoji.enable = true;`. Модуль устанавливает шрифты и задаёт порядок Fontconfig. `Apple Color Emoji` используется первым, `Noto Color Emoji` остаётся запасным. Если нужен только TTF, добавьте `packages.x86_64-linux.apple-emoji` в `fonts.packages` NixOS.
+
 ## Что скачивается
 
 | Пакет | Источник и упаковка |
 | --- | --- |
+| Apple Emoji | Готовый `AppleColorEmoji-Linux.ttf` скачивается напрямую из релиза `samuelngs/apple-emoji-ttf` по закреплённому SHA-256 и устанавливается как `AppleColorEmoji.ttf`. Noto поставляется из Nixpkgs. |
 | Codex ChatGPT Web | Официальный Linux AppImage или AppImage из upstream-сборки HEAD. CI извлекает его, патчит интерпретатор Bun и пересчитывает манифест runtime. В пакет входят команда `codex-web-gpt`, desktop entry и иконка. |
 | Strata | Официальный tarball с готовым ELF или сборка по upstream-рецепту. Nix-обёртка подключает GTK и GStreamer. Системный модуль включает GVfs по умолчанию и ставит вспомогательные команды, которые Strata ищет в системном профиле. |
 | Serena | Готовый архив из нашего GitHub Release с Serena и зависимостями из upstream `uv.lock`. Python 3.14, PyGObject и GTK приходят из Nixpkgs. В Home Manager команда `serena start-mcp-server` регистрируется с контекстом Codex. |
@@ -89,6 +93,6 @@ Actions каждые 30 минут проверяет релизы и ветки
 
 При сборке из HEAD CI использует `cache.nixos.org` и, при наличии подходящих путей, `nix-gaming.cachix.org`. Релизные файлы upstream переиспользуются, а сборки из HEAD упаковываются для скачивания. В GitHub Releases публикуются готовые AppImage, JAR или архивы. Репозиторий фиксирует их SHA-256.
 
-Перед обновлением `published.json` отдельный раннер устанавливает пакет из публичного GitHub Release с обычным Nix. CI проверяет предупреждения установки и запускает одну команду пакета максимум на три секунды. Графические команды запускаются на виртуальном X11-экране. Для Proton без Steam проверяется исполняемый файл. Временные Actions-артефакты удаляются после успешной публикации.
+Перед обновлением `published.json` отдельный раннер устанавливает пакет из публичного GitHub Release с обычным Nix. Для Apple Emoji проверяется ссылка на релиз upstream и семейство установленного шрифта через `fc-scan`. CI проверяет предупреждения установки и запускает одну команду пакета максимум на три секунды. Графические команды запускаются на виртуальном X11-экране. Для Proton без Steam проверяется исполняемый файл. Временные Actions-артефакты удаляются после успешной публикации.
 
 Для добавления пакета внесите запись в `catalog.json` и положите flake в `packages/<имя>`. Для сборки из HEAD CI передаёт рецепту зафиксированный `source.json`. Корневой flake подключает готовые файлы через `package.nix` или `install.nix`. `ci/update.py --self-test` проверяет правило выбора источника. Запуск [Update packages](https://github.com/Frysuni/nix-repo/actions/workflows/update.yml) вручную принимает имя одного пакета и флаг повтора.

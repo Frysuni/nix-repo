@@ -67,7 +67,24 @@
           };
 
           config = lib.mkIf cfg.enable (
-            if integration == "steam" then
+            if integration == "font" then
+              let
+                fonts = [
+                  cfg.package
+                  pkgs.noto-fonts-color-emoji
+                ];
+              in
+              lib.mkMerge [
+                (if home then { home.packages = fonts; } else { fonts.packages = fonts; })
+                {
+                  fonts.fontconfig.enable = lib.mkDefault true;
+                  fonts.fontconfig.defaultFonts.emoji = lib.mkBefore [
+                    spec.fontFamily
+                    "Noto Color Emoji"
+                  ];
+                }
+              ]
+            else if integration == "steam" then
               if home then
                 { xdg.dataFile."Steam/compatibilitytools.d/${name}".source = cfg.package.steamcompattool; }
               else

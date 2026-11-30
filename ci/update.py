@@ -179,7 +179,8 @@ def plan(site, selected, force):
             # Pin the immutable upstream source and the recipe as separate inputs.
             identity = {
                 "source": source, "recipe": recipe,
-                "builder": run("git", "hash-object", "ci/build-serena.py" if spec.get("head") == "python-archive" else "ci/build.py"),
+                **({"builder": run("git", "hash-object", "ci/build-serena.py" if spec.get("head") == "python-archive" else "ci/build.py")}
+                   if spec.get("mirror", True) else {"mirror": False}),
                 **({"appimageBuilder": run("git", "hash-object", "ci/build-codex-appimage.sh")}
                    if source["kind"] == "head" and spec.get("head") == "appimage" else {}),
                 **({"gradleBuilder": run("git", "hash-object", "ci/build-faf-client.sh")}
@@ -210,7 +211,7 @@ def plan(site, selected, force):
                 "headMode": spec.get("head"),
                 "repo": spec["repo"],
                 "fingerprint": fingerprint,
-                **{key: spec[key] for key in ("mainProgram", "integration", "args") if key in spec},
+                **{key: spec[key] for key in ("mainProgram", "integration", "args", "mirror") if key in spec},
             })
         except (OSError, subprocess.CalledProcessError, ValueError, KeyError) as error:
             row.update(status="error", message=str(error), runUrl=run_url)

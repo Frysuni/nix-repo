@@ -1,4 +1,11 @@
 {
+  "apple-emoji": {
+    "repo": "samuelngs/apple-emoji-ttf",
+    "asset": "^AppleColorEmoji-Linux[.]ttf$",
+    "mirror": false,
+    "integration": "font",
+    "fontFamily": "Apple Color Emoji"
+  },
   "vicinae": {
     "repo": "vicinaehq/vicinae",
     "asset": "^Vicinae-x86_64[.]AppImage$",
