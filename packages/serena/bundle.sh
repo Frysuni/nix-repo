@@ -7,6 +7,8 @@ work=$(mktemp -d)
 trap 'find "$work" -depth -delete' EXIT
 
 export UV_PYTHON_DOWNLOADS=never
+# PyYAML 6.0.2 has no CPython 3.14 wheel. Its optional C extension would reference the build interpreter.
+export PYYAML_FORCE_LIBYAML=0
 python=$(command -v python3)
 mkdir -p "$work/source" "$work/serena-runtime/bin"
 curl --fail --silent --show-error --location "$source_url" |
