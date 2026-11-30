@@ -95,7 +95,7 @@
       "version": "2.7.1"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46349882368",
-    "status": "building",
+    "status": "verifying",
     "upstream": {
       "ahead": 0,
       "branch": "main",
