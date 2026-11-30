@@ -46,6 +46,8 @@
           integration = spec.integration or null;
         in
         {
+          imports = lib.optional (home && name == "faf-client-bin") ./packages/faf-client-bin/home-module.nix;
+
           options.programs.nix-repo.${name} = {
             enable = lib.mkEnableOption name;
             package = lib.mkOption {
@@ -106,7 +108,11 @@
       modules = home: lib.mapAttrs (makeModule home) catalog;
     in
     {
-      packages.${system} = lib.mapAttrs install published;
+      packages.${system} =
+        lib.mapAttrs install published
+        // lib.optionalAttrs (published ? onlinefix-linux-launcher) {
+          online-fix-launcher = self.packages.${system}.onlinefix-linux-launcher;
+        };
       apps.${system} = lib.mapAttrs (name: entry: {
         type = "app";
         program = lib.getExe self.packages.${system}.${name};

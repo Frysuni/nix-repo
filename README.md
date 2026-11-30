@@ -67,6 +67,8 @@ inputs.nix-repo.url = "github:Frysuni/nix-repo";
 
 Для Vicinae импортируйте `inputs.nix-repo.homeModules.vicinae` и включите `programs.nix-repo.vicinae.enable`. Модуль подключает `programs.vicinae` с готовым пакетом, пользовательским systemd-сервисом и штатным хуком обновления списка приложений после установки профиля.
 
+Для FAF импортируйте `inputs.nix-repo.homeModules.faf-client-bin` и включите `programs.nix-repo.faf-client-bin.enable`. Модуль добавляет `faf-game` с UMU и Proton-GE, подставляет пути игры и `Game.prefs` после первого запуска игры в Steam. Для другой библиотеки укажите `.game.steamRoot`, для другого Proton укажите `.game.protonPackage`. Для установки одного клиента задайте `.game.enable = false` или используйте `home.packages`.
+
 ## Что скачивается
 
 | Пакет | Источник и упаковка |
@@ -77,7 +79,7 @@ inputs.nix-repo.url = "github:Frysuni/nix-repo";
 | Codebase Memory MCP | Закреплённый HEAD, собранный через upstream `scripts/build.sh`, или официальный portable tarball при выборе релиза. Home Manager регистрирует MCP по stdio. Для Codex с Home Manager включите `programs.codex.enableMcpIntegration`. |
 | Codex Switch | Официальный `cs-linux-amd64.tar.gz` или сборка Cargo по HEAD. В архиве пакета остаются executable и лицензии. Рецепт находится здесь, upstream для обновлений — `xjoker/codex-switch`. |
 | OnlineFix Linux Launcher | Официальный `OFMELauncher.jar` и закреплённый Liberica Full JRE 8 с JavaFX из AUR-метаданных. Обёртка запускает Java через `steam-run`. Источник обновлений — релизы, поскольку upstream описывает ручную сборку в DevelNext. |
-| FAF Client | Готовый `faf_unix_*.tar.gz`, wrapper из nix-gaming и OpenJDK. Для HEAD CI использует upstream Gradle и его кэш. Пакет включает desktop entry и `faf-client-setup`. Пути к игре, Wine prefix и Proton задаются в настройках FAF. |
+| FAF Client | Готовый `faf_unix_*.tar.gz`, wrapper из nix-gaming и OpenJDK. Для HEAD CI использует upstream Gradle и его кэш. Пакет включает desktop entry и `faf-client-setup`. Модуль Home Manager подключает запуск игры через UMU. |
 | Proton-CachyOS | Готовый x86_64 архив upstream для Steam Linux Runtime. Stable и nightly имеют свои атрибуты. Оба предоставляют `steamcompattool` без изменений в самом Proton. |
 | Vicinae | Официальный x86_64 AppImage. Обёртка добавляет desktop-файлы, иконку и браузерный native-messaging helper. Обновляется по стабильным релизам. |
 

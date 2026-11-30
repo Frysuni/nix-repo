@@ -20,6 +20,7 @@
 - Сохраняй установку через `packages.x86_64-linux.<имя>`, `environment.systemPackages` и `home.packages`. `apps.x86_64-linux.<имя>` появляется для записей с `mainProgram`.
 - Сохраняй `nixosModules.<имя>`, `homeModules.<имя>` и общие модули `.default`. Включение идёт через `programs.nix-repo.<имя>.enable`, подмена пакета через `.package`. Модуль доступен из каталога рецептов, сам пакет появляется после первой успешной публикации.
 - Для MCP используй `programs.mcp.servers` в Home Manager. Для Proton сохраняй выход `steamcompattool` и интеграцию через `programs.steam.extraCompatPackages` в NixOS или `xdg.dataFile` в Home Manager. Системный модуль Strata включает GVfs через `mkDefault`.
+- `homeModules.vicinae` использует штатные сервис и хук обновления приложения из Home Manager. `homeModules.faf-client-bin` содержит настройку игры в [`packages/faf-client-bin/home-module.nix`](packages/faf-client-bin/home-module.nix). При переносе существующей конфигурации сверяй службы, хуки, игровую интеграцию и файлы рабочего стола вместе с рецептом пакета.
 - Держи установки декларативными. Описывай runtime-зависимости средствами Nixpkgs и создавай обёртки в derivation. Если доступен рабочий рецепт в `/etc/nixos`, сверяй с ним зависимости и запуск. Личные пути, игровые префиксы, настройки и данные авторизации остаются в конфигурации пользователя.
 
 ## Как доставляются бинарники
