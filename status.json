@@ -194,9 +194,13 @@
     "fingerprint": "1ed418d7a6979b653fc7",
     "lastBuildAt": "2026-11-30T03:32:46+00:00",
     "message": "",
-    "published": {},
+    "published": {
+      "publishedAt": "2026-11-30T03:33:20+00:00",
+      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/vicinae-0.30.1-1ed418d7a6979b653fc7-9f573dd04389",
+      "version": "0.30.1"
+    },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46347714765",
-    "status": "verifying",
+    "status": "distributing",
     "upstream": {
       "ahead": 35,
       "branch": "main",
