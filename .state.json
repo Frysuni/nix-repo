@@ -1,26 +1,741 @@
 {
   "http": {
+    "repos/CachyOS/proton-cachyos": {
+      "etag": "\"adfa8cd12e5f245d59ce951af90facde4aec9c4ce013a9492d6d3721e31cee4a\"",
+      "result": "cachyos_main"
+    },
+    "repos/CachyOS/proton-cachyos/commits/cachyos-11.0-20261015-slr": {
+      "etag": "\"9c15ab4c71d03d77f17cd4230a4faac1f057a72339e6c5e3c21af334b1dcabd2\"",
+      "result": "26827b131c93a1ef9e29f27e0260f1051fccbff5"
+    },
+    "repos/CachyOS/proton-cachyos/commits/cachyos_11.0_release%2Fdev": {
+      "etag": "\"3b0483e553461e17ea2a67a89edd84adee87b4d06a7d327359716cae2d89c3f6\"",
+      "result": "1f529faf1c5065afaee1864f2089cbdf11b4920b"
+    },
+    "repos/CachyOS/proton-cachyos/commits/cachyos_main": {
+      "etag": "\"c904648fab8e6b46d15056fa9fba92c359f1ed5bda2a38fc90c6172117d7fa65\"",
+      "result": "55e91915c43ab921778f57b358a27eee30705a0f"
+    },
+    "repos/CachyOS/proton-cachyos/commits/proton-11.0-1-nightly": {
+      "etag": "\"3b0483e553461e17ea2a67a89edd84adee87b4d06a7d327359716cae2d89c3f6\"",
+      "result": "1f529faf1c5065afaee1864f2089cbdf11b4920b"
+    },
+    "repos/CachyOS/proton-cachyos/releases/latest": {
+      "etag": "\"fa04e914111db5d20f2ca8e3e11f4dbeeb51496242d3baa6a7f5d6ea677b61da\"",
+      "result": {
+        "assets": [
+          {
+            "digest": "sha256:4cb839213bc07bca8f9881bb140e12c5b398be0ccdf6aad4c67e62516c1d6ddc",
+            "name": "proton-cachyos-11.0-20261015-slr-arm64.sha512sum",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261015-slr/proton-cachyos-11.0-20261015-slr-arm64.sha512sum"
+          },
+          {
+            "digest": "sha256:c2849f62026a494bf6a43a36b35a63b3b796d480d141eea125d117b40f0f4107",
+            "name": "proton-cachyos-11.0-20261015-slr-arm64.tar.xz",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261015-slr/proton-cachyos-11.0-20261015-slr-arm64.tar.xz"
+          },
+          {
+            "digest": "sha256:9d6d0756f8e9fa5485e6039a73fedfb9665fa98be52a499082cb23d930a3e495",
+            "name": "proton-cachyos-11.0-20261015-slr-x86_64.sha512sum",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261015-slr/proton-cachyos-11.0-20261015-slr-x86_64.sha512sum"
+          },
+          {
+            "digest": "sha256:35e16eab636724e3ed7aa8e2dbc33eb8e102e0c63bbc28b5a39af544c75d5bd3",
+            "name": "proton-cachyos-11.0-20261015-slr-x86_64.tar.xz",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261015-slr/proton-cachyos-11.0-20261015-slr-x86_64.tar.xz"
+          },
+          {
+            "digest": "sha256:b55c0d706310582a40e539b7d3b177e21fa71cfe47ab2ae78ed2113fff5999c6",
+            "name": "proton-cachyos-11.0-20261015-slr-x86_64_v3.sha512sum",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261015-slr/proton-cachyos-11.0-20261015-slr-x86_64_v3.sha512sum"
+          },
+          {
+            "digest": "sha256:4f125bd7d2c724dc7d2d0553ca42f18c67022a6006e8629fe7f78d160a9ebdfb",
+            "name": "proton-cachyos-11.0-20261015-slr-x86_64_v3.tar.xz",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261015-slr/proton-cachyos-11.0-20261015-slr-x86_64_v3.tar.xz"
+          }
+        ],
+        "date": "2026-10-20T21:21:40Z",
+        "tag": "cachyos-11.0-20261015-slr"
+      }
+    },
+    "repos/CachyOS/proton-cachyos/releases?per_page=30": {
+      "etag": "\"40264b820cabedfe8045c5a67937257a8d3cdcf661fa248d4d757bbbd14f6f7c\"",
+      "result": {
+        "assets": [
+          {
+            "digest": "sha256:65aa709a3524731bbc8e48d580b54dd878e80eca75f010e1cd09010679263cc5",
+            "name": "proton-proton-11.0-1-beta1-378-g1f529faf-arm64.sha512sum",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/proton-11.0-1-nightly/proton-proton-11.0-1-beta1-378-g1f529faf-arm64.sha512sum"
+          },
+          {
+            "digest": "sha256:a46c597ab9fb3c5ad84944235d94efbfcff07509fa37bc44eebcb90a3b59c045",
+            "name": "proton-proton-11.0-1-beta1-378-g1f529faf-arm64.tar.xz",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/proton-11.0-1-nightly/proton-proton-11.0-1-beta1-378-g1f529faf-arm64.tar.xz"
+          },
+          {
+            "digest": "sha256:379ed79c5f7eee9d1e38fbeaf4e55220632d12b38426e03894ff9e8f902a36ca",
+            "name": "proton-proton-11.0-1-beta1-378-g1f529faf-x86_64-llvm.sha512sum",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/proton-11.0-1-nightly/proton-proton-11.0-1-beta1-378-g1f529faf-x86_64-llvm.sha512sum"
+          },
+          {
+            "digest": "sha256:89264dc8312e37db4d943fa5b45115c14eaf7c24260b62b40c76953f50855fbe",
+            "name": "proton-proton-11.0-1-beta1-378-g1f529faf-x86_64-llvm.tar.xz",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/proton-11.0-1-nightly/proton-proton-11.0-1-beta1-378-g1f529faf-x86_64-llvm.tar.xz"
+          },
+          {
+            "digest": "sha256:7c8d695a8a7bf16726e30eed562251c9510101b8b93db24d91c893f75589f11b",
+            "name": "proton-proton-11.0-1-beta1-378-g1f529faf-x86_64.sha512sum",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/proton-11.0-1-nightly/proton-proton-11.0-1-beta1-378-g1f529faf-x86_64.sha512sum"
+          },
+          {
+            "digest": "sha256:af88d870049c12538432393fc1878c3d4fb213a45b172e9c2843f2e383972c91",
+            "name": "proton-proton-11.0-1-beta1-378-g1f529faf-x86_64.tar.xz",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/proton-11.0-1-nightly/proton-proton-11.0-1-beta1-378-g1f529faf-x86_64.tar.xz"
+          },
+          {
+            "digest": "sha256:7323fff5a2d2cf6a4d7843004bf8a79bbc44bd801ebfcddec22b3b2b6ace27bd",
+            "name": "proton-proton-11.0-1-beta1-378-g1f529faf-x86_64_v3-llvm.sha512sum",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/proton-11.0-1-nightly/proton-proton-11.0-1-beta1-378-g1f529faf-x86_64_v3-llvm.sha512sum"
+          },
+          {
+            "digest": "sha256:58168354a9a6138d8d1d33e316e5972bf9bad48d9ff064b2a13793429717e3c9",
+            "name": "proton-proton-11.0-1-beta1-378-g1f529faf-x86_64_v3-llvm.tar.xz",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/proton-11.0-1-nightly/proton-proton-11.0-1-beta1-378-g1f529faf-x86_64_v3-llvm.tar.xz"
+          },
+          {
+            "digest": "sha256:6cba7329d5132087334763d5b1a37159087bf1aa0eacb65f63bfa2d4da34f37f",
+            "name": "proton-proton-11.0-1-beta1-378-g1f529faf-x86_64_v3.sha512sum",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/proton-11.0-1-nightly/proton-proton-11.0-1-beta1-378-g1f529faf-x86_64_v3.sha512sum"
+          },
+          {
+            "digest": "sha256:b07c6e4fe15b0949d516d8770f82ed69944837b992eda7e143ca632e1a9d1090",
+            "name": "proton-proton-11.0-1-beta1-378-g1f529faf-x86_64_v3.tar.xz",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/proton-11.0-1-nightly/proton-proton-11.0-1-beta1-378-g1f529faf-x86_64_v3.tar.xz"
+          }
+        ],
+        "date": "2026-11-29T21:07:48Z",
+        "tag": "proton-11.0-1-nightly"
+      }
+    },
+    "repos/DeusData/codebase-memory-mcp": {
+      "etag": "\"87a24b39915e847ab2a26d9ca10db62b60d0dfce0ff5642816c870ee660d2c75\"",
+      "result": "main"
+    },
+    "repos/DeusData/codebase-memory-mcp/commits/main": {
+      "etag": "\"a048462a906c6e9a744d128d733d9180b2447da2f3737c23f8e70178794831e7\"",
+      "result": "d5e39e5a4838bbc6988dae487dbdb75fa914b64f"
+    },
+    "repos/DeusData/codebase-memory-mcp/commits/v0.12.1": {
+      "etag": "\"fe4c4270efe6a225d515d4910d2835c95daefc8e0ca97e67c19a90163a032c19\"",
+      "result": "a7158ac2f48ca646b4527341b76f930f2aeff87e"
+    },
+    "repos/DeusData/codebase-memory-mcp/compare/a7158ac2f48ca646b4527341b76f930f2aeff87e...d5e39e5a4838bbc6988dae487dbdb75fa914b64f?per_page=1": {
+      "etag": "\"6c919c9470e357ae0460dafb58bbb943334b71c930a8716043cbba3a3e5d2f65\"",
+      "result": [
+        1684,
+        0
+      ]
+    },
+    "repos/DeusData/codebase-memory-mcp/releases/latest": {
+      "etag": "\"56e59f5be7ea904aceb58da7d78bc9587ae4eefb65ce211923e570ad68f3b51b\"",
+      "result": {
+        "assets": [
+          {
+            "digest": "sha256:103ddf75ccbe4e4de9faa57f074ee5f16b88edab6fd2f7dfd34e50d147dddffe",
+            "name": "checksums.txt",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/checksums.txt"
+          },
+          {
+            "digest": "sha256:44f3369ac3b0c1769a6e19b36af744b490dcf2446998f557c07a415126b4e91b",
+            "name": "checksums.txt.bundle",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/checksums.txt.bundle"
+          },
+          {
+            "digest": "sha256:0ec5ee5e482f3db9d40710c4465746d8f03d493b9a4d280317865a2daca39076",
+            "name": "codebase-memory-mcp-darwin-amd64.mcpb",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-darwin-amd64.mcpb"
+          },
+          {
+            "digest": "sha256:ac23276b8e88a6c49ba6f5d3e1e999dd6fa7870cb4006486694f60a0bd4b282a",
+            "name": "codebase-memory-mcp-darwin-amd64.mcpb.bundle",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-darwin-amd64.mcpb.bundle"
+          },
+          {
+            "digest": "sha256:ca6e64397a8ae80cec898a8205a6aa16750ac798acc05a0c3ed983837944a581",
+            "name": "codebase-memory-mcp-darwin-amd64.tar.gz",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-darwin-amd64.tar.gz"
+          },
+          {
+            "digest": "sha256:408f207bf094ec6c9d3b2df55c39831f05bf2812d7816235ae88ff64340d95e7",
+            "name": "codebase-memory-mcp-darwin-amd64.tar.gz.bundle",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-darwin-amd64.tar.gz.bundle"
+          },
+          {
+            "digest": "sha256:719e0f8d7e62192b485fa3df973a726ad04ae8647ad4561be4017d317e168d2e",
+            "name": "codebase-memory-mcp-darwin-arm64.mcpb",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-darwin-arm64.mcpb"
+          },
+          {
+            "digest": "sha256:c57943433d987beeecbc69168712defb6b16aac74c89203a8ff2efdeefbad1c1",
+            "name": "codebase-memory-mcp-darwin-arm64.mcpb.bundle",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-darwin-arm64.mcpb.bundle"
+          },
+          {
+            "digest": "sha256:9bfcbe38414b47969a3e1d1c1999f5357409387c86fa3d24221b5458267660d2",
+            "name": "codebase-memory-mcp-darwin-arm64.tar.gz",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-darwin-arm64.tar.gz"
+          },
+          {
+            "digest": "sha256:f91e4ef8f85cca95b43226e6af4284b22e43124c19ec56832fbe318f7525c525",
+            "name": "codebase-memory-mcp-darwin-arm64.tar.gz.bundle",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-darwin-arm64.tar.gz.bundle"
+          },
+          {
+            "digest": "sha256:30bb5a2e25ec299fd5aa60a62b0463ba220c566d291398970507cc73504c4463",
+            "name": "codebase-memory-mcp-linux-amd64-portable.mcpb",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-linux-amd64-portable.mcpb"
+          },
+          {
+            "digest": "sha256:54de7c61f504cd8ee1bbbab65fd04eb02c2e4ad74ed36cc49502cdc46531f830",
+            "name": "codebase-memory-mcp-linux-amd64-portable.mcpb.bundle",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-linux-amd64-portable.mcpb.bundle"
+          },
+          {
+            "digest": "sha256:8c3d0341064301e78ecc84cf7348d4e2c6562a0f57448243ea560aaa34de36c1",
+            "name": "codebase-memory-mcp-linux-amd64-portable.tar.gz",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-linux-amd64-portable.tar.gz"
+          },
+          {
+            "digest": "sha256:3d9ce01febb291942bfb9887b5cf0cbe81c399db6d0b7f66788e441e8340b16f",
+            "name": "codebase-memory-mcp-linux-amd64-portable.tar.gz.bundle",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-linux-amd64-portable.tar.gz.bundle"
+          },
+          {
+            "digest": "sha256:8453015145f072c1b9b019cbdd02cea8cc6f18cc5e116036dd20992631c638c7",
+            "name": "codebase-memory-mcp-linux-amd64.tar.gz",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-linux-amd64.tar.gz"
+          },
+          {
+            "digest": "sha256:212b679d0d64328772733625036e90d63d1df2cc68031a2629c6baa255532e9c",
+            "name": "codebase-memory-mcp-linux-amd64.tar.gz.bundle",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-linux-amd64.tar.gz.bundle"
+          },
+          {
+            "digest": "sha256:ef1415a99ae282628ddab689ad83b8bd5e19785d29579a2397efa9b2736d852c",
+            "name": "codebase-memory-mcp-linux-arm64-portable.mcpb",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-linux-arm64-portable.mcpb"
+          },
+          {
+            "digest": "sha256:b04d5111ac4f5f9b7ba8fd61ca256eac50f149652840779cb94e26655a883084",
+            "name": "codebase-memory-mcp-linux-arm64-portable.mcpb.bundle",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-linux-arm64-portable.mcpb.bundle"
+          },
+          {
+            "digest": "sha256:ed0f1f548cd79b121c401c2e9f7841c189a001af26d3768368088c24f6a53533",
+            "name": "codebase-memory-mcp-linux-arm64-portable.tar.gz",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-linux-arm64-portable.tar.gz"
+          },
+          {
+            "digest": "sha256:83ef419223ee0edf71b9a2d2c45b6ef1ab4df5b176faf5a14641fdbee37417fc",
+            "name": "codebase-memory-mcp-linux-arm64-portable.tar.gz.bundle",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-linux-arm64-portable.tar.gz.bundle"
+          },
+          {
+            "digest": "sha256:8575f126092660b93b170bdc2e06f3ef2dd28d3cc49ad6d0895dc3e4767219cd",
+            "name": "codebase-memory-mcp-linux-arm64.tar.gz",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-linux-arm64.tar.gz"
+          },
+          {
+            "digest": "sha256:25eb93a0d44da882082b450165c73696218edfb550bd70494471b2550971219b",
+            "name": "codebase-memory-mcp-linux-arm64.tar.gz.bundle",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-linux-arm64.tar.gz.bundle"
+          },
+          {
+            "digest": "sha256:ca6e64397a8ae80cec898a8205a6aa16750ac798acc05a0c3ed983837944a581",
+            "name": "codebase-memory-mcp-ui-darwin-amd64.tar.gz",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-ui-darwin-amd64.tar.gz"
+          },
+          {
+            "digest": "sha256:9bfcbe38414b47969a3e1d1c1999f5357409387c86fa3d24221b5458267660d2",
+            "name": "codebase-memory-mcp-ui-darwin-arm64.tar.gz",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-ui-darwin-arm64.tar.gz"
+          },
+          {
+            "digest": "sha256:8c3d0341064301e78ecc84cf7348d4e2c6562a0f57448243ea560aaa34de36c1",
+            "name": "codebase-memory-mcp-ui-linux-amd64-portable.tar.gz",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-ui-linux-amd64-portable.tar.gz"
+          },
+          {
+            "digest": "sha256:8453015145f072c1b9b019cbdd02cea8cc6f18cc5e116036dd20992631c638c7",
+            "name": "codebase-memory-mcp-ui-linux-amd64.tar.gz",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-ui-linux-amd64.tar.gz"
+          },
+          {
+            "digest": "sha256:ed0f1f548cd79b121c401c2e9f7841c189a001af26d3768368088c24f6a53533",
+            "name": "codebase-memory-mcp-ui-linux-arm64-portable.tar.gz",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-ui-linux-arm64-portable.tar.gz"
+          },
+          {
+            "digest": "sha256:8575f126092660b93b170bdc2e06f3ef2dd28d3cc49ad6d0895dc3e4767219cd",
+            "name": "codebase-memory-mcp-ui-linux-arm64.tar.gz",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-ui-linux-arm64.tar.gz"
+          },
+          {
+            "digest": "sha256:4e4e0f16b45233af5c757a1fcbe3c3b16e9056375b1fbe2ce020b6de75dedcc0",
+            "name": "codebase-memory-mcp-ui-windows-amd64.zip",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-ui-windows-amd64.zip"
+          },
+          {
+            "digest": "sha256:934ab6bd67a76c6ebd9e110d87b7090ffd629919bedaeddabe5a19175038b063",
+            "name": "codebase-memory-mcp-ui-windows-arm64.zip",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-ui-windows-arm64.zip"
+          },
+          {
+            "digest": "sha256:4994e13d5a7309101fd679cefe1e540473a146fbbebc702446bbc99e29b2c38f",
+            "name": "codebase-memory-mcp-windows-amd64.mcpb",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-windows-amd64.mcpb"
+          },
+          {
+            "digest": "sha256:b0aa920bd2fe6a6e4d97ae9bf25d0c3adb5c9c95666340bc1e87330c96ed0dfd",
+            "name": "codebase-memory-mcp-windows-amd64.mcpb.bundle",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-windows-amd64.mcpb.bundle"
+          },
+          {
+            "digest": "sha256:4e4e0f16b45233af5c757a1fcbe3c3b16e9056375b1fbe2ce020b6de75dedcc0",
+            "name": "codebase-memory-mcp-windows-amd64.zip",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-windows-amd64.zip"
+          },
+          {
+            "digest": "sha256:f1ef5c078cfd2eaeb59473fe1b68629ca2a14aec0a88cd56fa792d57331b4c7b",
+            "name": "codebase-memory-mcp-windows-amd64.zip.bundle",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-windows-amd64.zip.bundle"
+          },
+          {
+            "digest": "sha256:fbfd672635a6819d93ca3297197677d3e321effe066dc8482754bee8f5412399",
+            "name": "codebase-memory-mcp-windows-arm64.mcpb",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-windows-arm64.mcpb"
+          },
+          {
+            "digest": "sha256:57498ba7844495ba6898609acebc2c5ed364298c8100e20eed84e8a155e0faa1",
+            "name": "codebase-memory-mcp-windows-arm64.mcpb.bundle",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-windows-arm64.mcpb.bundle"
+          },
+          {
+            "digest": "sha256:934ab6bd67a76c6ebd9e110d87b7090ffd629919bedaeddabe5a19175038b063",
+            "name": "codebase-memory-mcp-windows-arm64.zip",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-windows-arm64.zip"
+          },
+          {
+            "digest": "sha256:7c8a77dd913b8073e547993b08f7466090156c0e3f52205884964e46aabcab8c",
+            "name": "codebase-memory-mcp-windows-arm64.zip.bundle",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-windows-arm64.zip.bundle"
+          },
+          {
+            "digest": "sha256:1083a628a423eb3bf9e725467f931abeee9778007ac7dcee16decbb7a4945709",
+            "name": "release-candidates.tsv",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/release-candidates.tsv"
+          },
+          {
+            "digest": "sha256:2e96507fd6fe20f3a19f0573e365882f6631011fc2654c3dd99b2b925be09883",
+            "name": "release-candidates.tsv.bundle",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/release-candidates.tsv.bundle"
+          },
+          {
+            "digest": "sha256:440d7c605d27dc9208361e87edc2f38f4b07943d6d653548eceeaafc3bd2107b",
+            "name": "release-selection.tsv",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/release-selection.tsv"
+          },
+          {
+            "digest": "sha256:f522292f12cc4a0af21d28b7b638d8595130edf856a6e89b4018391402b6c7fb",
+            "name": "release-selection.tsv.bundle",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/release-selection.tsv.bundle"
+          },
+          {
+            "digest": "sha256:5cd10369a2fa1414475357c5b8ef60c269b920d2122635e968e3591ddc19d909",
+            "name": "sbom.json",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/sbom.json"
+          },
+          {
+            "digest": "sha256:09d5ea125cf67e219ba41080bed6a6f74bc8353dff3d3a5261b0da0e16bbb927",
+            "name": "virustotal-associations.tsv",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/virustotal-associations.tsv"
+          },
+          {
+            "digest": "sha256:bdc7f856883d90140befd1ce3dd4ef624bcfb89b8ccab2e3a1f21e70aaa2a0b0",
+            "name": "virustotal-candidate-results.tsv",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/virustotal-candidate-results.tsv"
+          },
+          {
+            "digest": "sha256:c675b20ed104fde556a105815f99a067fe88f54ae234d925a123fed4074ebef1",
+            "name": "virustotal-candidate-results.tsv.bundle",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/virustotal-candidate-results.tsv.bundle"
+          },
+          {
+            "digest": "sha256:af45b142d89a4d053727074c7ccbae9a56bb4bd312b0448554691d65a6bdb8b6",
+            "name": "virustotal-evidence-checksums.txt",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/virustotal-evidence-checksums.txt"
+          },
+          {
+            "digest": "sha256:a505ce89a3b5295b15ed172f7a5b1b876edbd0aaba74105555d6767edb7811de",
+            "name": "virustotal-results.tsv",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/virustotal-results.tsv"
+          },
+          {
+            "digest": "sha256:1470197a9ee28e785a9ab3548b66d05d69719bd8b64383434f8311a48a9eed76",
+            "name": "virustotal-scan-set.tsv",
+            "url": "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/virustotal-scan-set.tsv"
+          }
+        ],
+        "date": "2026-10-16T23:35:48Z",
+        "tag": "v0.12.1"
+      }
+    },
+    "repos/FAForever/downlords-faf-client": {
+      "etag": "\"fdb2662bce4aadafd9cd0ffe685cd7a59e4f6b0b5d78884a9bb529293a045c0f\"",
+      "result": "develop"
+    },
+    "repos/FAForever/downlords-faf-client/commits/develop": {
+      "etag": "\"cef678b038b064a20e436a0a4ba0d3f7e3980ea2ce0618431cddaf89b57c166b\"",
+      "result": "42d8350877255adb98b4b881658592fe19d2552c"
+    },
+    "repos/FAForever/downlords-faf-client/commits/v2026.11.2": {
+      "etag": "\"13a99a0b140a967fd951b61e16dc3d2b07997a305cb3499107a1a7cf356e916e\"",
+      "result": "347cb15d94e6e5dfd76145a371c8b13eab81ffa9"
+    },
+    "repos/FAForever/downlords-faf-client/compare/347cb15d94e6e5dfd76145a371c8b13eab81ffa9...42d8350877255adb98b4b881658592fe19d2552c?per_page=1": {
+      "etag": "\"16d81c062e46acc34019f3a5efa9fde9f1ddf722685c591394bb072ff040611e\"",
+      "result": [
+        5,
+        0
+      ]
+    },
+    "repos/FAForever/downlords-faf-client/releases/latest": {
+      "etag": "\"5c4049c8b2973367278c70d143128bd9da38d30029c8f593898dc03e79d88758\"",
+      "result": {
+        "assets": [
+          {
+            "digest": "sha256:90dec7a4fd58ca5da83f3eb565d7e1203126a65a0dc816cf202f4e403b284752",
+            "name": "faf_unix_2026_11_2.tar.gz",
+            "url": "https://github.com/FAForever/downlords-faf-client/releases/download/v2026.11.2/faf_unix_2026_11_2.tar.gz"
+          },
+          {
+            "digest": "sha256:5ffba29ebd26fb06ee70f1ae2df382a2dd0da40098addd1b10a6384a94e38468",
+            "name": "faf_windows-x64_2026_11_2.exe",
+            "url": "https://github.com/FAForever/downlords-faf-client/releases/download/v2026.11.2/faf_windows-x64_2026_11_2.exe"
+          },
+          {
+            "digest": "sha256:eba80d0c3160461422ca1ee8b0a9a097108834e7d7ce0099d09617436c281803",
+            "name": "faf_windows-x64_2026_11_2.zip",
+            "url": "https://github.com/FAForever/downlords-faf-client/releases/download/v2026.11.2/faf_windows-x64_2026_11_2.zip"
+          }
+        ],
+        "date": "2026-11-28T13:37:51Z",
+        "tag": "v2026.11.2"
+      }
+    },
+    "repos/ZzEdovec/onlinefix-linux": {
+      "etag": "\"a8d2896129e26c02024c7d5f111d01881e2d1371773ce51caaa4a95a1419e73d\"",
+      "result": "main"
+    },
+    "repos/ZzEdovec/onlinefix-linux/commits/main": {
+      "etag": "\"f2677db3d1d3344325ee1a190dfab70214c40d00b392baa64d93939369bbf2e3\"",
+      "result": "86528986f71c3da0972a670c08feb0bb70a3dbe2"
+    },
+    "repos/ZzEdovec/onlinefix-linux/commits/v2.7.1": {
+      "etag": "\"f2677db3d1d3344325ee1a190dfab70214c40d00b392baa64d93939369bbf2e3\"",
+      "result": "86528986f71c3da0972a670c08feb0bb70a3dbe2"
+    },
+    "repos/ZzEdovec/onlinefix-linux/compare/86528986f71c3da0972a670c08feb0bb70a3dbe2...86528986f71c3da0972a670c08feb0bb70a3dbe2?per_page=1": {
+      "etag": "\"08f52cd1fff4fb42a8ca7c26f922919282b29446ad3fec56ce62938af9dcc117\"",
+      "result": [
+        0,
+        0
+      ]
+    },
+    "repos/ZzEdovec/onlinefix-linux/releases/latest": {
+      "etag": "\"f932a7b4cf2e869193ccb89c603c2587801ec3949a2b92eff32ffba08a0a876f\"",
+      "result": {
+        "assets": [
+          {
+            "digest": "sha256:9cae4f2cc06669ec1a1477102d1d25acf96f8393c9c1d61c3728424d2edca5d1",
+            "name": "OFMELauncher.jar",
+            "url": "https://github.com/ZzEdovec/onlinefix-linux/releases/download/v2.7.1/OFMELauncher.jar"
+          },
+          {
+            "digest": "sha256:26b7728485a85540bc19c75cd63ccc97334e0516c09a0381a5d850ff4e2b34dd",
+            "name": "onlinefix_launcher_installer",
+            "url": "https://github.com/ZzEdovec/onlinefix-linux/releases/download/v2.7.1/onlinefix_launcher_installer"
+          }
+        ],
+        "date": "2026-07-25T15:01:56Z",
+        "tag": "v2.7.1"
+      }
+    },
+    "repos/lgse/strata": {
+      "etag": "\"490888f4e3ef6fc087098e6c4e0f88ff53dbbb93c1c8f63ba3bd7b77a3ae227a\"",
+      "result": "main"
+    },
+    "repos/lgse/strata/commits/main": {
+      "etag": "\"c6a103794315bde2b5669c4d2128c449ba770e66cd7f9ca4c361c6cfde4ca865\"",
+      "result": "53fbf4034631a59da34fa904a63e5d319ac5734d"
+    },
+    "repos/lgse/strata/commits/v1.2.2": {
+      "etag": "\"260bc04b72d47ea3b9b256079e56222d03ea3eda0fef8874edd89ed9975995f7\"",
+      "result": "ed544cf3bbb3968299ed8223148a65823739d48f"
+    },
+    "repos/lgse/strata/compare/ed544cf3bbb3968299ed8223148a65823739d48f...53fbf4034631a59da34fa904a63e5d319ac5734d?per_page=1": {
+      "etag": "\"589d25861fd3dc37e0ac3c10f81a6ebea5ee032224ef45e639ddfede7e397323\"",
+      "result": [
+        3,
+        0
+      ]
+    },
+    "repos/lgse/strata/releases/latest": {
+      "etag": "\"9a320c78245d4266bb96e608374bae786fd24106b0f330a9b6b05477cc42eccf\"",
+      "result": {
+        "assets": [
+          {
+            "digest": "sha256:628575989c7f36b1b87b3a888be2c2b98c78cab3a3bc6e00296cfd144ad7959a",
+            "name": "install.sh",
+            "url": "https://github.com/lgse/strata/releases/download/v1.2.2/install.sh"
+          },
+          {
+            "digest": "sha256:67b2c6c7a02d80d8439923e1d898fb119d5e1a75af6dc97e019fbd3c99564765",
+            "name": "install.sh.sha256",
+            "url": "https://github.com/lgse/strata/releases/download/v1.2.2/install.sh.sha256"
+          },
+          {
+            "digest": "sha256:b0e01dd5879704e79ab9efdbd11df893ccf8c24f9e497646456a1e0d3492d9b5",
+            "name": "strata-1.2.2-aarch64-unknown-linux-gnu.debug",
+            "url": "https://github.com/lgse/strata/releases/download/v1.2.2/strata-1.2.2-aarch64-unknown-linux-gnu.debug"
+          },
+          {
+            "digest": "sha256:5a2ebd6f33b0459784e9115b6e75c33a0670bd6b522b866cac40f65aed738398",
+            "name": "strata-1.2.2-aarch64-unknown-linux-gnu.debug.sha256",
+            "url": "https://github.com/lgse/strata/releases/download/v1.2.2/strata-1.2.2-aarch64-unknown-linux-gnu.debug.sha256"
+          },
+          {
+            "digest": "sha256:8dc0bf3f4e62e1c7d894bbb7dda15006019253844342f9c5dea33638b308560d",
+            "name": "strata-1.2.2-aarch64-unknown-linux-gnu.tar.gz",
+            "url": "https://github.com/lgse/strata/releases/download/v1.2.2/strata-1.2.2-aarch64-unknown-linux-gnu.tar.gz"
+          },
+          {
+            "digest": "sha256:fc6bbd24f00bd0ed84a78b47c69f80ff10a1cfb9e0c0c1492850ba7afd524f3a",
+            "name": "strata-1.2.2-aarch64-unknown-linux-gnu.tar.gz.sha256",
+            "url": "https://github.com/lgse/strata/releases/download/v1.2.2/strata-1.2.2-aarch64-unknown-linux-gnu.tar.gz.sha256"
+          },
+          {
+            "digest": "sha256:19ef7fbf6b7681db77f3d808f3d719f85a6d3c5e70a96bba46f947baa8f663b9",
+            "name": "strata-1.2.2-x86_64-unknown-linux-gnu.debug",
+            "url": "https://github.com/lgse/strata/releases/download/v1.2.2/strata-1.2.2-x86_64-unknown-linux-gnu.debug"
+          },
+          {
+            "digest": "sha256:4fe658308481b192de70993ecc2854a52e09d78912c6497a2fd109b93aeb487d",
+            "name": "strata-1.2.2-x86_64-unknown-linux-gnu.debug.sha256",
+            "url": "https://github.com/lgse/strata/releases/download/v1.2.2/strata-1.2.2-x86_64-unknown-linux-gnu.debug.sha256"
+          },
+          {
+            "digest": "sha256:3a9559292fc5cd1e0038c57eee652691edfba3509bdac5ea55424d91bbf9adf4",
+            "name": "strata-1.2.2-x86_64-unknown-linux-gnu.tar.gz",
+            "url": "https://github.com/lgse/strata/releases/download/v1.2.2/strata-1.2.2-x86_64-unknown-linux-gnu.tar.gz"
+          },
+          {
+            "digest": "sha256:4be4404603d6f24f1b47f122d7c27a6499692903ec0fc9465e7112699cefa88f",
+            "name": "strata-1.2.2-x86_64-unknown-linux-gnu.tar.gz.sha256",
+            "url": "https://github.com/lgse/strata/releases/download/v1.2.2/strata-1.2.2-x86_64-unknown-linux-gnu.tar.gz.sha256"
+          },
+          {
+            "digest": "sha256:3791c49396b07ef0b0ecc8b12afd019fced0057af6a3843c04714eeb60512234",
+            "name": "strata-update-manifest.json",
+            "url": "https://github.com/lgse/strata/releases/download/v1.2.2/strata-update-manifest.json"
+          },
+          {
+            "digest": "sha256:de0e620d6106d01693d540275899d1c62e37c70982d4c31c88e8ff0f9d017988",
+            "name": "strata-update-manifest.signatures.json",
+            "url": "https://github.com/lgse/strata/releases/download/v1.2.2/strata-update-manifest.signatures.json"
+          }
+        ],
+        "date": "2026-11-24T17:31:32Z",
+        "tag": "v1.2.2"
+      }
+    },
+    "repos/miuuyy/codex-chatgpt-web": {
+      "etag": "\"d9aabbe71d87359e98ba8801e420b17f68b1268546af234b0bc7dbbb535bd547\"",
+      "result": "main"
+    },
+    "repos/miuuyy/codex-chatgpt-web/commits/main": {
+      "etag": "\"cb87e8d310350fdf9385731270551e0af87d277aa1e85520ce57c6d597e48fdf\"",
+      "result": "065a478e380c75080d2d304db5db46915a160a92"
+    },
+    "repos/miuuyy/codex-chatgpt-web/commits/v6.2.0": {
+      "etag": "\"031f7a35f87fdc43f217421d97662a7679f3e503562db350c4c7770bf0c33cba\"",
+      "result": "fc701f6fbcff9fb65f679445389aca0c60410271"
+    },
+    "repos/miuuyy/codex-chatgpt-web/compare/fc701f6fbcff9fb65f679445389aca0c60410271...065a478e380c75080d2d304db5db46915a160a92?per_page=1": {
+      "etag": "\"616827cf2e097acc41d4554c7466c758d76b8b73ac9d1b0f3347fe4ce434b2b7\"",
+      "result": [
+        1,
+        0
+      ]
+    },
+    "repos/miuuyy/codex-chatgpt-web/releases/latest": {
+      "etag": "\"956a8c64593ff0f02b449450c7550a4b76de0d56f41c2a6a0ab9fa7a806ae45a\"",
+      "result": {
+        "assets": [
+          {
+            "digest": "sha256:2cb858b2db8fc793bca2093489c5bc8eee615d002cc4924254904044c27a0afa",
+            "name": "Bun-1.4.0.md",
+            "url": "https://github.com/miuuyy/codex-chatgpt-web/releases/download/v6.2.0/Bun-1.4.0.md"
+          },
+          {
+            "digest": "sha256:159d7a5d100f1561d747fa86733ab9e08c0c28de1b88f25ba80a96090bee3a7c",
+            "name": "checksums.txt",
+            "url": "https://github.com/miuuyy/codex-chatgpt-web/releases/download/v6.2.0/checksums.txt"
+          },
+          {
+            "digest": "sha256:a621068df19e0445571ed88e8f9dec580b6347ec60306020e7af2e8723548236",
+            "name": "codex-chatgpt-web-darwin-amd64.tar.gz",
+            "url": "https://github.com/miuuyy/codex-chatgpt-web/releases/download/v6.2.0/codex-chatgpt-web-darwin-amd64.tar.gz"
+          },
+          {
+            "digest": "sha256:c7e82e3a57842d604d69adebd7e958c074ad4da7ee364e495b14a7bca75b1aef",
+            "name": "codex-chatgpt-web-darwin-arm64.tar.gz",
+            "url": "https://github.com/miuuyy/codex-chatgpt-web/releases/download/v6.2.0/codex-chatgpt-web-darwin-arm64.tar.gz"
+          },
+          {
+            "digest": "sha256:06ad777ead4c22ef187dc261294e7c9ad069b5be982c161fb2a16ef13424533c",
+            "name": "codex-chatgpt-web-linux-amd64.tar.gz",
+            "url": "https://github.com/miuuyy/codex-chatgpt-web/releases/download/v6.2.0/codex-chatgpt-web-linux-amd64.tar.gz"
+          },
+          {
+            "digest": "sha256:fad5cf98c2048edec82372bf85006568ae4073e2784598ba8cd9951f3c792133",
+            "name": "codex-chatgpt-web-linux-arm64.tar.gz",
+            "url": "https://github.com/miuuyy/codex-chatgpt-web/releases/download/v6.2.0/codex-chatgpt-web-linux-arm64.tar.gz"
+          },
+          {
+            "digest": "sha256:69874611c795d5631aeb4c8f2f57d106b5c7d95482106aca1b1e44dac2fa36a7",
+            "name": "codex-chatgpt-web-windows-amd64.zip",
+            "url": "https://github.com/miuuyy/codex-chatgpt-web/releases/download/v6.2.0/codex-chatgpt-web-windows-amd64.zip"
+          },
+          {
+            "digest": "sha256:5d4c6750e43cc57464da9405012ecaed08adcfd2c37d8eb09a6abe891b945575",
+            "name": "codex-web-gpt-6.2.0-linux-arm64.AppImage",
+            "url": "https://github.com/miuuyy/codex-chatgpt-web/releases/download/v6.2.0/codex-web-gpt-6.2.0-linux-arm64.AppImage"
+          },
+          {
+            "digest": "sha256:b6d563a03e4d9df800f9280ed530e1d4ef053e5f5f473ae22d61563d81544d03",
+            "name": "codex-web-gpt-6.2.0-linux-x64.AppImage",
+            "url": "https://github.com/miuuyy/codex-chatgpt-web/releases/download/v6.2.0/codex-web-gpt-6.2.0-linux-x64.AppImage"
+          },
+          {
+            "digest": "sha256:6fdfd310572801cc92fa83e229742f1c8766175cc72c831ef7a54e58018605f9",
+            "name": "codex-web-gpt-6.2.0-mac-arm64.dmg",
+            "url": "https://github.com/miuuyy/codex-chatgpt-web/releases/download/v6.2.0/codex-web-gpt-6.2.0-mac-arm64.dmg"
+          },
+          {
+            "digest": "sha256:0d0026fc924cb929f4c8c3f91f1c06d0433f6eebc4bfa6d13452e51611707278",
+            "name": "codex-web-gpt-6.2.0-mac-arm64.zip",
+            "url": "https://github.com/miuuyy/codex-chatgpt-web/releases/download/v6.2.0/codex-web-gpt-6.2.0-mac-arm64.zip"
+          },
+          {
+            "digest": "sha256:c2e2c328e493bffb2ef9d80a91132d8a901800a7641ec9f4e21834bfb5bff2e6",
+            "name": "codex-web-gpt-6.2.0-mac-x64.dmg",
+            "url": "https://github.com/miuuyy/codex-chatgpt-web/releases/download/v6.2.0/codex-web-gpt-6.2.0-mac-x64.dmg"
+          },
+          {
+            "digest": "sha256:376d61b27910bf168ea2ab5c680a5edb864a050b6a46ea728dd0aaa2047405ca",
+            "name": "codex-web-gpt-6.2.0-mac-x64.zip",
+            "url": "https://github.com/miuuyy/codex-chatgpt-web/releases/download/v6.2.0/codex-web-gpt-6.2.0-mac-x64.zip"
+          },
+          {
+            "digest": "sha256:078d5427ac740ec404e5c1e53b13d34b5a43811db07635415523a098ce278a79",
+            "name": "codex-web-gpt-6.2.0-win-x64.exe",
+            "url": "https://github.com/miuuyy/codex-chatgpt-web/releases/download/v6.2.0/codex-web-gpt-6.2.0-win-x64.exe"
+          },
+          {
+            "digest": "sha256:f319b61fdaffc6a937a06e1fc894790716918a7fcaead9a3009ed50fa9a0ac8b",
+            "name": "install-launcher.ps1",
+            "url": "https://github.com/miuuyy/codex-chatgpt-web/releases/download/v6.2.0/install-launcher.ps1"
+          },
+          {
+            "digest": "sha256:7a92e1aec6365315e6d0d7aaebc22a4c41426bed865bf918acc7089665fd0abb",
+            "name": "install-launcher.sh",
+            "url": "https://github.com/miuuyy/codex-chatgpt-web/releases/download/v6.2.0/install-launcher.sh"
+          },
+          {
+            "digest": "sha256:a9fefc512ba84a537627e53d3c8a351442ac5767cdb4b7a6a17e3145e237b973",
+            "name": "install.sh",
+            "url": "https://github.com/miuuyy/codex-chatgpt-web/releases/download/v6.2.0/install.sh"
+          },
+          {
+            "digest": "sha256:fb293dcf753752a80c7bec86cd406b53c55b086c1f1bbf71425ce437ea3f1e4c",
+            "name": "libnotify-0.8.7-LGPL-2.1.md",
+            "url": "https://github.com/miuuyy/codex-chatgpt-web/releases/download/v6.2.0/libnotify-0.8.7-LGPL-2.1.md"
+          },
+          {
+            "digest": "sha256:d8b06e8d802722749b8f09e4ed1f2439fde0995a09b7e47c65dca3cc54d43d6e",
+            "name": "LICENSE",
+            "url": "https://github.com/miuuyy/codex-chatgpt-web/releases/download/v6.2.0/LICENSE"
+          },
+          {
+            "digest": "sha256:63185ca181141c309876bf144cf7f3e1056d01cc2e5fea784575eddaf12d15f8",
+            "name": "THIRD_PARTY_NOTICES.txt",
+            "url": "https://github.com/miuuyy/codex-chatgpt-web/releases/download/v6.2.0/THIRD_PARTY_NOTICES.txt"
+          }
+        ],
+        "date": "2026-11-23T23:45:35Z",
+        "tag": "v6.2.0"
+      }
+    },
+    "repos/oraios/serena": {
+      "etag": "\"aab5c3467b0562b515460e87e871bd1e751a083a78430ed2aac88b119908a09e\"",
+      "result": "main"
+    },
+    "repos/oraios/serena/commits/main": {
+      "etag": "\"c1be3e30cd706de2d3a925cf848214cb914dfc7524cc62db6289fd1358aeaf38\"",
+      "result": "46f5dca7a0847be965bee988b4efa3ca14cedb3b"
+    },
+    "repos/oraios/serena/commits/v2.1.0": {
+      "etag": "\"a308e9b45c40388d95c5d1157298c4869a04020f52208a8ca5b6d2ca0a27dd64\"",
+      "result": "5e4f5cd173c7ff3eed37ee3f1de6c266b937c5dc"
+    },
+    "repos/oraios/serena/compare/5e4f5cd173c7ff3eed37ee3f1de6c266b937c5dc...46f5dca7a0847be965bee988b4efa3ca14cedb3b?per_page=1": {
+      "etag": "\"80dd2ec8a1e983c75bb29974e1873d16f5f3127f08c256e63b928d20930dd656\"",
+      "result": [
+        79,
+        0
+      ]
+    },
+    "repos/oraios/serena/releases/latest": {
+      "etag": "\"214834e59326f3caf7b5f495f4d405169dac0c39d42f90ab21a3bffd8ded626d\"",
+      "result": {
+        "assets": [],
+        "date": "2026-10-19T17:30:43Z",
+        "tag": "v2.1.0"
+      }
+    },
     "repos/xjoker/codex-switch": {
-      "etag": "\"6df5b3684befad797bcbb64164111fd5667e9accbc6215b7ca3577a7b13fafcf\"",
+      "etag": "\"3af2cc23f1e2d5684f72fc1b40a25b860c57c9bd888158d604bdd32ee98d87eb\"",
       "result": "master"
     },
     "repos/xjoker/codex-switch/commits/master": {
-      "etag": "\"13a7291f8886445179e912b6c6b9b7531a625f90e82a39c39d8f082b1983edfb\"",
+      "etag": "\"550a8f262eacb6a52076a3acaf8cf14a4d63d39e7b7b3f2e02122451a50873ab\"",
       "result": "fe14af0d6b9317a464493816f8bd074eccfae785"
     },
     "repos/xjoker/codex-switch/commits/v20261001.5.0": {
-      "etag": "\"93d7736a5bdfba6613c5727b00189c7105274d6d0082b37d6dad03fe0fee76fd\"",
+      "etag": "\"b8ef27f0443254b8536f5934c5b105b8430fe4f3253b32b37ed29f59722bba2a\"",
       "result": "629d3b6c26036d1bd46898591a1a5e64544bc045"
     },
     "repos/xjoker/codex-switch/compare/629d3b6c26036d1bd46898591a1a5e64544bc045...fe14af0d6b9317a464493816f8bd074eccfae785?per_page=1": {
-      "etag": "\"6d25205b5ada0dab34a3a51ad4216c148dfb02e1bd7be05e3cdc05d2cfcdc04b\"",
+      "etag": "\"1cdc240b19510fd289f585c4b6f6398237fe247f2b47d530d8431ddd511a0ca1\"",
       "result": [
         1,
         0
       ]
     },
     "repos/xjoker/codex-switch/releases/latest": {
-      "etag": "\"3222e766b8a077f3e1077ab293f3ff3149ba97aed6308578db1d3bbddb96a55d\"",
+      "etag": "\"ae4d43e29706d1e1ea088d7e470e0ef7165bd04f305a6f9e47b08b7c4059e449\"",
       "result": {
         "assets": [
           {
@@ -110,14 +825,48 @@
     }
   },
   "packages": {
+    "codebase-memory-mcp": {
+      "attemptedAt": "2026-11-30T00:02:52+00:00",
+      "checkedAt": "2026-11-30T00:02:52+00:00",
+      "fingerprint": "ffba468688dbc3fa3ec0",
+      "lastBuildAt": "2026-11-30T00:02:52+00:00",
+      "message": "",
+      "published": {},
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326522232",
+      "status": "building",
+      "upstream": {
+        "ahead": 1684,
+        "branch": "main",
+        "head": "d5e39e5a4838bbc6988dae487dbdb75fa914b64f",
+        "release": "v0.12.1",
+        "repo": "DeusData/codebase-memory-mcp"
+      }
+    },
+    "codex-chatgpt-web": {
+      "attemptedAt": "2026-11-30T00:02:52+00:00",
+      "checkedAt": "2026-11-30T00:02:52+00:00",
+      "fingerprint": "035d9ae937ef8e61d127",
+      "lastBuildAt": "2026-11-30T00:02:52+00:00",
+      "message": "",
+      "published": {},
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326522232",
+      "status": "building",
+      "upstream": {
+        "ahead": 1,
+        "branch": "main",
+        "head": "065a478e380c75080d2d304db5db46915a160a92",
+        "release": "v6.2.0",
+        "repo": "miuuyy/codex-chatgpt-web"
+      }
+    },
     "codex-switch": {
-      "attemptedAt": "2026-11-30T00:01:50+00:00",
-      "checkedAt": "2026-11-30T00:01:50+00:00",
+      "attemptedAt": "2026-11-30T00:02:52+00:00",
+      "checkedAt": "2026-11-30T00:02:52+00:00",
       "fingerprint": "f76a8354540cf556ac60",
       "lastBuildAt": "2026-11-30T00:01:50+00:00",
       "message": "Build or smoke test failed",
       "published": {},
-      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326457119",
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326522232",
       "status": "error",
       "upstream": {
         "ahead": 1,
@@ -125,6 +874,108 @@
         "head": "fe14af0d6b9317a464493816f8bd074eccfae785",
         "release": "v20261001.5.0",
         "repo": "xjoker/codex-switch"
+      }
+    },
+    "faf-client-bin": {
+      "attemptedAt": "2026-11-30T00:02:52+00:00",
+      "checkedAt": "2026-11-30T00:02:52+00:00",
+      "fingerprint": "fee4304df8cf0b8c12d8",
+      "lastBuildAt": "2026-11-30T00:02:52+00:00",
+      "message": "",
+      "published": {},
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326522232",
+      "status": "building",
+      "upstream": {
+        "ahead": 5,
+        "branch": "develop",
+        "head": "42d8350877255adb98b4b881658592fe19d2552c",
+        "release": "v2026.11.2",
+        "repo": "FAForever/downlords-faf-client"
+      }
+    },
+    "onlinefix-linux-launcher": {
+      "attemptedAt": "2026-11-30T00:02:52+00:00",
+      "checkedAt": "2026-11-30T00:02:52+00:00",
+      "fingerprint": "8286ef952e2731eaf3ff",
+      "lastBuildAt": "2026-11-30T00:02:52+00:00",
+      "message": "",
+      "published": {},
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326522232",
+      "status": "building",
+      "upstream": {
+        "ahead": 0,
+        "branch": "main",
+        "head": "86528986f71c3da0972a670c08feb0bb70a3dbe2",
+        "release": "v2.7.1",
+        "repo": "ZzEdovec/onlinefix-linux"
+      }
+    },
+    "proton-cachyos": {
+      "attemptedAt": "2026-11-30T00:02:52+00:00",
+      "checkedAt": "2026-11-30T00:02:52+00:00",
+      "fingerprint": "a4cdd7e6b79415191ed6",
+      "lastBuildAt": "2026-11-30T00:02:52+00:00",
+      "message": "",
+      "published": {},
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326522232",
+      "status": "building",
+      "upstream": {
+        "ahead": null,
+        "branch": "cachyos_main",
+        "head": "55e91915c43ab921778f57b358a27eee30705a0f",
+        "release": "cachyos-11.0-20261015-slr",
+        "repo": "CachyOS/proton-cachyos"
+      }
+    },
+    "proton-cachyos-nightly": {
+      "attemptedAt": "2026-11-30T00:02:52+00:00",
+      "checkedAt": "2026-11-30T00:02:52+00:00",
+      "fingerprint": "729cce2b81f02fc8ea88",
+      "lastBuildAt": "2026-11-30T00:02:52+00:00",
+      "message": "",
+      "published": {},
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326522232",
+      "status": "building",
+      "upstream": {
+        "ahead": null,
+        "branch": "cachyos_11.0_release/dev",
+        "head": "1f529faf1c5065afaee1864f2089cbdf11b4920b",
+        "release": "proton-11.0-1-nightly",
+        "repo": "CachyOS/proton-cachyos"
+      }
+    },
+    "serena": {
+      "attemptedAt": "2026-11-30T00:02:52+00:00",
+      "checkedAt": "2026-11-30T00:02:52+00:00",
+      "fingerprint": "8745505847024d2b9ed7",
+      "lastBuildAt": "2026-11-30T00:02:52+00:00",
+      "message": "",
+      "published": {},
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326522232",
+      "status": "building",
+      "upstream": {
+        "ahead": 79,
+        "branch": "main",
+        "head": "46f5dca7a0847be965bee988b4efa3ca14cedb3b",
+        "release": "v2.1.0",
+        "repo": "oraios/serena"
+      }
+    },
+    "strata": {
+      "attemptedAt": "2026-11-30T00:02:52+00:00",
+      "checkedAt": "2026-11-30T00:02:52+00:00",
+      "fingerprint": "fcb544569fa9ee055864",
+      "lastBuildAt": "2026-11-30T00:02:52+00:00",
+      "message": "",
+      "published": {},
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326522232",
+      "status": "building",
+      "upstream": {
+        "ahead": 3,
+        "branch": "main",
+        "head": "53fbf4034631a59da34fa904a63e5d319ac5734d",
+        "release": "v1.2.2",
+        "repo": "lgse/strata"
       }
     }
   }

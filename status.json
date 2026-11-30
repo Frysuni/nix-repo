@@ -1,12 +1,46 @@
 {
+  "codebase-memory-mcp": {
+    "attemptedAt": "2026-11-30T00:02:52+00:00",
+    "checkedAt": "2026-11-30T00:02:52+00:00",
+    "fingerprint": "ffba468688dbc3fa3ec0",
+    "lastBuildAt": "2026-11-30T00:02:52+00:00",
+    "message": "",
+    "published": {},
+    "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326522232",
+    "status": "building",
+    "upstream": {
+      "ahead": 1684,
+      "branch": "main",
+      "head": "d5e39e5a4838bbc6988dae487dbdb75fa914b64f",
+      "release": "v0.12.1",
+      "repo": "DeusData/codebase-memory-mcp"
+    }
+  },
+  "codex-chatgpt-web": {
+    "attemptedAt": "2026-11-30T00:02:52+00:00",
+    "checkedAt": "2026-11-30T00:02:52+00:00",
+    "fingerprint": "035d9ae937ef8e61d127",
+    "lastBuildAt": "2026-11-30T00:02:52+00:00",
+    "message": "",
+    "published": {},
+    "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326522232",
+    "status": "building",
+    "upstream": {
+      "ahead": 1,
+      "branch": "main",
+      "head": "065a478e380c75080d2d304db5db46915a160a92",
+      "release": "v6.2.0",
+      "repo": "miuuyy/codex-chatgpt-web"
+    }
+  },
   "codex-switch": {
-    "attemptedAt": "2026-11-30T00:01:50+00:00",
-    "checkedAt": "2026-11-30T00:01:50+00:00",
+    "attemptedAt": "2026-11-30T00:02:52+00:00",
+    "checkedAt": "2026-11-30T00:02:52+00:00",
     "fingerprint": "f76a8354540cf556ac60",
     "lastBuildAt": "2026-11-30T00:01:50+00:00",
     "message": "Build or smoke test failed",
     "published": {},
-    "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326457119",
+    "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326522232",
     "status": "error",
     "upstream": {
       "ahead": 1,
@@ -14,6 +48,108 @@
       "head": "fe14af0d6b9317a464493816f8bd074eccfae785",
       "release": "v20261001.5.0",
       "repo": "xjoker/codex-switch"
+    }
+  },
+  "faf-client-bin": {
+    "attemptedAt": "2026-11-30T00:02:52+00:00",
+    "checkedAt": "2026-11-30T00:02:52+00:00",
+    "fingerprint": "fee4304df8cf0b8c12d8",
+    "lastBuildAt": "2026-11-30T00:02:52+00:00",
+    "message": "",
+    "published": {},
+    "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326522232",
+    "status": "building",
+    "upstream": {
+      "ahead": 5,
+      "branch": "develop",
+      "head": "42d8350877255adb98b4b881658592fe19d2552c",
+      "release": "v2026.11.2",
+      "repo": "FAForever/downlords-faf-client"
+    }
+  },
+  "onlinefix-linux-launcher": {
+    "attemptedAt": "2026-11-30T00:02:52+00:00",
+    "checkedAt": "2026-11-30T00:02:52+00:00",
+    "fingerprint": "8286ef952e2731eaf3ff",
+    "lastBuildAt": "2026-11-30T00:02:52+00:00",
+    "message": "",
+    "published": {},
+    "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326522232",
+    "status": "building",
+    "upstream": {
+      "ahead": 0,
+      "branch": "main",
+      "head": "86528986f71c3da0972a670c08feb0bb70a3dbe2",
+      "release": "v2.7.1",
+      "repo": "ZzEdovec/onlinefix-linux"
+    }
+  },
+  "proton-cachyos": {
+    "attemptedAt": "2026-11-30T00:02:52+00:00",
+    "checkedAt": "2026-11-30T00:02:52+00:00",
+    "fingerprint": "a4cdd7e6b79415191ed6",
+    "lastBuildAt": "2026-11-30T00:02:52+00:00",
+    "message": "",
+    "published": {},
+    "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326522232",
+    "status": "building",
+    "upstream": {
+      "ahead": null,
+      "branch": "cachyos_main",
+      "head": "55e91915c43ab921778f57b358a27eee30705a0f",
+      "release": "cachyos-11.0-20261015-slr",
+      "repo": "CachyOS/proton-cachyos"
+    }
+  },
+  "proton-cachyos-nightly": {
+    "attemptedAt": "2026-11-30T00:02:52+00:00",
+    "checkedAt": "2026-11-30T00:02:52+00:00",
+    "fingerprint": "729cce2b81f02fc8ea88",
+    "lastBuildAt": "2026-11-30T00:02:52+00:00",
+    "message": "",
+    "published": {},
+    "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326522232",
+    "status": "building",
+    "upstream": {
+      "ahead": null,
+      "branch": "cachyos_11.0_release/dev",
+      "head": "1f529faf1c5065afaee1864f2089cbdf11b4920b",
+      "release": "proton-11.0-1-nightly",
+      "repo": "CachyOS/proton-cachyos"
+    }
+  },
+  "serena": {
+    "attemptedAt": "2026-11-30T00:02:52+00:00",
+    "checkedAt": "2026-11-30T00:02:52+00:00",
+    "fingerprint": "8745505847024d2b9ed7",
+    "lastBuildAt": "2026-11-30T00:02:52+00:00",
+    "message": "",
+    "published": {},
+    "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326522232",
+    "status": "building",
+    "upstream": {
+      "ahead": 79,
+      "branch": "main",
+      "head": "46f5dca7a0847be965bee988b4efa3ca14cedb3b",
+      "release": "v2.1.0",
+      "repo": "oraios/serena"
+    }
+  },
+  "strata": {
+    "attemptedAt": "2026-11-30T00:02:52+00:00",
+    "checkedAt": "2026-11-30T00:02:52+00:00",
+    "fingerprint": "fcb544569fa9ee055864",
+    "lastBuildAt": "2026-11-30T00:02:52+00:00",
+    "message": "",
+    "published": {},
+    "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326522232",
+    "status": "building",
+    "upstream": {
+      "ahead": 3,
+      "branch": "main",
+      "head": "53fbf4034631a59da34fa904a63e5d319ac5734d",
+      "release": "v1.2.2",
+      "repo": "lgse/strata"
     }
   }
 }
