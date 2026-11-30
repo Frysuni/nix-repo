@@ -111,6 +111,7 @@ jobs:
     outputs:
       upload: ${{ steps.stage.outputs.upload }}
       deploy-cache: ${{ steps.stage.outputs.deploy-cache }}
+      pages-artifact: ${{ steps.pages-artifact.outputs.artifact_id }}
     steps:
       - uses: actions/checkout@v6
       - run: bash ci/site.sh checkout
@@ -141,6 +142,7 @@ jobs:
           path: staged.json
           retention-days: 1
       - uses: actions/upload-pages-artifact@v5
+        id: pages-artifact
         if: steps.stage.outputs.deploy-cache == 'true'
         with:
           path: ${{ env.SITE }}
@@ -157,8 +159,46 @@ jobs:
       name: github-pages
       url: ${{ steps.pages.outputs.page_url }}
     steps:
-      - uses: actions/deploy-pages@v5
+      - name: Deploy through the GitHub Pages API
         id: pages
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_ID: ${{ needs.stage.outputs.pages-artifact }}
+        run: |
+          endpoint="repos/$GITHUB_REPOSITORY/pages/deployments"
+          token=$(curl --fail --silent --show-error --max-time 20 \
+            -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+            "$ACTIONS_ID_TOKEN_REQUEST_URL" | jq -er .value)
+          printf '::add-mask::%s\n' "$token"
+          deployment=$(jq -cn --argjson artifact_id "$ARTIFACT_ID" \
+            --arg pages_build_version "$GITHUB_SHA" --arg oidc_token "$token" \
+            '$ARGS.named' | gh api --method POST "$endpoint" --input -)
+          unset token
+          id=$(jq -er '.id // (.status_url | split("/") | last)' <<< "$deployment")
+          cancel() { gh api --method POST "$endpoint/$id/cancel" >/dev/null 2>&1 || true; }
+          trap cancel EXIT
+          trap 'exit 130' INT
+          trap 'exit 143' TERM
+          for ((attempt = 0; attempt < 60; attempt++)); do
+            status=$(gh api "$endpoint/$id" --jq .status)
+            case "$status" in
+              succeed)
+                trap - EXIT
+                printf 'page_url=%s\n' "$(jq -er .page_url <<< "$deployment")" >> "$GITHUB_OUTPUT"
+                printf 'Pages deployment %s succeeded\n' "$id"
+                exit 0
+                ;;
+              deployment_failed|deployment_content_failed|deployment_cancelled|deployment_lost)
+                trap - EXIT
+                echo "Pages deployment $id ended with $status" >&2
+                exit 1
+                ;;
+            esac
+            sleep 5
+          done
+          echo "Pages deployment $id timed out" >&2
+          exit 1
 
   verify:
     needs: [stage, pages]
