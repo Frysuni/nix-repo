@@ -69,10 +69,9 @@ jobs:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - uses: cachix/install-nix-action@v31
+      - uses: ./.github/actions/setup-nix
         with:
-          install_url: https://releases.nixos.org/nix/nix-2.35.6/install
-          extra_nix_config: |
+          config: |
             trusted-users = root runner
       - uses: oven-sh/setup-bun@v2
         if: matrix.candidate.source.kind == 'head' && matrix.candidate.headMode == 'appimage'
@@ -108,24 +107,21 @@ jobs:
     permissions:
       contents: write
       pages: read
+      actions: read
     outputs:
       upload: ${{ steps.stage.outputs.upload }}
       deploy-cache: ${{ steps.stage.outputs.deploy-cache }}
     steps:
       - uses: actions/checkout@v6
       - run: bash ci/site.sh checkout
-      - uses: actions/download-artifact@v8
-        with:
-          name: plan
-      - uses: actions/download-artifact@v8
-        if: needs.build.result != 'skipped'
-        continue-on-error: true
-        with:
-          pattern: package-*
-          path: ${{ runner.temp }}/results
-      - uses: cachix/install-nix-action@v31
-        with:
-          install_url: https://releases.nixos.org/nix/nix-2.35.6/install
+      - name: Download and verify build artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          bash ci/download-artifacts.sh "$RUNNER_TEMP/input" plan
+          cp "$RUNNER_TEMP/input/plan/plan.json" plan.json
+          bash ci/download-artifacts.sh "$RUNNER_TEMP/results" 'package-*' optional
+      - uses: ./.github/actions/setup-nix
       - name: Publish binary assets
         id: stage
         env:
@@ -144,7 +140,7 @@ jobs:
           name: staged
           path: staged.json
           retention-days: 1
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5
         if: steps.stage.outputs.deploy-cache == 'true'
         with:
           path: ${{ env.SITE }}
@@ -161,38 +157,68 @@ jobs:
       name: github-pages
       url: ${{ steps.pages.outputs.page_url }}
     steps:
-      - uses: actions/deploy-pages@v4
+      - uses: actions/deploy-pages@v5
         id: pages
 
-  promote:
+  verify:
     needs: [stage, pages]
     if: ${{ !cancelled() && needs.stage.result == 'success' && needs.stage.outputs.upload == 'true' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     permissions:
-      contents: write
+      contents: read
+      actions: read
     steps:
       - uses: actions/checkout@v6
-      - run: bash ci/site.sh checkout
-      - uses: actions/download-artifact@v8
         with:
-          name: staged
+          persist-credentials: false
+      - name: Download staged catalog
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash ci/download-artifacts.sh "$RUNNER_TEMP/input" staged
       - name: Configure the NAR cache for verification
         if: needs.pages.result == 'success'
         id: cache
         run: |
-          printf '%s\n' 'settings<<EOF' 'extra-experimental-features = fetch-closure' \
+          printf '%s\n' 'settings<<EOF' 'extra-experimental-features = fetch-closure' 'narinfo-cache-negative-ttl = 0' \
             "extra-trusted-public-keys = $(cat cache.pub)" 'EOF' >> "$GITHUB_OUTPUT"
-      - uses: cachix/install-nix-action@v31
+      - uses: ./.github/actions/setup-nix
         with:
-          install_url: https://releases.nixos.org/nix/nix-2.35.6/install
-          extra_nix_config: ${{ steps.cache.outputs.settings }}
-      - name: Install published packages and update the catalog
+          config: ${{ steps.cache.outputs.settings }}
+      - name: Install and run the published packages
         env:
           CACHE_DEPLOYED: ${{ needs.pages.result == 'success' }}
+        run: python3 ci/verify.py "$RUNNER_TEMP/input/staged/staged.json" "$RUNNER_TEMP/verified.json"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: verified
+          path: ${{ runner.temp }}/verified.json
+          retention-days: 1
+
+  promote:
+    needs: verify
+    if: ${{ !cancelled() && needs.verify.result == 'success' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v6
+      - run: bash ci/site.sh checkout
+      - name: Download verification results
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          python3 ci/publish.py promote "$SITE" staged.json
-          bash ci/site.sh push 'Report public cache verification'
+          bash ci/download-artifacts.sh "$RUNNER_TEMP/input" staged
+          bash ci/download-artifacts.sh "$RUNNER_TEMP/input" verified
+      - name: Publish only verified packages
+        run: |
+          status=0
+          python3 ci/publish.py promote "$SITE" "$RUNNER_TEMP/input/staged/staged.json" \
+            --report "$RUNNER_TEMP/input/verified/verified.json" || status=$?
+          bash ci/site.sh push 'Report public package verification'
+          exit "$status"
 
   cleanup:
     needs: [build, promote]

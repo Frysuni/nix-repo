@@ -16,9 +16,7 @@ jobs:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - uses: cachix/install-nix-action@v31
-        with:
-          install_url: https://releases.nixos.org/nix/nix-2.35.6/install
+      - uses: ./.github/actions/setup-nix
       - name: Check update policy and Nix syntax
         run: |
           python3 ci/update.py --self-test

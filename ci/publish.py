@@ -8,7 +8,6 @@ from pathlib import Path
 import shutil
 import subprocess
 import tempfile
-import time
 
 from update import CATALOG, NOW, PUBLISHED, public_status, read, run, write
 
@@ -149,52 +148,27 @@ def stage(site, results):
     public_status(site, state)
 
 
-def promote(site, staged_path):
+def promote(site, staged_path, report_path):
     state = read(site / ".state.json", {"packages": {}, "http": {}})
-    published = read(PUBLISHED, {})
-    published = {name: entry for name, entry in published.items() if name in CATALOG}
+    published = {name: entry for name, entry in read(PUBLISHED, {}).items() if name in CATALOG}
+    verdicts = json.loads(report_path.read_text())
+    failed = False
     for entry in read(staged_path, []):
         name = entry["name"]
         row = state["packages"][name]
-        if "archive" not in entry and os.environ.get("CACHE_DEPLOYED") != "true":
-            row.update(status="error", message="Public cache index deployment failed")
+        error = verdicts.get(name, "No installation check result")
+        if error:
+            row.update(status="error", message=error)
+            failed = True
             continue
-        candidate = {key: value for key, value in entry.items() if key != "name"}
-        write(PUBLISHED, {**published, name: candidate})
-        verify = [
-            "nix", "build", f".#{name}^*", "--no-link", "--json", "--no-update-lock-file",
-            "--option", "narinfo-cache-negative-ttl", "0",
-        ]
-        if "archive" in entry:
-            verify.extend(["--option", "experimental-features", "nix-command flakes"])
-        # Exercise the public consumer flake on a new runner before promoting the catalog entry.
-        result = subprocess.run(verify, text=True, stdout=subprocess.PIPE)
-        if result.returncode:
-            time.sleep(15)
-            result = subprocess.run(verify, text=True, stdout=subprocess.PIPE)
-        if result.returncode:
-            row.update(status="error", message="Public flake could not restore the package")
-            continue
-        outputs = json.loads(result.stdout)[0]["outputs"]
-        if "archive" in entry:
-            valid = set(outputs) == {"out"} and os.access(Path(outputs["out"]) / "bin" / entry["mainProgram"], os.X_OK)
-        else:
-            expected = entry["outputs"]
-            valid = outputs.keys() == expected.keys() and all(
-                Path(path).is_symlink() and os.readlink(path) == expected[output]
-                for output, path in outputs.items()
-            )
-        if not valid:
-            row.update(status="error", message="Public flake returned unexpected outputs")
-            continue
-        published[name] = candidate
+        published[name] = {key: value for key, value in entry.items() if key != "name"}
         row.update(status="distributing", message="", published={
             key: entry[key] for key in ("version", "publishedAt", "releaseUrl")
         })
-        print(f"Verified {name}: {outputs}", flush=True)
     write(PUBLISHED, published)
     commit(PUBLISHED, message="Publish verified packages", destination="main")
     public_status(site, state)
+    return 1 if failed else 0
 
 
 if __name__ == "__main__":
@@ -202,8 +176,11 @@ if __name__ == "__main__":
     parser.add_argument("command", choices=("stage", "promote"))
     parser.add_argument("site", type=Path)
     parser.add_argument("input", type=Path)
+    parser.add_argument("--report", type=Path)
     args = parser.parse_args()
     if args.command == "stage":
         stage(args.site, args.input)
     else:
-        promote(args.site, args.input)
+        if args.report is None:
+            parser.error("promote requires --report")
+        raise SystemExit(promote(args.site, args.input, args.report))

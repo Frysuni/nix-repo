@@ -1,0 +1,19 @@
+name: Setup Nix
+description: Install pinned multi-user Nix on a GitHub-hosted Ubuntu runner
+inputs:
+  config:
+    description: Additional nix.conf settings
+    required: false
+    default: ''
+runs:
+  using: composite
+  steps:
+    - name: Allow the Nix build-user UID range
+      shell: bash
+      run: |
+        sudo sed -i '/^[[:space:]]*SYS_UID_MAX[[:space:]]/d' /etc/login.defs
+        printf 'SYS_UID_MAX 30999\n' | sudo tee -a /etc/login.defs >/dev/null
+    - uses: cachix/install-nix-action@v31
+      with:
+        install_url: https://releases.nixos.org/nix/nix-2.35.6/install
+        extra_nix_config: ${{ inputs.config }}

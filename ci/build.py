@@ -15,13 +15,14 @@ from update import run, write
 
 OFFICIAL = "https://cache.nixos.org/"
 CI_CACHIX = "https://nix-gaming.cachix.org"
+PUBLISHED_CACHE = "https://frysuni.github.io/nix-repo/cache"
 
 
 def nix(*args, **kwargs):
     return subprocess.run(["nix", *args], check=True, text=True, **kwargs)
 
 
-def smoke(candidate, outputs):
+def smoke(candidate, outputs, *, stderr=None):
     if candidate.get("integration") == "steam":
         tool = Path(outputs["steamcompattool"])
         assert (tool / "compatibilitytool.vdf").is_file()
@@ -48,7 +49,7 @@ def smoke(candidate, outputs):
             }
             log_path = Path(profile) / "mcp.log"
             with log_path.open("w") as log:
-                server = subprocess.Popen([command, *args], stdin=subprocess.PIPE, stdout=log, text=True, env=env)
+                server = subprocess.Popen([command, *args], stdin=subprocess.PIPE, stdout=log, stderr=stderr, text=True, env=env)
                 try:
                     server.stdin.write(json.dumps(init) + "\n")
                     server.stdin.flush()
@@ -74,7 +75,7 @@ def smoke(candidate, outputs):
                             server.kill()
                             server.wait()
         else:
-            subprocess.run([command, "--version"], check=True, timeout=30, env=env)
+            subprocess.run([command, "--version"], check=True, timeout=30, env=env, stderr=stderr)
 
 
 def absolute_narinfo(text, base):
@@ -129,9 +130,11 @@ def build(candidate, destination):
             source["hash"] = run("nix", "hash", "convert", "--hash-algo", "sha256", "--to", "sri", digest)
     write(directory / "source.json", source)
 
+    published_key = Path("cache.pub").read_text().strip()
     cache_args = [
-        "--extra-substituters", CI_CACHIX,
-        "--extra-trusted-public-keys", "nix-gaming.cachix.org-1:nbjlureqMbRAxR1gJ/f3hxemL9svXaZF/Ees8vCUUs4=",
+        "--extra-substituters", f"{CI_CACHIX} {PUBLISHED_CACHE}",
+        "--extra-trusted-public-keys",
+        f"nix-gaming.cachix.org-1:nbjlureqMbRAxR1gJ/f3hxemL9svXaZF/Ees8vCUUs4= {published_key}",
     ]
     result = nix("build", "--no-link", "--json", "--print-build-logs", target, *extra, *cache_args, stdout=subprocess.PIPE)
     outputs = json.loads(result.stdout)[0]["outputs"]
