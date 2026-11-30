@@ -832,12 +832,12 @@
       "lastBuildAt": "2026-11-30T00:53:13+00:00",
       "message": "",
       "published": {
-        "publishedAt": "2026-11-30T00:21:19+00:00",
-        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-d5e39e5a4838-327433a839c5c10c9f2e",
+        "publishedAt": "2026-11-30T00:56:43+00:00",
+        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-d5e39e5a4838-5055be86790d2e930883",
         "version": "unstable-d5e39e5a4838"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46331528550",
-      "status": "verifying",
+      "status": "distributing",
       "upstream": {
         "ahead": 1684,
         "branch": "main",
@@ -853,12 +853,12 @@
       "lastBuildAt": "2026-11-30T00:53:13+00:00",
       "message": "",
       "published": {
-        "publishedAt": "2026-11-30T00:21:19+00:00",
-        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codex-chatgpt-web-6.2.0-46e0331eceaf0a747596",
+        "publishedAt": "2026-11-30T00:56:43+00:00",
+        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codex-chatgpt-web-6.2.0-9a5d60eb1d88a05a7bb0",
         "version": "6.2.0"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46331528550",
-      "status": "verifying",
+      "status": "distributing",
       "upstream": {
         "ahead": 1,
         "branch": "main",
@@ -874,12 +874,12 @@
       "lastBuildAt": "2026-11-30T00:53:13+00:00",
       "message": "",
       "published": {
-        "publishedAt": "2026-11-30T00:21:19+00:00",
-        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codex-switch-20261001.5.0-0d66d8f0f50ae03651bf",
+        "publishedAt": "2026-11-30T00:56:43+00:00",
+        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codex-switch-20261001.5.0-8b94c66d94d180a836b6",
         "version": "20261001.5.0"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46331528550",
-      "status": "verifying",
+      "status": "distributing",
       "upstream": {
         "ahead": 1,
         "branch": "master",
@@ -895,12 +895,12 @@
       "lastBuildAt": "2026-11-30T00:53:13+00:00",
       "message": "",
       "published": {
-        "publishedAt": "2026-11-30T00:27:18+00:00",
-        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/faf-client-bin-2026.11.2-26473b771c9928df221c",
+        "publishedAt": "2026-11-30T00:56:43+00:00",
+        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/faf-client-bin-2026.11.2-bf037c2cbf1147e8c792",
         "version": "2026.11.2"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46331528550",
-      "status": "verifying",
+      "status": "distributing",
       "upstream": {
         "ahead": 5,
         "branch": "develop",
@@ -916,12 +916,12 @@
       "lastBuildAt": "2026-11-30T00:53:13+00:00",
       "message": "",
       "published": {
-        "publishedAt": "2026-11-30T00:21:19+00:00",
-        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/onlinefix-linux-launcher-2.7.1-52413b92fe4f37d5e283",
+        "publishedAt": "2026-11-30T00:56:43+00:00",
+        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/onlinefix-linux-launcher-2.7.1-8caa968e9529839f71e2",
         "version": "2.7.1"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46331528550",
-      "status": "verifying",
+      "status": "distributing",
       "upstream": {
         "ahead": 0,
         "branch": "main",
@@ -937,12 +937,12 @@
       "lastBuildAt": "2026-11-30T00:53:13+00:00",
       "message": "",
       "published": {
-        "publishedAt": "2026-11-30T00:21:19+00:00",
-        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-cachyos-11.0-20261015-slr-1fac3da09e55bd68be80",
+        "publishedAt": "2026-11-30T00:56:43+00:00",
+        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-cachyos-11.0-20261015-slr-e22f39c745acf98ca56b",
         "version": "cachyos-11.0-20261015-slr"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46331528550",
-      "status": "verifying",
+      "status": "distributing",
       "upstream": {
         "ahead": null,
         "branch": "cachyos_main",
@@ -958,12 +958,12 @@
       "lastBuildAt": "2026-11-30T00:53:13+00:00",
       "message": "",
       "published": {
-        "publishedAt": "2026-11-30T00:21:19+00:00",
-        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-proton-11.0-1-nightly-b31643e80b72c858afc4",
+        "publishedAt": "2026-11-30T00:56:43+00:00",
+        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-proton-11.0-1-nightly-cb5ea9428923f89b0bcf",
         "version": "proton-11.0-1-nightly"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46331528550",
-      "status": "verifying",
+      "status": "distributing",
       "upstream": {
         "ahead": null,
         "branch": "cachyos_11.0_release/dev",
@@ -977,14 +977,14 @@
       "checkedAt": "2026-11-30T00:53:13+00:00",
       "fingerprint": "7fd5da805d48346f3b6b",
       "lastBuildAt": "2026-11-30T00:53:13+00:00",
-      "message": "",
+      "message": "Installation or runtime emitted a warning",
       "published": {
         "publishedAt": "2026-11-30T00:44:21+00:00",
         "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/serena-unstable-46f5dca7a084-7fd5da805d48346f3b6b-292b382748ac",
         "version": "unstable-46f5dca7a084"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46331528550",
-      "status": "verifying",
+      "status": "error",
       "upstream": {
         "ahead": 79,
         "branch": "main",
@@ -1000,12 +1000,12 @@
       "lastBuildAt": "2026-11-30T00:53:13+00:00",
       "message": "",
       "published": {
-        "publishedAt": "2026-11-30T00:21:19+00:00",
-        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-1.2.2-a6b0998caa13bd7f9308",
+        "publishedAt": "2026-11-30T00:56:43+00:00",
+        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-1.2.2-4bb3ed0e696f9e97778d",
         "version": "1.2.2"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46331528550",
-      "status": "verifying",
+      "status": "distributing",
       "upstream": {
         "ahead": 3,
         "branch": "main",
