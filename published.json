@@ -111,13 +111,13 @@
   "strata": {
     "archive": {
       "hash": "sha256-OpVZKS/FzR4AOMV+7mUmke37o1Cb2sXqVUJNkbv5rfQ=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/strata-1.2.2-765dd89c492cf3d8ca33-3a9559292fc5/strata-1.2.2-x86_64-unknown-linux-gnu.tar.gz"
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/strata-1.2.2-483b3b181b8a73d63c6f-3a9559292fc5/strata-1.2.2-x86_64-unknown-linux-gnu.tar.gz"
     },
-    "fingerprint": "765dd89c492cf3d8ca33",
+    "fingerprint": "483b3b181b8a73d63c6f",
     "kind": "release",
     "mainProgram": "strata",
-    "publishedAt": "2026-11-30T03:00:03+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-1.2.2-765dd89c492cf3d8ca33-3a9559292fc5",
+    "publishedAt": "2026-11-30T03:05:13+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-1.2.2-483b3b181b8a73d63c6f-3a9559292fc5",
     "repo": "lgse/strata",
     "sha": "ed544cf3bbb3968299ed8223148a65823739d48f",
     "version": "1.2.2"
