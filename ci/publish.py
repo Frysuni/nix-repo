@@ -18,13 +18,15 @@ def commit(*files, message, repo=Path("."), destination):
     if subprocess.run(["git", "-C", str(repo), "diff", "--cached", "--quiet"]).returncode == 0:
         return
     run("git", "-C", str(repo), "commit", "-m", message)
+    if destination == "main":
+        run("git", "-C", str(repo), "pull", "--rebase", "origin", "main")
     run("git", "-C", str(repo), "push", "origin", f"HEAD:refs/heads/{destination}")
 
 
-def stage_package(result, destination, key):
+def stage_package(result, candidate, destination, key):
     entry = json.loads((result / "package.json").read_text())
     name = entry["name"]
-    if name not in CATALOG:
+    if name != candidate["name"] or entry["fingerprint"] != candidate["fingerprint"]:
         raise ValueError(f"Unexpected candidate {name}")
     source = entry["source"]
     tag = f"{name}-{source['version']}-{entry['fingerprint']}"
@@ -56,7 +58,7 @@ def stage_package(result, destination, key):
             capture_output=True, text=True,
         )
         if previous.returncode:
-            run("gh", "release", "create", tag, "--repo", REPO, "--target", os.environ["GITHUB_SHA"],
+            run("gh", "release", "create", tag, "--repo", REPO,
                 "--draft", "--latest=false", "--title", f"{name} {source['version']}",
                 "--notes", (
                     f"Upstream: https://github.com/{entry['repo']}/tree/{source['sha']}\n"
@@ -124,7 +126,7 @@ def stage(site, results):
                 row.update(status="error", message="Build or smoke test failed")
                 continue
             try:
-                staged.append(stage_package(built[name], site, key))
+                staged.append(stage_package(built[name], candidate, site, key))
                 row["status"] = "verifying"
             except (OSError, KeyError, ValueError, subprocess.CalledProcessError) as error:
                 row.update(status="error", message="Release upload or cache export failed")

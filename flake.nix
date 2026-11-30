@@ -8,7 +8,9 @@
     let
       inherit (nixpkgs) lib;
       catalog = builtins.fromJSON (builtins.readFile ./catalog.json);
-      published = builtins.fromJSON (builtins.readFile ./published.json);
+      published = lib.filterAttrs (name: _: builtins.hasAttr name catalog) (
+        builtins.fromJSON (builtins.readFile ./published.json)
+      );
       cache = "https://frysuni.github.io/nix-repo/cache";
       key = lib.trim (builtins.readFile ./cache.pub);
       system = "x86_64-linux";

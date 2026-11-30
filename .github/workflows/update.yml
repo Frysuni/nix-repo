@@ -128,7 +128,9 @@ jobs:
         run: |
           python3 ci/publish.py stage "$SITE" "$RUNNER_TEMP/results"
           bash ci/site.sh push 'Stage binary cache index'
-          printf 'upload=%s\n' "$(jq -c 'length > 0' staged.json)" >> "$GITHUB_OUTPUT"
+          upload="$(jq -c 'length > 0' staged.json)"
+          printf 'upload=%s\n' "$upload" >> "$GITHUB_OUTPUT"
+          test "$upload" == true
       - uses: actions/upload-artifact@v7
         if: steps.stage.outputs.upload == 'true'
         with:
@@ -164,8 +166,6 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v6
-        with:
-          ref: main
       - run: bash ci/site.sh checkout
       - uses: actions/download-artifact@v8
         with:
