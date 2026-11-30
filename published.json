@@ -91,14 +91,15 @@
     "version": "proton-11.0-1-nightly"
   },
   "serena": {
-    "fingerprint": "41df149d8262c56252e4",
+    "archive": {
+      "hash": "sha256-KSs4J0islR20wJ6s/8R0VfW2gAOCr4ja25z/C5UgDYk=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-7fd5da805d48346f3b6b-292b382748ac/serena-runtime.tar.gz"
+    },
+    "fingerprint": "7fd5da805d48346f3b6b",
     "kind": "head",
     "mainProgram": "serena",
-    "outputs": {
-      "out": "/nix/store/y2ggwyvsdlrwfz1jy7lq51bd5bfn2dp1-serena"
-    },
-    "publishedAt": "2026-11-30T00:21:19+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/serena-unstable-46f5dca7a084-41df149d8262c56252e4",
+    "publishedAt": "2026-11-30T00:44:21+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/serena-unstable-46f5dca7a084-7fd5da805d48346f3b6b-292b382748ac",
     "repo": "oraios/serena",
     "sha": "46f5dca7a0847be965bee988b4efa3ca14cedb3b",
     "version": "unstable-46f5dca7a084"
