@@ -149,9 +149,10 @@ def stage(site, results):
     public_status(site, state)
 
 
-def promote(site, staged_path, report_path):
+def promote(site, staged_path, report_path, catalog_repo):
     state = read(site / ".state.json", {"packages": {}, "http": {}})
-    published = {name: entry for name, entry in read(PUBLISHED, {}).items() if name in CATALOG}
+    catalog = catalog_repo / PUBLISHED
+    published = {name: entry for name, entry in read(catalog, {}).items() if name in CATALOG}
     verdicts = json.loads(report_path.read_text())
     failed = False
     for entry in read(staged_path, []):
@@ -166,8 +167,8 @@ def promote(site, staged_path, report_path):
         row.update(status="distributing", message="", published={
             key: entry[key] for key in ("version", "publishedAt", "releaseUrl")
         })
-    write(PUBLISHED, published)
-    commit(PUBLISHED, message="Publish verified packages", destination="main")
+    write(catalog, published)
+    commit(PUBLISHED, message="Publish verified packages", repo=catalog_repo, destination="main")
     public_status(site, state)
     return 1 if failed else 0
 
@@ -178,10 +179,11 @@ if __name__ == "__main__":
     parser.add_argument("site", type=Path)
     parser.add_argument("input", type=Path)
     parser.add_argument("--report", type=Path)
+    parser.add_argument("--catalog-repo", type=Path)
     args = parser.parse_args()
     if args.command == "stage":
         stage(args.site, args.input)
     else:
-        if args.report is None:
-            parser.error("promote requires --report")
-        raise SystemExit(promote(args.site, args.input, args.report))
+        if args.report is None or args.catalog_repo is None:
+            parser.error("promote requires --report and --catalog-repo")
+        raise SystemExit(promote(args.site, args.input, args.report, args.catalog_repo))

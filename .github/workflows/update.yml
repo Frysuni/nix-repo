@@ -254,9 +254,12 @@ jobs:
           bash ci/download-artifacts.sh "$RUNNER_TEMP/input" verified
       - name: Publish only verified packages
         run: |
+          git fetch origin main
+          git worktree add --detach "$RUNNER_TEMP/catalog" FETCH_HEAD
           status=0
           python3 ci/publish.py promote "$SITE" "$RUNNER_TEMP/input/staged/staged.json" \
-            --report "$RUNNER_TEMP/input/verified/verified.json" || status=$?
+            --report "$RUNNER_TEMP/input/verified/verified.json" \
+            --catalog-repo "$RUNNER_TEMP/catalog" || status=$?
           bash ci/site.sh push 'Report public package verification'
           exit "$status"
 
