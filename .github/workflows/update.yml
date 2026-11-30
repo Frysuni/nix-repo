@@ -196,7 +196,7 @@ jobs:
 
   cleanup:
     needs: [build, promote]
-    if: needs.promote.result == 'success'
+    if: ${{ !cancelled() && needs.build.result == 'success' && needs.promote.result == 'success' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     permissions:
