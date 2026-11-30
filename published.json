@@ -1,1 +1,119 @@
-{}
+{
+  "codebase-memory-mcp": {
+    "fingerprint": "327433a839c5c10c9f2e",
+    "kind": "head",
+    "mainProgram": "codebase-memory-mcp",
+    "outputs": {
+      "out": "/nix/store/66xhn7zib556m5y291xzzvcaakcx87kl-codebase-memory-mcp-unstable-d5e39e5a4838"
+    },
+    "publishedAt": "2026-11-30T00:21:19+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-d5e39e5a4838-327433a839c5c10c9f2e",
+    "repo": "DeusData/codebase-memory-mcp",
+    "sha": "d5e39e5a4838bbc6988dae487dbdb75fa914b64f",
+    "version": "unstable-d5e39e5a4838"
+  },
+  "codex-chatgpt-web": {
+    "fingerprint": "46e0331eceaf0a747596",
+    "kind": "release",
+    "mainProgram": "codex-web-gpt",
+    "outputs": {
+      "out": "/nix/store/4hxg4p5vhqpm6zy69ka4xsg8l9xpg795-codex-web-gpt-6.2.0"
+    },
+    "publishedAt": "2026-11-30T00:21:19+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codex-chatgpt-web-6.2.0-46e0331eceaf0a747596",
+    "repo": "miuuyy/codex-chatgpt-web",
+    "sha": "fc701f6fbcff9fb65f679445389aca0c60410271",
+    "version": "6.2.0"
+  },
+  "codex-switch": {
+    "fingerprint": "0d66d8f0f50ae03651bf",
+    "kind": "release",
+    "mainProgram": "codex-switch",
+    "outputs": {
+      "out": "/nix/store/bw4b3dzwvgvgizs9cak151ag7h78zwl1-codex-switch-20261001.5.0"
+    },
+    "publishedAt": "2026-11-30T00:21:19+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codex-switch-20261001.5.0-0d66d8f0f50ae03651bf",
+    "repo": "xjoker/codex-switch",
+    "sha": "629d3b6c26036d1bd46898591a1a5e64544bc045",
+    "version": "20261001.5.0"
+  },
+  "faf-client-bin": {
+    "fingerprint": "f9bbeec1f3e68376fbfa",
+    "kind": "release",
+    "mainProgram": "faf-client",
+    "outputs": {
+      "out": "/nix/store/a5mbpyglfhqiswf7lvg2rbx9yqf6775l-faf-client-bin-2026.11.2"
+    },
+    "publishedAt": "2026-11-30T00:21:19+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/faf-client-bin-2026.11.2-f9bbeec1f3e68376fbfa",
+    "repo": "FAForever/downlords-faf-client",
+    "sha": "347cb15d94e6e5dfd76145a371c8b13eab81ffa9",
+    "version": "2026.11.2"
+  },
+  "onlinefix-linux-launcher": {
+    "fingerprint": "52413b92fe4f37d5e283",
+    "kind": "release",
+    "mainProgram": "onlinefix-linux-launcher",
+    "outputs": {
+      "out": "/nix/store/mw3x9jhlzrz33k9mi2xvcb5qvak44zgq-onlinefix-linux-launcher-2.7.1"
+    },
+    "publishedAt": "2026-11-30T00:21:19+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/onlinefix-linux-launcher-2.7.1-52413b92fe4f37d5e283",
+    "repo": "ZzEdovec/onlinefix-linux",
+    "sha": "86528986f71c3da0972a670c08feb0bb70a3dbe2",
+    "version": "2.7.1"
+  },
+  "proton-cachyos": {
+    "fingerprint": "1fac3da09e55bd68be80",
+    "kind": "release",
+    "outputs": {
+      "out": "/nix/store/9kbg537vfzl04p8y6a1hwkij7lwx8fwd-proton-cachyos-cachyos-11.0-20261015-slr",
+      "steamcompattool": "/nix/store/4fri690izkzhm75lkysxyxnlf3lrzvaq-proton-cachyos-cachyos-11.0-20261015-slr-steamcompattool"
+    },
+    "publishedAt": "2026-11-30T00:21:19+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-cachyos-11.0-20261015-slr-1fac3da09e55bd68be80",
+    "repo": "CachyOS/proton-cachyos",
+    "sha": "26827b131c93a1ef9e29f27e0260f1051fccbff5",
+    "version": "cachyos-11.0-20261015-slr"
+  },
+  "proton-cachyos-nightly": {
+    "fingerprint": "b31643e80b72c858afc4",
+    "kind": "release",
+    "outputs": {
+      "out": "/nix/store/5iil6h21gykgdb600dalllddq2qskzyi-proton-cachyos-proton-11.0-1-nightly",
+      "steamcompattool": "/nix/store/ckd6z37g1kch5bx3xvv2f75mickg3vml-proton-cachyos-proton-11.0-1-nightly-steamcompattool"
+    },
+    "publishedAt": "2026-11-30T00:21:19+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-proton-11.0-1-nightly-b31643e80b72c858afc4",
+    "repo": "CachyOS/proton-cachyos",
+    "sha": "1f529faf1c5065afaee1864f2089cbdf11b4920b",
+    "version": "proton-11.0-1-nightly"
+  },
+  "serena": {
+    "fingerprint": "41df149d8262c56252e4",
+    "kind": "head",
+    "mainProgram": "serena",
+    "outputs": {
+      "out": "/nix/store/y2ggwyvsdlrwfz1jy7lq51bd5bfn2dp1-serena"
+    },
+    "publishedAt": "2026-11-30T00:21:19+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/serena-unstable-46f5dca7a084-41df149d8262c56252e4",
+    "repo": "oraios/serena",
+    "sha": "46f5dca7a0847be965bee988b4efa3ca14cedb3b",
+    "version": "unstable-46f5dca7a084"
+  },
+  "strata": {
+    "fingerprint": "a6b0998caa13bd7f9308",
+    "kind": "release",
+    "mainProgram": "strata",
+    "outputs": {
+      "out": "/nix/store/w2mvmz783v1g6rrnjrbcp3ccci073abh-strata-1.2.2"
+    },
+    "publishedAt": "2026-11-30T00:21:19+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-1.2.2-a6b0998caa13bd7f9308",
+    "repo": "lgse/strata",
+    "sha": "ed544cf3bbb3968299ed8223148a65823739d48f",
+    "version": "1.2.2"
+  }
+}
