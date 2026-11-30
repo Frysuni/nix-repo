@@ -39,14 +39,14 @@
     "version": "20261001.5.0"
   },
   "faf-client-bin": {
-    "fingerprint": "f9bbeec1f3e68376fbfa",
+    "fingerprint": "26473b771c9928df221c",
     "kind": "release",
     "mainProgram": "faf-client",
     "outputs": {
       "out": "/nix/store/a5mbpyglfhqiswf7lvg2rbx9yqf6775l-faf-client-bin-2026.11.2"
     },
-    "publishedAt": "2026-11-30T00:21:19+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/faf-client-bin-2026.11.2-f9bbeec1f3e68376fbfa",
+    "publishedAt": "2026-11-30T00:27:18+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/faf-client-bin-2026.11.2-26473b771c9928df221c",
     "repo": "FAForever/downlords-faf-client",
     "sha": "347cb15d94e6e5dfd76145a371c8b13eab81ffa9",
     "version": "2026.11.2"
