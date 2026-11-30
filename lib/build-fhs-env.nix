@@ -19,18 +19,26 @@ lib.extendMkDerivation {
   constructDrv = pkgs.buildFHSEnv.override {
     callPackage =
       file: args:
-      pkgs.callPackage file (
-        args
-        // {
-          pkgs = pkgs // {
-            pkgsBuildBuild = buildPkgs // {
-              glib = buildPkgs.glib // {
-                dev = compiler;
+      let
+        makeEnv = import file;
+        # Preserve Nixpkgs' spliced packages and replace only the schema compiler.
+        withCompiler = lib.setFunctionArgs (
+          inputs:
+          makeEnv (
+            inputs
+            // {
+              pkgs = inputs.pkgs // {
+                pkgsBuildBuild = inputs.pkgs.pkgsBuildBuild // {
+                  glib = inputs.pkgs.pkgsBuildBuild.glib // {
+                    dev = compiler;
+                  };
+                };
               };
-            };
-          };
-        }
-      );
+            }
+          )
+        ) (lib.functionArgs makeEnv);
+      in
+      pkgs.callPackage withCompiler args;
   };
   extendDrvArgs = _: args: {
     profile = (args.profile or "") + ''
