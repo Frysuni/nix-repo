@@ -1,0 +1,131 @@
+{
+  "http": {
+    "repos/xjoker/codex-switch": {
+      "etag": "\"6df5b3684befad797bcbb64164111fd5667e9accbc6215b7ca3577a7b13fafcf\"",
+      "result": "master"
+    },
+    "repos/xjoker/codex-switch/commits/master": {
+      "etag": "\"13a7291f8886445179e912b6c6b9b7531a625f90e82a39c39d8f082b1983edfb\"",
+      "result": "fe14af0d6b9317a464493816f8bd074eccfae785"
+    },
+    "repos/xjoker/codex-switch/commits/v20261001.5.0": {
+      "etag": "\"93d7736a5bdfba6613c5727b00189c7105274d6d0082b37d6dad03fe0fee76fd\"",
+      "result": "629d3b6c26036d1bd46898591a1a5e64544bc045"
+    },
+    "repos/xjoker/codex-switch/compare/629d3b6c26036d1bd46898591a1a5e64544bc045...fe14af0d6b9317a464493816f8bd074eccfae785?per_page=1": {
+      "etag": "\"6d25205b5ada0dab34a3a51ad4216c148dfb02e1bd7be05e3cdc05d2cfcdc04b\"",
+      "result": [
+        1,
+        0
+      ]
+    },
+    "repos/xjoker/codex-switch/releases/latest": {
+      "etag": "\"3222e766b8a077f3e1077ab293f3ff3149ba97aed6308578db1d3bbddb96a55d\"",
+      "result": {
+        "assets": [
+          {
+            "digest": "sha256:ed1f4c9ab8c7e820053cc953898b0ffe636f14d5cc8a64549becc497e73b0ef5",
+            "name": "codex-switch-build-provenance.json",
+            "url": "https://github.com/xjoker/codex-switch/releases/download/v20261001.5.0/codex-switch-build-provenance.json"
+          },
+          {
+            "digest": "sha256:0e7a6ebe287796e2138e2e084b82f5f57dbd44935126802dcf777a260b0795e0",
+            "name": "cs-darwin-amd64.tar.gz",
+            "url": "https://github.com/xjoker/codex-switch/releases/download/v20261001.5.0/cs-darwin-amd64.tar.gz"
+          },
+          {
+            "digest": "sha256:0d9802675452c09b206b5bd3bbfb2d19f1c9a2c0bc9ffb90698ca17b3211189a",
+            "name": "cs-darwin-amd64.tar.gz.sha256",
+            "url": "https://github.com/xjoker/codex-switch/releases/download/v20261001.5.0/cs-darwin-amd64.tar.gz.sha256"
+          },
+          {
+            "digest": "sha256:07893fc55e08cb3678d371e29b3e9b142ebcc5288a531d4e3e7344f570b204a3",
+            "name": "cs-darwin-arm64.tar.gz",
+            "url": "https://github.com/xjoker/codex-switch/releases/download/v20261001.5.0/cs-darwin-arm64.tar.gz"
+          },
+          {
+            "digest": "sha256:438d14404073df56ec8fde6d95d012519d5f37e3f23c39e496d3cfdb59ee7def",
+            "name": "cs-darwin-arm64.tar.gz.sha256",
+            "url": "https://github.com/xjoker/codex-switch/releases/download/v20261001.5.0/cs-darwin-arm64.tar.gz.sha256"
+          },
+          {
+            "digest": "sha256:591a453366c322f27abd51ec6f54b4224cd2051eab8325807cc99b870c2625ed",
+            "name": "cs-linux-amd64.tar.gz",
+            "url": "https://github.com/xjoker/codex-switch/releases/download/v20261001.5.0/cs-linux-amd64.tar.gz"
+          },
+          {
+            "digest": "sha256:7464148e05d4d7a75bdfda30a139da0aca66ae6965188ba197b931d7f92771d9",
+            "name": "cs-linux-amd64.tar.gz.sha256",
+            "url": "https://github.com/xjoker/codex-switch/releases/download/v20261001.5.0/cs-linux-amd64.tar.gz.sha256"
+          },
+          {
+            "digest": "sha256:598b05cdfb111d8f9a659771cdcbb12e843810e5f857b1b6caacdb70b813e7e3",
+            "name": "cs-linux-arm64.tar.gz",
+            "url": "https://github.com/xjoker/codex-switch/releases/download/v20261001.5.0/cs-linux-arm64.tar.gz"
+          },
+          {
+            "digest": "sha256:8853037e8d6c8f80e554645c18b4d4db7088edd195592f2a3ebbe5f65c804b6b",
+            "name": "cs-linux-arm64.tar.gz.sha256",
+            "url": "https://github.com/xjoker/codex-switch/releases/download/v20261001.5.0/cs-linux-arm64.tar.gz.sha256"
+          },
+          {
+            "digest": "sha256:7718d87b2446870a88001005f8cf3fafd2415e786d35134fb7156e93c19cbbb4",
+            "name": "cs-windows-amd64.zip",
+            "url": "https://github.com/xjoker/codex-switch/releases/download/v20261001.5.0/cs-windows-amd64.zip"
+          },
+          {
+            "digest": "sha256:0da1066383cd0398306bad2e0b2164249164794cfb54cc30c29eeb885b4b083d",
+            "name": "cs-windows-amd64.zip.sha256",
+            "url": "https://github.com/xjoker/codex-switch/releases/download/v20261001.5.0/cs-windows-amd64.zip.sha256"
+          },
+          {
+            "digest": "sha256:3500dd4417cc9d465727e7c631b512f56ee1bec69fd14aa5c562dece8104e470",
+            "name": "cs-windows-arm64.zip",
+            "url": "https://github.com/xjoker/codex-switch/releases/download/v20261001.5.0/cs-windows-arm64.zip"
+          },
+          {
+            "digest": "sha256:13c43254c7f579882ef5353de92025412eb9f92c02efeb9935684ff9d9f38797",
+            "name": "cs-windows-arm64.zip.sha256",
+            "url": "https://github.com/xjoker/codex-switch/releases/download/v20261001.5.0/cs-windows-arm64.zip.sha256"
+          },
+          {
+            "digest": "sha256:5cb95b1964e524b29b922c8fdd39f98fcecc6d79736698ae520e63a1de39a5b2",
+            "name": "INSTALL.md",
+            "url": "https://github.com/xjoker/codex-switch/releases/download/v20261001.5.0/INSTALL.md"
+          },
+          {
+            "digest": "sha256:4edd9c735b834f91935e82efd2d119d02ccdb1158b7190ebe207a02c82213e61",
+            "name": "install.ps1",
+            "url": "https://github.com/xjoker/codex-switch/releases/download/v20261001.5.0/install.ps1"
+          },
+          {
+            "digest": "sha256:4a9760b05824d4bc5193488a304a50144ad42978b3a67f373807986ffd11ac4a",
+            "name": "install.sh",
+            "url": "https://github.com/xjoker/codex-switch/releases/download/v20261001.5.0/install.sh"
+          }
+        ],
+        "date": "2026-10-01T06:53:29Z",
+        "tag": "v20261001.5.0"
+      }
+    }
+  },
+  "packages": {
+    "codex-switch": {
+      "attemptedAt": "2026-11-30T00:01:50+00:00",
+      "checkedAt": "2026-11-30T00:01:50+00:00",
+      "fingerprint": "f76a8354540cf556ac60",
+      "lastBuildAt": "2026-11-30T00:01:50+00:00",
+      "message": "",
+      "published": {},
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46326457119",
+      "status": "building",
+      "upstream": {
+        "ahead": 1,
+        "branch": "master",
+        "head": "fe14af0d6b9317a464493816f8bd074eccfae785",
+        "release": "v20261001.5.0",
+        "repo": "xjoker/codex-switch"
+      }
+    }
+  }
+}
