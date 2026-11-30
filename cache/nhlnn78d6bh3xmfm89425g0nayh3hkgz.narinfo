@@ -1,0 +1,10 @@
+StorePath: /nix/store/nhlnn78d6bh3xmfm89425g0nayh3hkgz-wildmidi.cfg
+URL: https://cache.nixos.org/nar/1g3kk74ih6yks3xmsamvgp049mzkqa5xlbvnapk4jfvalgmmnq5c.nar.zst
+Compression: zstd
+FileHash: sha256:1xb6sbxc64k03rx7fn8sj4nww32cnsxbw2hwgmv91ppjzcvnrdfc
+FileSize: 156
+NarHash: sha256:1g3kk74ih6yks3xmsamvgp049mzkqa5xlbvnapk4jfvalgmmnq5c
+NarSize: 264
+References: iyyxyfvl2ggh2gjsmswzwlxzrwcj22d9-freepats-20060219
+Deriver: 3wbbyxq5nb6bp7d8vr8nfdr6vivyd5zz-wildmidi.cfg.drv
+Sig: cache.nixos.org-1:tuER5oI3J20gf1J84abzXXy8t98q3SaG3rBzmqsdc8d7a1LivOeCcaxhXRBJjJulpH/MaKUyXBuAA23DO3RcAw==

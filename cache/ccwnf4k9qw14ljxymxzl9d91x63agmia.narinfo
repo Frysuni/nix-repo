@@ -1,0 +1,10 @@
+StorePath: /nix/store/ccwnf4k9qw14ljxymxzl9d91x63agmia-libxmp-4.7.4
+URL: https://cache.nixos.org/nar/1l7iszxl9xw576g3xzm0kvavc7y3i0x05jhqxd74s6531y3hfnad.nar.zst
+Compression: zstd
+FileHash: sha256:0547kkgj1037d9hsnmdz7mwgn2f54pb8k0jw9lmfxfvxbvhad0s7
+FileSize: 461344
+NarHash: sha256:1l7iszxl9xw576g3xzm0kvavc7y3i0x05jhqxd74s6531y3hfnad
+NarSize: 911472
+References: r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: i5qsp54pr5kgqrccm6isdavq9h0v28ch-libxmp-4.7.4.drv
+Sig: cache.nixos.org-1:OxjcjdxQJnJmeRgL7UOLZnG7Y9nsaer1WdAGwhQ12oiJDb93+avHGVgWoNw75qY4vpTOHIYVYT9F9qj3dqTgBg==

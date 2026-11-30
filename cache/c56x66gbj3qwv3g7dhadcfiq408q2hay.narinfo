@@ -1,0 +1,10 @@
+StorePath: /nix/store/c56x66gbj3qwv3g7dhadcfiq408q2hay-brotli-1.2.0-lib
+URL: https://cache.nixos.org/nar/13pag0jr0b0mhvddqsz48jl1zld4762g6ijp5q9929j7hqmlgfrg.nar.zst
+Compression: zstd
+FileHash: sha256:1b9xi21f34drmgmin11x5yvc2y63ncgds0m4v9rrykn9pkil2ljf
+FileSize: 423385
+NarHash: sha256:13pag0jr0b0mhvddqsz48jl1zld4762g6ijp5q9929j7hqmlgfrg
+NarSize: 984976
+References: c56x66gbj3qwv3g7dhadcfiq408q2hay-brotli-1.2.0-lib n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84
+Deriver: f6v53dhzq3wd60h3wkrzwikgbhg50608-brotli-1.2.0.drv
+Sig: cache.nixos.org-1:ni/KKKpUUvjUDupN0itQLrw+qDifJbYctw8ucSUsebjY5HHW75M54SCPDtaqQiuia26x96ID7ue7PSbl0ZGaCQ==

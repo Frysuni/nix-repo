@@ -1,0 +1,10 @@
+StorePath: /nix/store/xjnv7xhbi5hk6gprhr414mnkkn0v9y7w-gtksourceview-5.22.0
+URL: https://cache.nixos.org/nar/15pj7nfhwr8g49q3qdqja20cgmz7hpkd1mx43sf950917mzx2xyn.nar.zst
+Compression: zstd
+FileHash: sha256:1qisvij46wx86ybhjmspcgcy60i84k4rgck6vgvk2mn166a941cm
+FileSize: 973768
+NarHash: sha256:15pj7nfhwr8g49q3qdqja20cgmz7hpkd1mx43sf950917mzx2xyn
+NarSize: 5103128
+References: 6pjjrqlhqii4j4cpnz67zpgf74dkd1jn-gtk4-4.24.0 6v9lkf7a07n9v3yva5mw6nhjzbv0d9k0-fribidi-1.0.18 bgrrk1crwbmc7phgzkipmrzc9x257i88-gdk-pixbuf-2.44.8 dhagc9qa1h9yr6v370z0ypvz0qsqk23b-graphene-1.10.8 m9y00qgmfbzvlffgbx0hi5hc38dps46q-pcre2-10.49 qz6h0r7f1jwa8dv10jz6n7wjwk9s4v9k-pango-1.58.2 r020s04y8608q03ayybg2kssia1jc9z2-cairo-1.18.6 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rbppbs3qnv7as8wnz7mn5h4wx0wjq4yn-fontconfig-2.18.3-lib rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0 wa7a9r7b6asfir8r8wdp7wbzx3dj8qhm-libxml2-2.15.4 xjnv7xhbi5hk6gprhr414mnkkn0v9y7w-gtksourceview-5.22.0
+Deriver: s94c4drhz5zfm66zv1vlj9hskf45dm9x-gtksourceview-5.22.0.drv
+Sig: cache.nixos.org-1:NQY6olmcHDF48GkMofh66X06b7tOyJv59fjVabuLzu1iJCtJfD1ybxMwwOIfxhYGmgsDXiSqrKNgu/M2AsLwCA==

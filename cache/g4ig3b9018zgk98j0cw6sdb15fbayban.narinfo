@@ -1,0 +1,10 @@
+StorePath: /nix/store/g4ig3b9018zgk98j0cw6sdb15fbayban-zimg-3.0.6
+URL: https://cache.nixos.org/nar/0l8nkh2wv3awwl55lgs6yxh305hrls60dl91y6g175gsh166mqrz.nar.zst
+Compression: zstd
+FileHash: sha256:06kq5azgdv9qv6p5ciiqnx877dba8xhibqr0n6dgzf9g74ajqsp8
+FileSize: 294191
+NarHash: sha256:0l8nkh2wv3awwl55lgs6yxh305hrls60dl91y6g175gsh166mqrz
+NarSize: 805864
+References: g4ig3b9018zgk98j0cw6sdb15fbayban-zimg-3.0.6 myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 5gy5m6yxsy2zznjhals4q2p80srrpy0l-zimg-3.0.6.drv
+Sig: cache.nixos.org-1:lKDdtSTip107tlzfmmLyEnnQeydAcG5cA5vQcGQISibWAiKFFUGfS8u6xcIsFpfOgNDaxE0czHibbLbUyTUeBw==

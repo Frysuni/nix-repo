@@ -1,0 +1,10 @@
+StorePath: /nix/store/jjk4lq1chv21vcb3pfin7cmb0fkxqfxq-libcdio-2.3.0-lib
+URL: https://cache.nixos.org/nar/0rbrwjbjnk6k7j1v2wbq69sicq36rxrvlrk5s0qpqj2zsmfhjg7k.nar.zst
+Compression: zstd
+FileHash: sha256:102w4ynmva2sjjfaknfv2pq54ph3kkjbi9ns9cngx4vsmvpq02yr
+FileSize: 127778
+NarHash: sha256:0rbrwjbjnk6k7j1v2wbq69sicq36rxrvlrk5s0qpqj2zsmfhjg7k
+NarSize: 346656
+References: jjk4lq1chv21vcb3pfin7cmb0fkxqfxq-libcdio-2.3.0-lib myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 1r2avy1wf9cjskhm5pr19pj0lad11y5s-libcdio-2.3.0.drv
+Sig: cache.nixos.org-1:l7cF5juaFTlgpX558HxBQOKy0rNplLJTnFdfbCVsR7vXOY5LuTbPxzzxvUg0s3YfCVyipTlrdVH5C/4GGX4HBQ==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/rk2i2ipfvfcxnzafsccnk5z82d80n3zh-libao-1.2.2
+URL: https://cache.nixos.org/nar/1ghjkx3nnxmlrjf3pdd40dp294rnv4rxlgs7a2qdyw9y1p1hckgr.nar.zst
+Compression: zstd
+FileHash: sha256:002vrhfhygmm9cwk5clxskch5zs911b0rsjyd764ayylacpklsdy
+FileSize: 41457
+NarHash: sha256:1ghjkx3nnxmlrjf3pdd40dp294rnv4rxlgs7a2qdyw9y1p1hckgr
+NarSize: 130736
+References: 4anfh4wyg0bckkj4h29lda6n5v7kq6hh-alsa-lib-1.2.16.1 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 r645g67lgfmnzxkx46dllaw526r4a72v-libpulseaudio-17.0 rk2i2ipfvfcxnzafsccnk5z82d80n3zh-libao-1.2.2
+Deriver: az30j8crycvi7daa1g2zz47pmi740if1-libao-1.2.2.drv
+Sig: cache.nixos.org-1:5Pq1C1Ma6PrRJpWXeuHHJ1DzlZBOyanYNAw/vg2Km71bCLgErhZk3v49Yl2+hr6Uk40nHRWzdQ7SthkE18UzAQ==

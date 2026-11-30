@@ -1,0 +1,10 @@
+StorePath: /nix/store/a5mbpyglfhqiswf7lvg2rbx9yqf6775l-faf-client-bin-2026.11.2
+URL: https://github.com/Frysuni/nix-repo/releases/download/faf-client-bin-2026.11.2-f9bbeec1f3e68376fbfa/09ic4w0mssiba05d6s169lijzgv1f4c6s6rzqwr5m87dcci99spm.nar.zst
+Compression: zstd
+FileHash: sha256:09ic4w0mssiba05d6s169lijzgv1f4c6s6rzqwr5m87dcci99spm
+FileSize: 153441339
+NarHash: sha256:0l14r959rswb1r3b3qfzp0c1ghcvwbsmsarmq2hymq9cz5ij36cg
+NarSize: 170515920
+References: 2nxx4nyf7i5a9gbcq7wm6qy9bhx5c6by-libxtst-1.2.6 4anfh4wyg0bckkj4h29lda6n5v7kq6hh-alsa-lib-1.2.16.1 8x4c8zah3fbnyckaic4sskjbw7d2y98n-util-linux-2.42.4-bin 92ymwd3gpjn4gf4gs9rhddmy3wi4zsb4-freetype-2.14.3 a50ml7za6h61m4mv4cdbvkl33c6sx5yn-coreutils-9.12 a5mbpyglfhqiswf7lvg2rbx9yqf6775l-faf-client-bin-2026.11.2 hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20 hnc70ljl3bkjd21979s3r5pqwn8kar3q-libxxf86vm-1.1.7 hr20hjaf8q0hhchv9rb3k9fzflbl8y3k-pciutils-3.15.0 j6crvk2m147s1wp0gs26iyqm26srchxz-libglvnd-1.7.0 lymi4f7x5f54mwc8hhj5cpg0n8z82jaz-gtk+3-3.24.52 nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14 pk6n7disk0gy37ywnnmanyw1avlh4mhj-openjdk-25.0.5.0.3+1 qz6h0r7f1jwa8dv10jz6n7wjwk9s4v9k-pango-1.58.2 rbppbs3qnv7as8wnz7mn5h4wx0wjq4yn-fontconfig-2.18.3-lib rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0 wx9vbli6nmyk078n3i5r1i7x8zw86w4l-python3-3.14.10-env zs2y3h710s2szjr5vgxinj1j8kr9r33h-xrandr-1.5.4
+Deriver: 9k0k9mvajmdz7r5rxfrq6kv0crg5ady9-faf-client-bin-2026.11.2.drv
+Sig: Frysuni-nix-repo-1:X8BeoNvxo9oBiyM0N2LhawcX02Zrvgu4TnOCdsHQ0xVfDa7sz6pdOTj10B5SkpUrLUlaGs6mQhMgC8jCZizXAQ==

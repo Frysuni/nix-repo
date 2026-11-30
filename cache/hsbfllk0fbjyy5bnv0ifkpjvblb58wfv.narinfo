@@ -1,0 +1,10 @@
+StorePath: /nix/store/hsbfllk0fbjyy5bnv0ifkpjvblb58wfv-dnsmasq-2.93
+URL: https://cache.nixos.org/nar/0ilk46s2w4drlz925p7jfnlsscrsy80pd10ph2pvw59k9l4xrsdh.nar.zst
+Compression: zstd
+FileHash: sha256:0znsrr5hlq7ss7cq67b1d5asiajxpspss3xv27dc282mlxzc7rq1
+FileSize: 374584
+NarHash: sha256:0ilk46s2w4drlz925p7jfnlsscrsy80pd10ph2pvw59k9l4xrsdh
+NarSize: 716208
+References: 5rhc3kkdynjg20ahqx4iljaskaxf8wa7-libnfnetlink-1.0.2 92ja7vd34akp38q0isl4hcniz5fm5njr-gmp-with-cxx-6.3.0 97bxncmhzv7gbq7n5fd3i37a7xg1gkgd-dbus-1.16.2-lib hd6qrzgv3g0079rb7xgkc58q17hxjygd-glibc-2.44-57 hsbfllk0fbjyy5bnv0ifkpjvblb58wfv-dnsmasq-2.93 lgv5ll6n9ih0djd87ab4kdn5d2489h8r-nftables-1.1.7 qnlhmxlgaspnpan6l7b5a2f42nsazls7-libidn2-2.3.8 r5p32w6rxvrbh6n1sd64mz3ypzxc2mv3-nettle-3.10.2 ryd61jkkh3zz2w03va15azj547yiqi54-libnetfilter_conntrack-1.1.1
+Deriver: azcvl2nly805yyn77gcinkaddhq4n7sx-dnsmasq-2.93.drv
+Sig: cache.nixos.org-1:/Qj6bhCijV5z6PP9dJp+Ze2y+dkn6Bi1JvO0siD8b+oL5KxsZ13JqOmLp8LNkGBMEO497DTDbMDr0y/27lkmBA==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/n5kmigwpm05bjm4n8vvpvri9nigf078y-tiktoken-0.12.0
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/13dc170pfp9b2jvzb1kp1cvrk8krsswvailb5vlh92z87zpabdda.nar.zst
+Compression: zstd
+FileHash: sha256:13dc170pfp9b2jvzb1kp1cvrk8krsswvailb5vlh92z87zpabdda
+FileSize: 1120150
+NarHash: sha256:0ngnhyz7xszjsrixj438fd453a2mjdx8s2n7fz3v11psyq8vscw1
+NarSize: 3658280
+References: n5kmigwpm05bjm4n8vvpvri9nigf078y-tiktoken-0.12.0 wi6kaycsa2479qrxv9xy6yg3q5ggfs6j-gcc-15.3.0-libgcc
+Deriver: 8v5w5ncc5f4afkrgy92hf0sbjjbbyc0g-tiktoken-0.12.0.drv
+Sig: Frysuni-nix-repo-1:+KaOy+FDlZT4+q4i7gFCcnTZbnYYrnpiygW0GTUL+/VXIC9Oa6M8FPVQzf171eyyPIjjSsc+naktFvsE3OyTDg==

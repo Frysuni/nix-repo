@@ -1,0 +1,10 @@
+StorePath: /nix/store/kfnh089ilp2acq3iyrj2bcf7p0gij1j6-libepoxy-1.5.10
+URL: https://cache.nixos.org/nar/05lgjas7r9kibn9a8xjxqlc3xlwaz40vli7dkk3zlq1y896k0iam.nar.zst
+Compression: zstd
+FileHash: sha256:1ck3n42b737x60j7qqbfv53s3i9dx7skp41vwb06vpzv52m00amg
+FileSize: 376960
+NarHash: sha256:05lgjas7r9kibn9a8xjxqlc3xlwaz40vli7dkk3zlq1y896k0iam
+NarSize: 1749264
+References: n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84 rarvfpm927fcbd6b9p0crg09w9r3ywb3-libglvnd-1.7.0
+Deriver: 0km9bjndbipqrgsxmpxyx4b5db6x5ams-libepoxy-1.5.10.drv
+Sig: cache.nixos.org-1:M0JsAVQN4MlOJdOm40GlUmvJINzWS5UTJ0kBHI1jP2EYd3HoVpOb1lvOwKhd3NLwxPi/ae/Drna29JiEe1ZqDw==

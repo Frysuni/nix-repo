@@ -1,0 +1,9 @@
+StorePath: /nix/store/9g4sgf9f1rifnawdsz44fhlnhldjgaf8-libxi-1.8.4-man
+URL: https://cache.nixos.org/nar/1m9xnyn5zh9jdfzf9ydzz136rr5xpzzmnzplygiz3bpgbjaxk6ry.nar.zst
+Compression: zstd
+FileHash: sha256:0qs7yi9i8yvjigmpaykry82ypfx4j1cg74cf16caigfgk72n16ls
+FileSize: 77422
+NarHash: sha256:1m9xnyn5zh9jdfzf9ydzz136rr5xpzzmnzplygiz3bpgbjaxk6ry
+NarSize: 93096
+Deriver: gi8k7v173k19335gkxq92lbmvypsjlzj-libxi-1.8.4.drv
+Sig: cache.nixos.org-1:6xJWApP5uEniG2nxRgWejzcrFyIVwSH5lXwve/F0kQ5HcH/VQ34MYpC+Sgr/FE7J1ylCb6/PtfG1gl35N0m/Bg==

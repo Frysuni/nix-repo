@@ -1,0 +1,10 @@
+StorePath: /nix/store/6wf45ca46526v5x5wkab5i7wsgn63gaz-unrar-free-0.4.0
+URL: https://cache.nixos.org/nar/1a0r0x41i53ik6fbwmvds7x5p3n6kan67kqbsvp6z74796r6mgjx.nar.zst
+Compression: zstd
+FileHash: sha256:1s6f3ilcqx6vly7nb62cggx5n2b9lh86lklhmvjhq6ljibia26h7
+FileSize: 21029
+NarHash: sha256:1a0r0x41i53ik6fbwmvds7x5p3n6kan67kqbsvp6z74796r6mgjx
+NarSize: 71008
+References: 6wf45ca46526v5x5wkab5i7wsgn63gaz-unrar-free-0.4.0 f1q8g8jyzaxml2ddrs5frqbfzwlgh8x7-libarchive-3.8.10-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: kcpq0j2i98ap6524h26qny5yl3np1gds-unrar-free-0.4.0.drv
+Sig: cache.nixos.org-1:IUrOkU0LaX+2qMxhEa0Rm4YHw1y6mNBsdV9xFW2FbM2lu08bQBnDRzL4AKmJmOPlf7rurBjCmxTOvBXBzHnJAg==

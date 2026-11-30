@@ -1,0 +1,10 @@
+StorePath: /nix/store/y9gjhr2hlrmy19xx1bh0s3mmjrsqz59n-pycparser-3.0
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/0995bzrqzzj06151d06qpyqhhx4bsf2c5p4p3vvsnbapm90jf3hg.nar.zst
+Compression: zstd
+FileHash: sha256:0995bzrqzzj06151d06qpyqhhx4bsf2c5p4p3vvsnbapm90jf3hg
+FileSize: 122506
+NarHash: sha256:0p4s3x1pilym66vwygsz5161iq4npqz4l3kkzvsyvca6lyz4g9qk
+NarSize: 456696
+References: y9gjhr2hlrmy19xx1bh0s3mmjrsqz59n-pycparser-3.0
+Deriver: g6gc604gqk9y45ldn6ifgvyqkh3zvdm6-pycparser-3.0.drv
+Sig: Frysuni-nix-repo-1:p7VOvzOtq6CZtuX/LaxAlp8Yqp4WJbulIX3zqpAvOWsf1ZRIbSRCKS4QJhxiuTMtoNEZRAnprqs4PnA1/qWJBQ==

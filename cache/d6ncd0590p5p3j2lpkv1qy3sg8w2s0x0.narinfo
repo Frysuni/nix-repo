@@ -1,0 +1,10 @@
+StorePath: /nix/store/d6ncd0590p5p3j2lpkv1qy3sg8w2s0x0-docstring-parser-0.17.0
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/1243zp6ds7l225djkzqdgq4l0zb9ncsfn8vq9l9mqqddcs53gr2n.nar.zst
+Compression: zstd
+FileHash: sha256:1243zp6ds7l225djkzqdgq4l0zb9ncsfn8vq9l9mqqddcs53gr2n
+FileSize: 83290
+NarHash: sha256:0kp6ba216l8wbidjhb9c64ayhrinvsv1y1q6cdgngfz1yiqmbd27
+NarSize: 401968
+References: d6ncd0590p5p3j2lpkv1qy3sg8w2s0x0-docstring-parser-0.17.0
+Deriver: q2avy58p0srbf4qr2p7sa3g6dp3xrrj6-docstring-parser-0.17.0.drv
+Sig: Frysuni-nix-repo-1:u4XMt5uk6pYT6I2IqmOVWyB7h9TbxOddgoKXz2JolDEVREZTeTNw+vUIlB0iinQVpLR/NR6YeeK8qs0ppOlCDw==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/dgw3wazl4xc5yq9wbw12wvk8j09k6jhq-perl5.42.3-X11-Protocol-0.56
+URL: https://cache.nixos.org/nar/1p84fp5afc3vnzvlxdcp589jyljd4xnn3ly09bgsf30s3q33rg10.nar.zst
+Compression: zstd
+FileHash: sha256:0m2z8f28m6868wdp528dfz0889pzaqwk5xx26jnbccbs90ac11fx
+FileSize: 59386
+NarHash: sha256:1p84fp5afc3vnzvlxdcp589jyljd4xnn3ly09bgsf30s3q33rg10
+NarSize: 250400
+References: dgw3wazl4xc5yq9wbw12wvk8j09k6jhq-perl5.42.3-X11-Protocol-0.56 niqsa6mxqsyax9lzbm261a2ml6m71vb6-perl-5.42.3
+Deriver: 5r2lxpg188fzys7hj3fsacyp10iki3yy-perl5.42.3-X11-Protocol-0.56.drv
+Sig: cache.nixos.org-1:Pi0qeek2OBl6taNdE+jPhwZmoyc6vd2/XN7KsxZ2G9j11FV/zfPzMMl57dT2/AbHCPwMo9FAa5gtPAtxLdzcBw==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/b2vmcwvvpk60vgxcpm4b2jmndyfc6jaz-libpaper-2.2.8
+URL: https://cache.nixos.org/nar/1ydy3cx0k8l1cxyjpmjlccvkg6r6501vgrnab73dpi6azks2wb4q.nar.zst
+Compression: zstd
+FileHash: sha256:1pdgy960saxwbafpd2kwg8ndkcghsyh1fh48hsm4a30g77kv0hss
+FileSize: 41725
+NarHash: sha256:1ydy3cx0k8l1cxyjpmjlccvkg6r6501vgrnab73dpi6azks2wb4q
+NarSize: 112984
+References: b2vmcwvvpk60vgxcpm4b2jmndyfc6jaz-libpaper-2.2.8 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 2k5fjbcxf482ny5ma5qfp6i2n2j446jg-libpaper-2.2.8.drv
+Sig: cache.nixos.org-1:uLQFQWYX0o9yZsrZSaKgnZwOAFRbsUm6o5U+XxIVE2pXF3dATQ1krkedcRab1sHYwrAGrTtcZAfDFZ6RqbzkCQ==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/2fldai4dxskn3fcmq7d68x7jwf0g4yyn-modemmanager-1.24.2
+URL: https://cache.nixos.org/nar/1yh8x5492b0y9sv6jvprwdv1zbg0s35ypr2q0fcl2k0g4q1jy4qz.nar.zst
+Compression: zstd
+FileHash: sha256:0yp8vk2f9c5hhl71fvjp39zb269ssfvciy1i4q0ik28ic6s9jvan
+FileSize: 2704553
+NarHash: sha256:1yh8x5492b0y9sv6jvprwdv1zbg0s35ypr2q0fcl2k0g4q1jy4qz
+NarSize: 14378952
+References: 2fldai4dxskn3fcmq7d68x7jwf0g4yyn-modemmanager-1.24.2 7mywrj249qlgrrx2vwwy4dv1cmdrms9g-glib-2.90.0 8bam5mvsk1pxd5hpdz51siwx8zxsd25x-libmbim-1.34.0 a4xaxs4fgb80lga3j46vichfiihaxq6w-libgudev-238 ch8fjf8iahd3l9p4yb1x7lbxcz6xpvff-libqrtr-glib-1.4.0 hd6qrzgv3g0079rb7xgkc58q17hxjygd-glibc-2.44-57 nxnhr2nkxgphzlkvxbzs5igi0yzc5494-libqmi-1.38.0 spbwbl7wkj8x8mpj3l4pq98n3sjfwb8b-bash-interactive-5.3p20 szb5i23q0vwijdnsx70jrpy4gw2xmzgr-polkit-127 yim0wif8g7wm2aqhgq491sa9wj7i2nab-systemd-minimal-libs-262
+Deriver: 77q2pzciic6xm2p2q5rbww4d6qli2il8-modemmanager-1.24.2.drv
+Sig: cache.nixos.org-1:fYUn8FUgBlMAsWyBxBLwyu9YsVQWvmJ+Ex5/PC2/yYhyrLD+3vurpR58ulquzXiz8WBVQzzvb2dmouTw5kKrBw==

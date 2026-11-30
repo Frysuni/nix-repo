@@ -1,0 +1,10 @@
+StorePath: /nix/store/qmjllrv5znaiy0bfj63160rxc8qs8nxl-curl-8.23.0-bin
+URL: https://cache.nixos.org/nar/1nv9c6dvvz9p2q7vlpwc00sc160rgpk7p11hrknnavabr7wj4370.nar.zst
+Compression: zstd
+FileHash: sha256:0w9m8wdr6i4qi0a61574fwln04jh6p8j84pq4a3mdz0q27z09aln
+FileSize: 128239
+NarHash: sha256:1nv9c6dvvz9p2q7vlpwc00sc160rgpk7p11hrknnavabr7wj4370
+NarSize: 302504
+References: 1s8bxpyfc3faqvdvr5hlv5bbf6zp49nj-krb5-1.22.2-lib 2a69456iqj6rzzc2ys7l2yypsv1w6l5m-zstd-1.5.7 2slk4gxc605zqc9k3spzlli96vql7m14-nghttp2-1.70.0-lib 3h4ifcg10i9j0kj5c0cmas23v15pc7cl-openssl-3.5.9 hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20 i3fb4p14jn3xmj5kyvzxsaksd6i5dw8v-libpsl-0.23.3 j2bgw36d5qjjq48bk48v692bd01dz2ff-libssh2-1.11.1 jyl4vqdxhjak7mw52vq4sscra2mk5yli-ngtcp2-1.23.0 kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rwq5g35321vg407qwg7ynsqfz77iyrrp-libidn2-2.3.8 sx0fyd6228r3m84d5bccs6d5kz81lh9n-brotli-1.2.1-lib sx5f2g42i3p6k5s0wfng4j98q6zgmzdp-nghttp3-1.18.0 ykyk7ajsw31ybw4yq72pa4a6xp7jl3zs-curl-8.23.0
+Deriver: y7iwdkwa4m8i91g01pqsngsmms3l5qwb-curl-8.23.0.drv
+Sig: cache.nixos.org-1:+p8gxd+idUS4hMIfzIA5XP58ZXRL+8IUc3sEku9SoZ3hG3p5Cj9Gg6MMjKp9Nk3PQ+weGQ75HrCj8ukbYcQOBA==

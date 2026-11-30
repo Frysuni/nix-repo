@@ -1,0 +1,10 @@
+StorePath: /nix/store/jnkp47j4n8jdz9z0n20sfbb4xqlfgrxn-lsprotocol-2025.0.0
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/08lbq982hr3y2h8w4nwmjafa94v93nhj7c9k3y2gs02jxhqzfzbq.nar.zst
+Compression: zstd
+FileHash: sha256:08lbq982hr3y2h8w4nwmjafa94v93nhj7c9k3y2gs02jxhqzfzbq
+FileSize: 192006
+NarHash: sha256:14rxvdlk1cay2m9dvkw7jwnsxfxpvq4jf2j09qwxfjbpaz5yafwb
+NarSize: 1117352
+References: jnkp47j4n8jdz9z0n20sfbb4xqlfgrxn-lsprotocol-2025.0.0
+Deriver: 1kglm7lyaabs4wcz34n6nmhrkwxqsd16-lsprotocol-2025.0.0.drv
+Sig: Frysuni-nix-repo-1:QlE53M9w0vjkoqKKPLxOe5tACTPVgm6Qt2jfVAnxbfN4qAWqbusyONTt+9JET25JNmSTggzt3O1PA9gHgaCtDg==

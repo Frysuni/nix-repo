@@ -1,0 +1,10 @@
+StorePath: /nix/store/sy5ygi9ny6v796p8f6m1n49sfna49fdr-perl5.42.3-Try-Tiny-0.31
+URL: https://cache.nixos.org/nar/175i7xsrjj85jbrh9pp6l1d6abl6jlzzzq0h36xv4zb2yff3zkb5.nar.zst
+Compression: zstd
+FileHash: sha256:09y323m6j7v5kbpls182gad8phsm3ac6i828crm9491qg4zb26gm
+FileSize: 9366
+NarHash: sha256:175i7xsrjj85jbrh9pp6l1d6abl6jlzzzq0h36xv4zb2yff3zkb5
+NarSize: 24216
+References: sy5ygi9ny6v796p8f6m1n49sfna49fdr-perl5.42.3-Try-Tiny-0.31
+Deriver: 75058wv93n9k5xczrg57fvrijv9raav1-perl5.42.3-Try-Tiny-0.31.drv
+Sig: cache.nixos.org-1:7NW/vsUMovW0dGBd5tHi5/ObumXxZwEl5cml5OtXD3IFWPLpIFokYoZtqkav1tynOXywX3jzfM498bn0hRmGCg==

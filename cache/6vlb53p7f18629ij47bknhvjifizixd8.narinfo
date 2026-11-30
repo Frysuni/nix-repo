@@ -1,0 +1,10 @@
+StorePath: /nix/store/6vlb53p7f18629ij47bknhvjifizixd8-libraw-0.22.3-lib
+URL: https://cache.nixos.org/nar/13bw7xpq81pahimvlm75msw7nvjqhdhykxvq6bzk8qbjqkhzr8s8.nar.zst
+Compression: zstd
+FileHash: sha256:07a1zxyns69vfva8srdrhj04in8nx8dvy7xmwdix50jhlp1hmf64
+FileSize: 486751
+NarHash: sha256:13bw7xpq81pahimvlm75msw7nvjqhdhykxvq6bzk8qbjqkhzr8s8
+NarSize: 2682416
+References: 28z11yz990sjcd8hh73r66mfk3mc4gab-lcms2-2.19.1 6vlb53p7f18629ij47bknhvjifizixd8-libraw-0.22.3-lib myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: sy6dzp3h1miq4g1hg27zrrakzhm3smk9-libraw-0.22.3.drv
+Sig: cache.nixos.org-1:/0uWEMrr2RsGs7fLOFaHxpX8PmNBmb1aZ/w9DuD/TsyH2MZob+Ow/8bgLGw5lTZBfE3Av3ZQTgrPJs4j8TqXAQ==

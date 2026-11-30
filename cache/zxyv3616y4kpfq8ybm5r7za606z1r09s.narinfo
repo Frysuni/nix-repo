@@ -1,0 +1,10 @@
+StorePath: /nix/store/zxyv3616y4kpfq8ybm5r7za606z1r09s-perl5.42.3-IPC-System-Simple-1.30
+URL: https://cache.nixos.org/nar/00hr5bc93x7m8n56w0b3nnj14zdisf1y9nzfrf3c83b57yqayn06.nar.zst
+Compression: zstd
+FileHash: sha256:00rd2nirvmnaszrg2cn17f8k963svxlb2hld1c3z6bi9ay65gbsd
+FileSize: 12716
+NarHash: sha256:00hr5bc93x7m8n56w0b3nnj14zdisf1y9nzfrf3c83b57yqayn06
+NarSize: 37392
+References: zxyv3616y4kpfq8ybm5r7za606z1r09s-perl5.42.3-IPC-System-Simple-1.30
+Deriver: ws60d7w4hhfmadsh1cq9182p72x5mggy-perl5.42.3-IPC-System-Simple-1.30.drv
+Sig: cache.nixos.org-1:MZsiGt88upKg8i1NFx2ku8tCrCC1AoMcIjkEuIF18CEGg/eAoTlON/ce2vJduoGGDUqDyRsvXnnzOJ4r1B9NDg==

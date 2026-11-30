@@ -1,0 +1,10 @@
+StorePath: /nix/store/4hxg4p5vhqpm6zy69ka4xsg8l9xpg795-codex-web-gpt-6.2.0
+URL: https://github.com/Frysuni/nix-repo/releases/download/codex-chatgpt-web-6.2.0-46e0331eceaf0a747596/1gvhx25bp08nzjc6r5hl8631k6la4gchwihyb4a7q3wjn2nn6rpc.nar.zst
+Compression: zstd
+FileHash: sha256:1gvhx25bp08nzjc6r5hl8631k6la4gchwihyb4a7q3wjn2nn6rpc
+FileSize: 407
+NarHash: sha256:0cr7x4gfyl5wmjz16p81rmyhw4c2piy8w29kiy6hkn1ika7n2s02
+NarSize: 1272
+References: q1whqaiy8z90njg0zy4vh7zd2v7lrvzp-codex-web-gpt-6.2.0-bwrap
+Deriver: z5ry63h2v8nfwjcz53gmamkc5b5hs5rb-codex-web-gpt-6.2.0.drv
+Sig: Frysuni-nix-repo-1:vD7/3oVt+GKjNUO5uUXh9uOfIpN7DyRmGsvchwgGlBAvuoQRMmD9vNL6OdETEFSpIKYa7ttjZXxzdRQGomq0Bw==

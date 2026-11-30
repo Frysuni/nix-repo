@@ -1,0 +1,10 @@
+StorePath: /nix/store/mwyp302dp3vc6r5dysnv3zb4m5py9gl5-cups-2.4.19-lib
+URL: https://cache.nixos.org/nar/100kxhmv3z8c9d9m43ambbris62f8d2mwb1k4yv83k0vvxrzb852.nar.zst
+Compression: zstd
+FileHash: sha256:12kx4jpdmgs0rwd7mqpzsaphfrryq3hipza04fvnp7yd0yri4mvk
+FileSize: 666140
+NarHash: sha256:100kxhmv3z8c9d9m43ambbris62f8d2mwb1k4yv83k0vvxrzb852
+NarSize: 4909664
+References: ck36cr8xnhgy4mxv38x1xjyqp95w59vq-avahi-0.8 ig6jj8rp18mdzzjy0z1yjrnx881r5sqv-gnutls-3.8.13 kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 mwyp302dp3vc6r5dysnv3zb4m5py9gl5-cups-2.4.19-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: nnfpld7zadhdglvfd4f6sjjm56lp3kfa-cups-2.4.19.drv
+Sig: cache.nixos.org-1:9qRUdwTjkJ+SVYSvEkayb9dpMVby45TgR5eEXT5gxNmffAObYq9zPP898q2PbeHucTs1pnsesHjlitySZQEjAg==

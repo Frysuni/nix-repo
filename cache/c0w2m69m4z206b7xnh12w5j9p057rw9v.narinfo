@@ -1,0 +1,10 @@
+StorePath: /nix/store/c0w2m69m4z206b7xnh12w5j9p057rw9v-freeglut-3.8.0
+URL: https://cache.nixos.org/nar/1i55bf2qp56j0hnfpawwadkvylfk1gakh9jva5gq5syhdd843sqd.nar.zst
+Compression: zstd
+FileHash: sha256:0sk9jk9ngnr3nlxjsh3c06cr0qzdd9a2ri90k1vqrnxi0zrq1l2h
+FileSize: 315206
+NarHash: sha256:1i55bf2qp56j0hnfpawwadkvylfk1gakh9jva5gq5syhdd843sqd
+NarSize: 1361064
+References: cyhr3klhvaggc0bcqqb67b25ly33bgfg-libxi-1.8.4 hnc70ljl3bkjd21979s3r5pqwn8kar3q-libxxf86vm-1.1.7 j6crvk2m147s1wp0gs26iyqm26srchxz-libglvnd-1.7.0 nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 s50a95k9yig5a9y1v014yg47kj0cy638-libxrandr-1.5.5
+Deriver: 1lsha44yf403n5ry1py5f5sgdj81qprs-freeglut-3.8.0.drv
+Sig: cache.nixos.org-1:X1Ii6hL8kXQQDPp0BWptpeivyfadNg3duERJcMFatWq9MEK2OWNFLuL9wKCmh8hhimXZrQsVl6WrM4q/0vEBAg==

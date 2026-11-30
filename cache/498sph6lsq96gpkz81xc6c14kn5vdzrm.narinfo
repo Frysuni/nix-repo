@@ -1,0 +1,10 @@
+StorePath: /nix/store/498sph6lsq96gpkz81xc6c14kn5vdzrm-sniffio-1.3.1
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/1jz6v24i5cswhpy3sndhd2y2sc3ay12mc9hbc415a1xh0ly81qv9.nar.zst
+Compression: zstd
+FileHash: sha256:1jz6v24i5cswhpy3sndhd2y2sc3ay12mc9hbc415a1xh0ly81qv9
+FileSize: 12060
+NarHash: sha256:1jvywdrh5snszp3kncgb4n3jicwnspxzng6vh4705mqh03nd75f9
+NarSize: 38040
+References: 498sph6lsq96gpkz81xc6c14kn5vdzrm-sniffio-1.3.1
+Deriver: 9lq6bzip56wfk811gcn96x0hi7sjy79w-sniffio-1.3.1.drv
+Sig: Frysuni-nix-repo-1:tEmyNP6hO5uDmNyC+6ASe72URXbVJBiOLxCPIUQkoR96uARXZUiQHfn0lFi4jEDqqC8Y2e92bvFtV5JZMo6bDA==

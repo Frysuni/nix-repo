@@ -1,0 +1,10 @@
+StorePath: /nix/store/h39qml87bd24gdsvnmgspcf1awi5c57p-libunwind-1.8.3
+URL: https://cache.nixos.org/nar/0dz1i0wj5b0wyna36xpfx8c7cc6c8i4r2hcg2acqbslmrxbnmzk3.nar.zst
+Compression: zstd
+FileHash: sha256:0dlkydznbc509c6dbc1q4695d06n3zhhkmiw0nnhnbrbxjaggva4
+FileSize: 76681
+NarHash: sha256:0dz1i0wj5b0wyna36xpfx8c7cc6c8i4r2hcg2acqbslmrxbnmzk3
+NarSize: 274000
+References: 5n1qsd423q10dlscj3k4np04imfv4nm2-xz-5.8.4 h39qml87bd24gdsvnmgspcf1awi5c57p-libunwind-1.8.3 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 04krzj9jcx0zf450ajcqvrgvlccckf3m-libunwind-1.8.3.drv
+Sig: cache.nixos.org-1:UycjUVOkYhBfoSYp+1RHoN99yBEkIi2cV2jB+ZTVBWkfimXBg2rgj8n1IderX2Ohl1sUFOBxurxqpV7tjOFWAA==

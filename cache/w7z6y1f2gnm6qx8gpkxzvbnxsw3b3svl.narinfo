@@ -1,0 +1,10 @@
+StorePath: /nix/store/w7z6y1f2gnm6qx8gpkxzvbnxsw3b3svl-gsettings-desktop-schemas-50.1
+URL: https://cache.nixos.org/nar/081vvd3idhj13gqk1rppjw2k6gnkp4fv7hn1d991h4w08cmp9zrk.nar.zst
+Compression: zstd
+FileHash: sha256:0n9p1afdvd19m18aaqijai6p6v9njaq9rdj50qnzi4hc73jdq755
+FileSize: 1111127
+NarHash: sha256:081vvd3idhj13gqk1rppjw2k6gnkp4fv7hn1d991h4w08cmp9zrk
+NarSize: 6483088
+References: w7z6y1f2gnm6qx8gpkxzvbnxsw3b3svl-gsettings-desktop-schemas-50.1
+Deriver: s5bxzdrq2jajrw1yf320li94arln4n24-gsettings-desktop-schemas-50.1.drv
+Sig: cache.nixos.org-1:9zDNGkRwNaW5EA6nP5Xcd2gM3clsM8uDNqn+qDyOEd+q9ThOR8F6PjJSUG6e53X6XWIcmEPJVmVKco9xo932Bg==

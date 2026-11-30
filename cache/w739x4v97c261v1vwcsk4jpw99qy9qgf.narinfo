@@ -1,0 +1,10 @@
+StorePath: /nix/store/w739x4v97c261v1vwcsk4jpw99qy9qgf-systemd-minimal-261.2
+URL: https://cache.nixos.org/nar/1p9a9jqzgfny0hky6gdjzf1x33l6gg82r6jbwaxnz6740j4yiv06.nar.zst
+Compression: zstd
+FileHash: sha256:1ih1ik48harcgnr1lq0300l93kpgyd8x9bw8knhi1qjf5richdhw
+FileSize: 7181983
+NarHash: sha256:1p9a9jqzgfny0hky6gdjzf1x33l6gg82r6jbwaxnz6740j4yiv06
+NarSize: 22809880
+References: 17xmg38m60inc59az3frp540ccrwn2r8-util-linux-minimal-2.42.2-lib 3qgy8q2j64v2m9jy3a5jmssacbblhd4r-coreutils-9.11 59qsa2rfqvj2frvnd3lz2w52bh3xzjci-util-linux-minimal-2.42.2-mount 5xym1gmpk8kxl2vvfaaxja52qap9g49l-util-linux-minimal-2.42.2-login iv3npjf8gjxmzcx5wxaix2ha89628ywk-kmod-31-lib mkrc0dnys009hh8hl04pczp6kldcg87v-util-linux-minimal-2.42.2-swap n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84 pfww4nv3wkgpyk1jvqqpz6ymxgj7cbbh-libxcrypt-4.5.2 w739x4v97c261v1vwcsk4jpw99qy9qgf-systemd-minimal-261.2 zq860n82fcl4cd38nbr9hhb7sm65gk21-kmod-31
+Deriver: 7wgdj9w396pn9a3782gqbx016nib959j-systemd-minimal-261.2.drv
+Sig: cache.nixos.org-1:3oJZ+eA++rxI8sbT9GCie7rUlV5Jki2HhBZfKjXR/cF63+Ocv3IV3mr9PW2caCmJG/Zj24rvEsgvjLm2YYxqCQ==

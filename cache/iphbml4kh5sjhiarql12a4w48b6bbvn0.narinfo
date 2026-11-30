@@ -1,0 +1,10 @@
+StorePath: /nix/store/iphbml4kh5sjhiarql12a4w48b6bbvn0-webrtc-audio-processing-1.3
+URL: https://cache.nixos.org/nar/16hxgrblgl6x5k18x9spk4pgxwf1l9xqv92vzxxv5q64pzlm0py9.nar.zst
+Compression: zstd
+FileHash: sha256:0vxjm9zzbaf64jm6ak0d4r10ihfs00cy2a8jlkb3gkdlc4irir9f
+FileSize: 684226
+NarHash: sha256:16hxgrblgl6x5k18x9spk4pgxwf1l9xqv92vzxxv5q64pzlm0py9
+NarSize: 1692648
+References: myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: vbjh6gcc3mhzfs5cd1m9vyx0r8vsfv4d-webrtc-audio-processing-1.3.drv
+Sig: cache.nixos.org-1:uCGOFht5ciSdJRXwklZJU/SdnLEVX1/jbxuarCLGVIy0EF22CIa0lvxNAx0Sjp9qUVOqwagEeFdD14GXxnwpAA==

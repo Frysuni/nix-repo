@@ -1,0 +1,10 @@
+StorePath: /nix/store/wsj652w4l5m54f2fscarva8gv0s17ncj-ppp-2.5.2
+URL: https://cache.nixos.org/nar/1d6646jx3bi8dwrgrh0n2wrpd4iq7b3b18h721pr8yzljimpbc77.nar.zst
+Compression: zstd
+FileHash: sha256:00jsf17mpjl7841idn2bgv7k9n5jzm1j8xmczxqyfaa6g0nlrcxg
+FileSize: 399522
+NarHash: sha256:1d6646jx3bi8dwrgrh0n2wrpd4iq7b3b18h721pr8yzljimpbc77
+NarSize: 1000584
+References: c8wfr0q0g68klxlkbbs39dyg33s5vb0c-libxcrypt-4.5.2 cxnww852f38h14zc0rmpfvq47ynbyppg-libpcap-1.10.7-lib g1k95gdh8j7i66igvmdg5mqkmwig7mmz-linux-pam-1.7.2 hd6qrzgv3g0079rb7xgkc58q17hxjygd-glibc-2.44-57 qz9m62hc5y70vndfh16a4yg7lpr68k6a-openssl-3.5.9 spbwbl7wkj8x8mpj3l4pq98n3sjfwb8b-bash-interactive-5.3p20 wsj652w4l5m54f2fscarva8gv0s17ncj-ppp-2.5.2 yim0wif8g7wm2aqhgq491sa9wj7i2nab-systemd-minimal-libs-262
+Deriver: 58asv4k416lm1kffw6irfkhxx980qc41-ppp-2.5.2.drv
+Sig: cache.nixos.org-1:lz0hTmYn6XoV/0G9tbR3GKKxy8fAChZ8eqJGsocdvHcCk3VSm21UkrSp7746RB8vD3o8j66wI9HPTa5nte6vBw==

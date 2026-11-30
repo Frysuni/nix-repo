@@ -1,0 +1,9 @@
+StorePath: /nix/store/mk12phs0bzjwxyj9a8fhxg2lcf7fa0c6-hicolor-icon-theme-0.18
+URL: https://cache.nixos.org/nar/0zgndqs6s7riawyl4nqnnmk5npkjnsghvjwv3p2d1an0py11rm8v.nar.zst
+Compression: zstd
+FileHash: sha256:0jc57z65pkws9r5f7pdj9z3nnsjwwfylr63l7qc828020wkfzx4g
+FileSize: 5944
+NarHash: sha256:0zgndqs6s7riawyl4nqnnmk5npkjnsghvjwv3p2d1an0py11rm8v
+NarSize: 175688
+Deriver: a9mmmgfvf8jy971fkbnvim17b9chp0kc-hicolor-icon-theme-0.18.drv
+Sig: cache.nixos.org-1:U4RJ+CPE2VLlNMUjnMGECoXnkEyqOikXovj5Yr2+3uRXonFPz+itmh4AGQvHvsADEz1E0iS2wybV5vZjXaJICA==

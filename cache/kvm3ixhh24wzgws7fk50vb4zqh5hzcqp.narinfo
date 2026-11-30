@@ -1,0 +1,10 @@
+StorePath: /nix/store/kvm3ixhh24wzgws7fk50vb4zqh5hzcqp-libjack2-1.9.22
+URL: https://cache.nixos.org/nar/0yp34c640r9zn4ab02593ds1cikr0zw00b547y8y1fm5wqy2xh9d.nar.zst
+Compression: zstd
+FileHash: sha256:1cwb802rfwimvbnh9d5d0x6waiim8c19imradkisdpslg9z3d6gn
+FileSize: 149672
+NarHash: sha256:0yp34c640r9zn4ab02593ds1cikr0zw00b547y8y1fm5wqy2xh9d
+NarSize: 442520
+References: jk8jiy9xc1xgiiggpdgj32v7cwyz54aq-libsamplerate-0.2.2 kvm3ixhh24wzgws7fk50vb4zqh5hzcqp-libjack2-1.9.22 myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib qbv74lpzb7i6zkv1kd3wzm7i758vmn1v-dbus-1.16.2-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: w6f4gd0cyfjb2s65brf9sn8znirhiq11-libjack2-1.9.22.drv
+Sig: cache.nixos.org-1:jSU7amALrjLmZ3hS2BWzDSR3LeNlZiN2/9Mz9zbFWkYXMb73Xgy24tlm4ymbmRtHQ7ofdMulcUbV8NiUd7xwCQ==

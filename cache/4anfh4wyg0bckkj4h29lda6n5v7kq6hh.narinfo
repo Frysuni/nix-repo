@@ -1,0 +1,10 @@
+StorePath: /nix/store/4anfh4wyg0bckkj4h29lda6n5v7kq6hh-alsa-lib-1.2.16.1
+URL: https://cache.nixos.org/nar/0bkawmxbxm3gcgdcwrfxy1dgs8p4mmw875zl8ivlm77qyi9iz17l.nar.zst
+Compression: zstd
+FileHash: sha256:0xrs46vdmjq0x6v5f6xf9mg36sqq8vgbx2xf4fccgxjy0229vark
+FileSize: 686098
+NarHash: sha256:0bkawmxbxm3gcgdcwrfxy1dgs8p4mmw875zl8ivlm77qyi9iz17l
+NarSize: 1913920
+References: 4anfh4wyg0bckkj4h29lda6n5v7kq6hh-alsa-lib-1.2.16.1 d5nbmb080lckh9811q3grnlfv1ikmisi-alsa-topology-conf-1.2.5.1 kh9d602gyx4wmjrki2dsshxz1gb8lmf7-alsa-ucm-conf-1.2.16.1 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: kbcr427ggk97xyisba6wmpp3hhxflvww-alsa-lib-1.2.16.1.drv
+Sig: cache.nixos.org-1:cRcjmRuqjVl2s4cXQC5k/oXJ7YTTp4XGWKqewIVJ5eIFcU34ZHQ4B9jKqkCvevsqqZd4aIN+UBpU3mnM4txsDA==

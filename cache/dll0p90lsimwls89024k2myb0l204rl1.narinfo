@@ -1,0 +1,10 @@
+StorePath: /nix/store/dll0p90lsimwls89024k2myb0l204rl1-libdecor-0.2.5
+URL: https://cache.nixos.org/nar/1chdqbb3mkc0a3jnyfl65qqii4p5077avy530csg7lil420c0ncw.nar.zst
+Compression: zstd
+FileHash: sha256:1pw0ln5jr4nz3y5x1hw9r4c38v5xl60hgf7q326610g1qzcgr75y
+FileSize: 59883
+NarHash: sha256:1chdqbb3mkc0a3jnyfl65qqii4p5077avy530csg7lil420c0ncw
+NarSize: 207928
+References: dll0p90lsimwls89024k2myb0l204rl1-libdecor-0.2.5 lymi4f7x5f54mwc8hhj5cpg0n8z82jaz-gtk+3-3.24.52 md555jfqdvwxhzm93mv3yl1ki6a2yd3g-wayland-1.26.0 qbv74lpzb7i6zkv1kd3wzm7i758vmn1v-dbus-1.16.2-lib qz6h0r7f1jwa8dv10jz6n7wjwk9s4v9k-pango-1.58.2 r020s04y8608q03ayybg2kssia1jc9z2-cairo-1.18.6 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0
+Deriver: 5rp4w88rmsdiq46jd5fxmhi63fnd5x6j-libdecor-0.2.5.drv
+Sig: cache.nixos.org-1:/2pPjGJpnidHy6DvIcyGRnALzYMeUtj9AkLqeY02ltjfgO8ao9nfxhRja2wUyaPsZ0CSjoZxUDwcVrAPQlalCw==

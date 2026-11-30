@@ -1,0 +1,10 @@
+StorePath: /nix/store/r3lfhi16mcbhqbkssxlg6g7sf0dywv4j-mcp-types-2.2.0
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/0h346d6xq72n1ywqk6dgqgb7jx7mdskk8r7xvw567pfw5agb9px4.nar.zst
+Compression: zstd
+FileHash: sha256:0h346d6xq72n1ywqk6dgqgb7jx7mdskk8r7xvw567pfw5agb9px4
+FileSize: 120694
+NarHash: sha256:148dsqsrprpfkp0gsmcnzf3j4q74r55i0qkjgvy1sag2y9bvfnmm
+NarSize: 677744
+References: r3lfhi16mcbhqbkssxlg6g7sf0dywv4j-mcp-types-2.2.0
+Deriver: vfp9svns7f8kg24n85lr4vrwqfwpdna1-mcp-types-2.2.0.drv
+Sig: Frysuni-nix-repo-1:/Nf/0EdzO4jl5ob3o6vbWTQ45QrFfQH6Tgqadevmk2Xjxlp28z1MIjw44cbVvdTaLqLwcR/tfJ4xBiGbtmInCw==

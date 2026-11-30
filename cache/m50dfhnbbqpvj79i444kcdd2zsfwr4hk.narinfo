@@ -1,0 +1,10 @@
+StorePath: /nix/store/m50dfhnbbqpvj79i444kcdd2zsfwr4hk-bubblewrap-0.13.1
+URL: https://cache.nixos.org/nar/0sc8ngb8m0nm676hgswpn1nawa314mfqxmlk08z9v3m8n0h1gcay.nar.zst
+Compression: zstd
+FileHash: sha256:14z5bln65xd8ma15yn6jj3qpfwkyjdvpgddx716hb10wmc2l21h9
+FileSize: 52397
+NarHash: sha256:0sc8ngb8m0nm676hgswpn1nawa314mfqxmlk08z9v3m8n0h1gcay
+NarSize: 114864
+References: jhj6p9llbz4hv43q9rr8yxz39myh99r5-libcap-2.78-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 v8ik1izlcgga2r33gh1ws9wgxsvf84bl-libselinux-3.11
+Deriver: qrii4ybqmvkriw3nsdbw3l8mjqm4bdi4-bubblewrap-0.13.1.drv
+Sig: cache.nixos.org-1:af1/DadAYi4eiI86xCOOCFYgoqZO2mzJH6lUviS5kqA+gNosoEcGt9pr0m43zpaQiptJ9kl1iOWHCSCnu/QIBA==

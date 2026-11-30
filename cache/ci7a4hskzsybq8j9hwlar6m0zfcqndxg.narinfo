@@ -1,0 +1,10 @@
+StorePath: /nix/store/ci7a4hskzsybq8j9hwlar6m0zfcqndxg-pydantic-core-2.41.5
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/00nb72lpmyfy2nalpmab1rpgs7qhjbfqn6bcynq1w24kvcldbd00.nar.zst
+Compression: zstd
+FileHash: sha256:00nb72lpmyfy2nalpmab1rpgs7qhjbfqn6bcynq1w24kvcldbd00
+FileSize: 2063711
+NarHash: sha256:06ssifx2i2hmx0jlkcw19m2g1695byck9namyl521pbia41pxr9q
+NarSize: 5254896
+References: ci7a4hskzsybq8j9hwlar6m0zfcqndxg-pydantic-core-2.41.5 wi6kaycsa2479qrxv9xy6yg3q5ggfs6j-gcc-15.3.0-libgcc
+Deriver: zzljjxaghbxxq0prpiphpgdc46iymfk8-pydantic-core-2.41.5.drv
+Sig: Frysuni-nix-repo-1:aMu5adlubsglBgw0q0vS36kMwxMqAJWrqByEGNa0v55smElmqFskSL15crUW+BeCQI9l3VmQmpKp9731bXkvBQ==

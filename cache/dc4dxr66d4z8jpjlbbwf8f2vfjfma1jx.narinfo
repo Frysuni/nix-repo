@@ -1,0 +1,10 @@
+StorePath: /nix/store/dc4dxr66d4z8jpjlbbwf8f2vfjfma1jx-hwloc-2.15.0-lib
+URL: https://cache.nixos.org/nar/1bvnv9lnb3gp76sbs0lr15akvcgnrlvn014bv8cip3qia62kkhkk.nar.zst
+Compression: zstd
+FileHash: sha256:0bhi5nqjwkbyxblm24pih9mzliwf3ha6cl98smqfsnq8psaw4yzh
+FileSize: 225551
+NarHash: sha256:1bvnv9lnb3gp76sbs0lr15akvcgnrlvn014bv8cip3qia62kkhkk
+NarSize: 490512
+References: dc4dxr66d4z8jpjlbbwf8f2vfjfma1jx-hwloc-2.15.0-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: k8g6qz5yx8f6h4rzah34h2q7sbq59gkk-hwloc-2.15.0.drv
+Sig: cache.nixos.org-1:VpgLDN+pIOQYyrAl498z7S/7C9qSKC4bM8G3aTikpCsYvEV55PgeLlyuFxkV7T9qMKLEFgbjQL35O6lURLu4Ag==

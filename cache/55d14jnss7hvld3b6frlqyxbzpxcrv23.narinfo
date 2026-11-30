@@ -1,0 +1,10 @@
+StorePath: /nix/store/55d14jnss7hvld3b6frlqyxbzpxcrv23-typing-inspection-0.4.2
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/1v26f0c4p2pi988ysvbywb7p8f8y57y5qmpbjz3k00drk76a7ri0.nar.zst
+Compression: zstd
+FileHash: sha256:1v26f0c4p2pi988ysvbywb7p8f8y57y5qmpbjz3k00drk76a7ri0
+FileSize: 24994
+NarHash: sha256:1sbsylg98yhk37q8lw7zycl12jwa6b02h1h45llxsbw4vch0f02b
+NarSize: 94528
+References: 55d14jnss7hvld3b6frlqyxbzpxcrv23-typing-inspection-0.4.2
+Deriver: 8gk4hdpbf73fjnwllh8gahg3p620wyr6-typing-inspection-0.4.2.drv
+Sig: Frysuni-nix-repo-1:l6GUGG4lgfj2vDp2QWNaJ6oO6D+5HYPxlxaNywaFh6Atrg9wCs9XbHx531g1xNI+WYDoYx3ZFiuDCTPnRkrABw==

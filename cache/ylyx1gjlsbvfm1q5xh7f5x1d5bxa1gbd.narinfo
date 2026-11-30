@@ -1,0 +1,10 @@
+StorePath: /nix/store/ylyx1gjlsbvfm1q5xh7f5x1d5bxa1gbd-dbus-1.16.2
+URL: https://cache.nixos.org/nar/0a3p3c8pjrqdpjlxn0kc9s18kqgpxkwb595fi8h8xbnnp304dxnf.nar.zst
+Compression: zstd
+FileHash: sha256:01adgfvfs0klrp7c42n59c6pbxfwnh7jcgzywz1nn3nnyj0srpq2
+FileSize: 187245
+NarHash: sha256:0a3p3c8pjrqdpjlxn0kc9s18kqgpxkwb595fi8h8xbnnp304dxnf
+NarSize: 579912
+References: 40ixrl4ppcv6xa7r17pqxrllb9wj3b6s-expat-2.9.0 i8kblhkjhf5riv0068si1av4sbycq0vi-libapparmor-5.0.2 qbv74lpzb7i6zkv1kd3wzm7i758vmn1v-dbus-1.16.2-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 r7gc1i2zv83m9pryidpdk1wdav72sg5s-audit-4.2.1-lib wlwfib24sapw01gny10balapq1pakz10-libcap-ng-0.9.6 xj7bg66n0xqgk79jy1z5vnjscinf680j-systemd-minimal-262 ylyx1gjlsbvfm1q5xh7f5x1d5bxa1gbd-dbus-1.16.2
+Deriver: gljp9lixgv9qzl56rqv001d41xk6qcd2-dbus-1.16.2.drv
+Sig: cache.nixos.org-1:UDV/x993uyV6EJhJ54YKbbRzs3dhj13uD4KQizJ6tjeLYp6W+RkKuylLaCQXdpAGZuVnM96IsIY+IY59xUipCA==

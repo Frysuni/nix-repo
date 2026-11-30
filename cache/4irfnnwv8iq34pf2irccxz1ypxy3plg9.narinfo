@@ -1,0 +1,10 @@
+StorePath: /nix/store/4irfnnwv8iq34pf2irccxz1ypxy3plg9-libxkbcommon-1.13.2
+URL: https://cache.nixos.org/nar/0k4ykmcdknsf279r5pajl3pb2xc40x95nf0rgxmw8pjixyxnwv03.nar.zst
+Compression: zstd
+FileHash: sha256:1jbl7a7xfif7nn3ndf1cr59dg4fvzpl0ai5c6nmrfrsg9p1fci9s
+FileSize: 331841
+NarHash: sha256:0k4ykmcdknsf279r5pajl3pb2xc40x95nf0rgxmw8pjixyxnwv03
+NarSize: 1122528
+References: 4irfnnwv8iq34pf2irccxz1ypxy3plg9-libxkbcommon-1.13.2 hnprfn6a77gb9lk42h0ib1dhqd944rvp-libxcb-1.17.0 kb3ymiph15pf74ddls92q7046vkfp5kz-xkeyboard-config-2.49 md555jfqdvwxhzm93mv3yl1ki6a2yd3g-wayland-1.26.0 nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 wa7a9r7b6asfir8r8wdp7wbzx3dj8qhm-libxml2-2.15.4
+Deriver: ws2rv08nr51pnvyw0k5d4m0b6ycx5yj4-libxkbcommon-1.13.2.drv
+Sig: cache.nixos.org-1:eLhC2tmqtyC0rJeC+RBFhNaf9YW/JXtQhptMfwxOH8UhpgHmV4s0RR2KPsIDGG7X4pF3E7rfALmNmANsOgqRAw==

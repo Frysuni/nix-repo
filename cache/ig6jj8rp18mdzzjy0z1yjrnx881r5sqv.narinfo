@@ -1,0 +1,10 @@
+StorePath: /nix/store/ig6jj8rp18mdzzjy0z1yjrnx881r5sqv-gnutls-3.8.13
+URL: https://cache.nixos.org/nar/0w02134v2xbmn0rrs111zvahlx5h1x3nacwam0vyl3gydvvhkx6m.nar.zst
+Compression: zstd
+FileHash: sha256:01373ns3xz5n3rs5w4i19achliwbhj45phq1mbi68hpdc5qrmss3
+FileSize: 1391056
+NarHash: sha256:0w02134v2xbmn0rrs111zvahlx5h1x3nacwam0vyl3gydvvhkx6m
+NarSize: 3737336
+References: 1yrvqwwl7d651h53ahhhjry77pfwm0nb-p11-kit-0.26.5 4r0d1hm8458zz59xrh22ga2p0nkwvbpy-libunistring-1.4.2 f10r84amd0qjc5dp5k4abrmp8f4wx584-gmp-with-cxx-6.3.0 h9ihq07w4f99kkf4v34q7wim17j6jl53-unbound-1.26.2-lib ig6jj8rp18mdzzjy0z1yjrnx881r5sqv-gnutls-3.8.13 kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 mpplvi6zqvnpmy93ydp1xgqdji9wfndv-nettle-3.10.2 myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rwq5g35321vg407qwg7ynsqfz77iyrrp-libidn2-2.3.8 xsyb52b3bdh7xq8pg5ygvzahpbni2d4f-dns-root-data-2025-04-14 xwichq09hbc163klzdlbkmz0r8bb6sng-libtasn1-4.21.0
+Deriver: 3isjy8cy3c611qrxw858a6c9rz08n996-gnutls-3.8.13.drv
+Sig: cache.nixos.org-1:Yp1Xe5BynnWo6mgvmDFtKulBIOnM2DXfqMPMqCualYvHgwSljx3KjtHRqhjUG0gJRBs5de5Q2HmY4b//jwT5DQ==

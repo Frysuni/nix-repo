@@ -1,0 +1,10 @@
+StorePath: /nix/store/48kaamcl63bdzwh6g29dm30ir0b0646p-poppler-data-0.4.12
+URL: https://cache.nixos.org/nar/0y7j04f40s9g6a37q326008kryizf5ihldf2ckp3jymfyx20yrfw.nar.zst
+Compression: zstd
+FileHash: sha256:1c4hz66ir6sivywj4n0abyschy0d9vq1scrj50xk1670ir9c33ig
+FileSize: 3350893
+NarHash: sha256:0y7j04f40s9g6a37q326008kryizf5ihldf2ckp3jymfyx20yrfw
+NarSize: 12980224
+References: 48kaamcl63bdzwh6g29dm30ir0b0646p-poppler-data-0.4.12
+Deriver: kjw401c6xvxk57971c92g4syypfhdfvl-poppler-data-0.4.12.drv
+Sig: cache.nixos.org-1:wALN2XOl8MSxgvZdqzxkAxQe8UppmrMpPftHDrSkgL4GCGQJQd+R3JVXsR+M3Vh/zD8B14YoVOOBHi+hTf+LDA==

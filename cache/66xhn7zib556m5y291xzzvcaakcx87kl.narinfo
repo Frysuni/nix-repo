@@ -1,0 +1,10 @@
+StorePath: /nix/store/66xhn7zib556m5y291xzzvcaakcx87kl-codebase-memory-mcp-unstable-d5e39e5a4838
+URL: https://github.com/Frysuni/nix-repo/releases/download/codebase-memory-mcp-unstable-d5e39e5a4838-327433a839c5c10c9f2e/1xm10ml004hvg7i9rni85h37lsaib4yn7inik8vfzkl6x6bl0525.nar.zst
+Compression: zstd
+FileHash: sha256:1xm10ml004hvg7i9rni85h37lsaib4yn7inik8vfzkl6x6bl0525
+FileSize: 38130335
+NarHash: sha256:14d9qrjrpd9k40hkm9yf2vdcyz2wvkhgw634y9ds9jbbqwd8vvmc
+NarSize: 324252272
+References: kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 22gidialabpkdc2v4dask78yy3mrbn39-codebase-memory-mcp-unstable-d5e39e5a4838.drv
+Sig: Frysuni-nix-repo-1:wXvB3US5+QVGAVUk+zV6l7mgZvZFHsRo0zxZQCwnChVNusQ1aGNCosLu7biN/jTzgp6RLyrw70MpfiaGSmi+AA==

@@ -1,0 +1,9 @@
+StorePath: /nix/store/8fcn4915ykw2w10qh6hsqbcv35ypg8lf-less-710-man
+URL: https://cache.nixos.org/nar/15pbcx9m2d4y742c7zy2kkp1j740q6gxp33pr5kr23y240d92rpd.nar.zst
+Compression: zstd
+FileHash: sha256:1s7ckcdshllikdf8zdpig3karyxlx9bc3bcajjs88404cq47054p
+FileSize: 41456
+NarHash: sha256:15pbcx9m2d4y742c7zy2kkp1j740q6gxp33pr5kr23y240d92rpd
+NarSize: 42480
+Deriver: p1dajk3zcbwzxvjzskmbycimg3mw3c71-less-710.drv
+Sig: cache.nixos.org-1:Es02Yc3SoMrOBobcJaFBT/DAEoJV+nhvUFg0HvNdJ8oBwjl6DZg/K7AW+yXay1lepDZEt9kma2w+vCs7cVhgCw==

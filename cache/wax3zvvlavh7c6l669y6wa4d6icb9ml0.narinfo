@@ -1,0 +1,10 @@
+StorePath: /nix/store/wax3zvvlavh7c6l669y6wa4d6icb9ml0-joblib-1.5.1
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/0v5m61i8l7z0avsjakqadr1bmsb0yc7gqn06xhd53lhggfa79ji8.nar.zst
+Compression: zstd
+FileHash: sha256:0v5m61i8l7z0avsjakqadr1bmsb0yc7gqn06xhd53lhggfa79ji8
+FileSize: 626432
+NarHash: sha256:1ckzbk2bmm5vcrl38jvdrrxkhyy0wdqacn97glvdjvv731yimm6m
+NarSize: 2143992
+References: wax3zvvlavh7c6l669y6wa4d6icb9ml0-joblib-1.5.1
+Deriver: scdnwz6kybqjj2jmr5srxgnnib03wysj-joblib-1.5.1.drv
+Sig: Frysuni-nix-repo-1:FN1rg0RfOifJpdZC1USRzN0wGf4BYmwJqs5ulFfgVc7UnntCYNPqFEAEKmr9f60t0HYFrk8FgWRMNqrYROh3DQ==

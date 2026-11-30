@@ -1,0 +1,10 @@
+StorePath: /nix/store/yaq815qa3jxw0d5573qshaznskh6m6fl-python3.14-pillow-13.0.0
+URL: https://cache.nixos.org/nar/0lfpnn10hh4nb0xjz0hmw7jqgwik1gqz1jna93hprkivg9yy9y7f.nar.zst
+Compression: zstd
+FileHash: sha256:1vgwmycz2giyy140xs88lhhmxkd8syn2pnik0xsp8kdhzmgbc0ir
+FileSize: 1256697
+NarHash: sha256:0lfpnn10hh4nb0xjz0hmw7jqgwik1gqz1jna93hprkivg9yy9y7f
+NarSize: 5348864
+References: 1blkcb0z0qb32pgis9sjn4z8516b5yfv-libavif-1.4.2 254b1mxrkhfykqrrw4fhzf4ks9scgm1q-libjpeg-turbo-3.2.0 28z11yz990sjcd8hh73r66mfk3mc4gab-lcms2-2.19.1 5lqymc67jcb3jwir3ymk79g7gcbinvja-libraqm-0.11.0 7117ac1x1v0kr8vrd0s91bjxbh8d2n7l-libimagequant-4.4.1 92ymwd3gpjn4gf4gs9rhddmy3wi4zsb4-freetype-2.14.3 b0gpq7815bq5bssdv0fkk8kpxrnjhcbm-libwebp-1.6.0 bya4ansy58az5133kryqp2cvrxbnz8qy-python3-3.14.10 hnprfn6a77gb9lk42h0ib1dhqd944rvp-libxcb-1.17.0 kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 v154wvscivq3j7cizhnfccyi8b1ws0kl-libtiff-4.7.2 yaq815qa3jxw0d5573qshaznskh6m6fl-python3.14-pillow-13.0.0 yk78n107w0yzp5n0bfbf9axwwpvqgyww-openjpeg-2.5.4
+Deriver: rq5zyczl3wgf69pi9hwjzbxnrm0njfkj-python3.14-pillow-13.0.0.drv
+Sig: cache.nixos.org-1:eocKJf3JKwY7Yi7EcxI5xfCeiKytNRaTJcPiDVi2tCkFDrvpLxjEJbC8ptCF3aAeMtvPT9bL76uchxmggRxMDQ==

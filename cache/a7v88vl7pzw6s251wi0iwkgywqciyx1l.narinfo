@@ -1,0 +1,10 @@
+StorePath: /nix/store/a7v88vl7pzw6s251wi0iwkgywqciyx1l-onetbb-2022.3.0
+URL: https://cache.nixos.org/nar/11ahxj7g2clkmj7dfcs5cjxlk6ql2lb4nldf63naks2fvqcyrkj4.nar.zst
+Compression: zstd
+FileHash: sha256:1vnnw9v85pzs9y1zn0g8qn44ciiw8yv7qifz5bcbs4rc40br1yic
+FileSize: 214951
+NarHash: sha256:11ahxj7g2clkmj7dfcs5cjxlk6ql2lb4nldf63naks2fvqcyrkj4
+NarSize: 649400
+References: a7v88vl7pzw6s251wi0iwkgywqciyx1l-onetbb-2022.3.0 dc4dxr66d4z8jpjlbbwf8f2vfjfma1jx-hwloc-2.15.0-lib myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 4kz13ach2jzqsq4mfvrqd8cy2mcpksd1-onetbb-2022.3.0.drv
+Sig: cache.nixos.org-1:qAZx+SxhC94MiJ3IUbkArV58hXP+yh23Vnn2tllfwRlC+ic7xOdJndXkG8SQ6dm5S15wNNHoqThpmy3fQgonDw==

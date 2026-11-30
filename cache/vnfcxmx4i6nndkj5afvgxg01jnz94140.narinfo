@@ -1,0 +1,10 @@
+StorePath: /nix/store/vnfcxmx4i6nndkj5afvgxg01jnz94140-libdaemon-0.14
+URL: https://cache.nixos.org/nar/0ssa8wfd92y1nn1dcdw4z1rd1b1jv0za961m7p6iaiqw30vyfjkx.nar.zst
+Compression: zstd
+FileHash: sha256:0wqy7xm169p0i6673gh8mpxw790rhzc2mfkz14wr097pamiazyhy
+FileSize: 13701
+NarHash: sha256:0ssa8wfd92y1nn1dcdw4z1rd1b1jv0za961m7p6iaiqw30vyfjkx
+NarSize: 41976
+References: n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84 vnfcxmx4i6nndkj5afvgxg01jnz94140-libdaemon-0.14
+Deriver: 4s0jl3fa0fj4fk99qc4sqamfnx8xikj1-libdaemon-0.14.drv
+Sig: cache.nixos.org-1:BZzcrL8qF+aTgkEvgi7cf8nZBnPUG7Xk5D/KW6/vTzcmQCy31iRnCOcVL708PGO/GmAm575f3KfDqCgEd6dcAQ==

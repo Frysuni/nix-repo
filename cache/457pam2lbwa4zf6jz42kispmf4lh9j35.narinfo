@@ -1,0 +1,10 @@
+StorePath: /nix/store/457pam2lbwa4zf6jz42kispmf4lh9j35-onlinefix-linux-launcher.desktop
+URL: https://github.com/Frysuni/nix-repo/releases/download/onlinefix-linux-launcher-2.7.1-52413b92fe4f37d5e283/0r964fqvm8hwp6n65rnxp9l1fb5jw5v87936jsrm6gzadxvqzg4h.nar.zst
+Compression: zstd
+FileHash: sha256:0r964fqvm8hwp6n65rnxp9l1fb5jw5v87936jsrm6gzadxvqzg4h
+FileSize: 287
+NarHash: sha256:0qgsmzqb0l93bs1x89q7lvvf9ipj2kspjzqkcqdwjg6cnmjiayhj
+NarSize: 824
+References: 
+Deriver: 8lhicgffcw7ics8zc7q9j25zrcjhdkz9-onlinefix-linux-launcher.desktop.drv
+Sig: Frysuni-nix-repo-1:wfBJYoOuA5OL4SB8darLJHvku807pWxspWbCTP8q/E92IzzIntiDnambg/BseaeE+5rAUFR7cgy8O6JCwnoQDg==

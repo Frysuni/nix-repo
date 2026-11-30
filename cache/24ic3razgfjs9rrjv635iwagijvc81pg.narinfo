@@ -1,0 +1,10 @@
+StorePath: /nix/store/24ic3razgfjs9rrjv635iwagijvc81pg-jansson-2.15.1
+URL: https://cache.nixos.org/nar/0xjn7a6rb8rl35zh344dlxdbrpbyi0skpkdq8bhmraxwaynj6i95.nar.zst
+Compression: zstd
+FileHash: sha256:1bjjd8l1h75kh5cknd7lq93hcr9hzxbbh2banahxq24cs88s6hd1
+FileSize: 80408
+NarHash: sha256:0xjn7a6rb8rl35zh344dlxdbrpbyi0skpkdq8bhmraxwaynj6i95
+NarSize: 147896
+References: hd6qrzgv3g0079rb7xgkc58q17hxjygd-glibc-2.44-57
+Deriver: 1hs8ay0im5n6rhr9fgp54yyc146i5y45-jansson-2.15.1.drv
+Sig: cache.nixos.org-1:Kz2zAPCxaGF/8r95Q+r0oeopk633BK5uADpZ2N6wUuDAkYhOAEE5/GrVyQugtiUCzgcvAKbGVMUicWv8R/f9BQ==

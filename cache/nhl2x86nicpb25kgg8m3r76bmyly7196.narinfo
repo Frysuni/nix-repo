@@ -1,0 +1,10 @@
+StorePath: /nix/store/nhl2x86nicpb25kgg8m3r76bmyly7196-icoextract-0.3.1
+URL: https://cache.nixos.org/nar/0nqmks21dkz769qcz6q67a96kviwwbnyicjjg04mx89h19636g2y.nar.zst
+Compression: zstd
+FileHash: sha256:0c7cam9zby17cchfc8p8yd5msymhn28r5rz7arbrjahwb4i624f3
+FileSize: 29592
+NarHash: sha256:0nqmks21dkz769qcz6q67a96kviwwbnyicjjg04mx89h19636g2y
+NarSize: 134136
+References: b746aklzqm3hv4vijixyp5rs5q494w6n-python3.14-pefile-2024.8.26 bya4ansy58az5133kryqp2cvrxbnz8qy-python3-3.14.10 hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20 nhl2x86nicpb25kgg8m3r76bmyly7196-icoextract-0.3.1 yaq815qa3jxw0d5573qshaznskh6m6fl-python3.14-pillow-13.0.0
+Deriver: 83i76zzbsrjn2hxyhxqfgrac1dkyrizg-icoextract-0.3.1.drv
+Sig: cache.nixos.org-1:YV4yed5Qmz3Jma/PUsE+lfu7IcwQ/5sA6sX8E3S9+Qx4Hn5JDSebuYHg90eV/6BgP07q6ZlPIuJxA6k+ECZ3Dg==

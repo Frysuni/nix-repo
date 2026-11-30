@@ -1,0 +1,10 @@
+StorePath: /nix/store/cmgd662xssc0pza0hv05kwznn5h88ag4-libxdamage-1.1.7
+URL: https://cache.nixos.org/nar/04bcvcq8nff4lf2qr21pcx9dy2s44k8h7cqbpn8z9ml39nl76y5w.nar.zst
+Compression: zstd
+FileHash: sha256:19zik9cnfs748fbx8zdama4k34nb17mawdrz4gvmy8ipgg6h6jjk
+FileSize: 5497
+NarHash: sha256:04bcvcq8nff4lf2qr21pcx9dy2s44k8h7cqbpn8z9ml39nl76y5w
+NarSize: 18368
+References: cmgd662xssc0pza0hv05kwznn5h88ag4-libxdamage-1.1.7 hhp85inw9g37xmgqny2ii4bdrfy06fwj-libxfixes-6.0.2 nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: v5k432gzvwyjwbr163f372f0ddrfnvn7-libxdamage-1.1.7.drv
+Sig: cache.nixos.org-1:jHj8gFYYee33nzsQVc71SMgyc/Hxw9DigaW1ao//ytal695BU2ZBXYzjVWT4LWwKorzYaeGKMrUHD8RB9ZGTAA==

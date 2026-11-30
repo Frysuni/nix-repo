@@ -1,0 +1,10 @@
+StorePath: /nix/store/3vlnkr6z7hh86rrn087df45s4cfjxy65-libx11-1.8.13
+URL: https://cache.nixos.org/nar/00mpa35s38jmxca2aiyhrcfl46bvck12yjch65ddrjjfn2xhvl9n.nar.zst
+Compression: zstd
+FileHash: sha256:0sj4ba2zsfxpjjhqvs7d4f0nx7v885r4nrvrgbzr2sq47dbi0kv2
+FileSize: 943660
+NarHash: sha256:00mpa35s38jmxca2aiyhrcfl46bvck12yjch65ddrjjfn2xhvl9n
+NarSize: 2700240
+References: 3vlnkr6z7hh86rrn087df45s4cfjxy65-libx11-1.8.13 j5ml0bwadkmxc6185ilixlw85ywagxgv-libxcb-1.17.0 n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84
+Deriver: qr3mx00z3wfcmj2hlssz1cn0rpdv3pch-libx11-1.8.13.drv
+Sig: cache.nixos.org-1:bVKrzfFyHq/lVbvSxrgZSO7cyY0yOSkFQOcfn+1bczNT6IrfGcQkOL34ae+IgAk87NTOMnhzXr0eZQoophFOCg==

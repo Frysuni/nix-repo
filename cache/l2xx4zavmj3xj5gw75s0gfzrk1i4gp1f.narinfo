@@ -1,0 +1,10 @@
+StorePath: /nix/store/l2xx4zavmj3xj5gw75s0gfzrk1i4gp1f-libxcb-wm-0.4.2
+URL: https://cache.nixos.org/nar/036982npm3ijn1lg1fc3p98d2y0vm0s2k2ab90r888r8x7h3mlhs.nar.zst
+Compression: zstd
+FileHash: sha256:0zkwy0yclkqxqvy4hsb31s6h4s1hqpm2p855qliczpiz9x03yr3l
+FileSize: 27508
+NarHash: sha256:036982npm3ijn1lg1fc3p98d2y0vm0s2k2ab90r888r8x7h3mlhs
+NarSize: 113848
+References: hnprfn6a77gb9lk42h0ib1dhqd944rvp-libxcb-1.17.0 l2xx4zavmj3xj5gw75s0gfzrk1i4gp1f-libxcb-wm-0.4.2 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: d42dh0c6823xqdlpwxiqm9vc1gjba6vk-libxcb-wm-0.4.2.drv
+Sig: cache.nixos.org-1:dERz61+xxm/hJX+O+2Rmqvr2pxe5eLAcAjdlZ7IE6xnRvpBrz28GyX3r1Sf4L0ORGmwkxrrh/ofi+3p+AtkBCw==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/1l0a4cq8ahhpgwx0byq2zcsi316mlzm1-vulkan-loader-1.4.363.0
+URL: https://cache.nixos.org/nar/1jz1jn069888rs4ipxfq0rfg5z4in2l40xir5ckncw2kdxax2f5d.nar.zst
+Compression: zstd
+FileHash: sha256:1p0pv59aq46arr11fdyxshsq7wy2m1idmg5dix49dqij0x5zc65a
+FileSize: 253724
+NarHash: sha256:1jz1jn069888rs4ipxfq0rfg5z4in2l40xir5ckncw2kdxax2f5d
+NarSize: 785376
+References: r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 442jcz0qd2q3nc5wz8aixg5rlpgv6k4y-vulkan-loader-1.4.363.0.drv
+Sig: cache.nixos.org-1:ZLotJqkv9p5msquGO0kKrU5kxbPMEkD4FD9ORFDtCiVGEkadOYC+CpRgFp25AHe4MiTOJrWdK2JYiAKxU5dBCA==

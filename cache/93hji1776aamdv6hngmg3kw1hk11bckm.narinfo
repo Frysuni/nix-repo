@@ -1,0 +1,10 @@
+StorePath: /nix/store/93hji1776aamdv6hngmg3kw1hk11bckm-unbound-1.26.2-lib
+URL: https://cache.nixos.org/nar/1817jqary5yhzcayk7mdg9wslakix0jnjmiy35a1zyfd3zm3scpv.nar.zst
+Compression: zstd
+FileHash: sha256:1fzb21ml53vplm6pkfpwifzrq0p52fcj8522hvp9239y9z6zk4sk
+FileSize: 616804
+NarHash: sha256:1817jqary5yhzcayk7mdg9wslakix0jnjmiy35a1zyfd3zm3scpv
+NarSize: 1341640
+References: 92ja7vd34akp38q0isl4hcniz5fm5njr-gmp-with-cxx-6.3.0 93hji1776aamdv6hngmg3kw1hk11bckm-unbound-1.26.2-lib hd6qrzgv3g0079rb7xgkc58q17hxjygd-glibc-2.44-57 mvnj0xc80wh9yc47gg1jra8158s6idbv-libevent-2.1.13 r5p32w6rxvrbh6n1sd64mz3ypzxc2mv3-nettle-3.10.2
+Deriver: f6q9pw9cm9dn8mz12c5s0zn088kl0r75-unbound-1.26.2.drv
+Sig: cache.nixos.org-1:7q2B3k4sFklw57N9v4KvwbWhdyPWHXcBYP3Xt8TNPnNzriTx3ni4bo06QR7EqToUVuOSzA1Og2+lWPS592NZDg==

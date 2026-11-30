@@ -1,0 +1,9 @@
+StorePath: /nix/store/n9ps0a97k0zfkhxc7gp54cw3hcbgxyb7-openssl-3.5.9-man
+URL: https://cache.nixos.org/nar/06iqb2nax2zmq9kq27sk98g1044w846hj9sb9yzszb10iza92xls.nar.zst
+Compression: zstd
+FileHash: sha256:0w8x9513c2yqac4wvjis72is2im1pyj768nqjs4dw3rihdn5c471
+FileSize: 2695028
+NarHash: sha256:06iqb2nax2zmq9kq27sk98g1044w846hj9sb9yzszb10iza92xls
+NarSize: 4116472
+Deriver: p6zdpdh0f2xv391pzhwxhb2kiqmwlqa7-openssl-3.5.9.drv
+Sig: cache.nixos.org-1:1zFVcJG/TlC4kbHrDHrkrfdGR8ElBIew2jNC7Nap+8lWyvmLrtR1ubwoAfvfGx9qdmxB4HVqTqEDhtd9GpoJBg==

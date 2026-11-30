@@ -1,0 +1,10 @@
+StorePath: /nix/store/0vcfkfhyx8q7dqx7q5i46v7rbqyk2ldn-uvicorn-0.42.0
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/1n14ghyslsk0vvak7s4yh84rylkd63ddbdl9nchdnmfa4l2pdxfh.nar.zst
+Compression: zstd
+FileHash: sha256:1n14ghyslsk0vvak7s4yh84rylkd63ddbdl9nchdnmfa4l2pdxfh
+FileSize: 153041
+NarHash: sha256:1ajvnawa1k2hc6pgsm40sv9lal34yiczaxndyqfpan0jmsfpp4dc
+NarSize: 560720
+References: 0vcfkfhyx8q7dqx7q5i46v7rbqyk2ldn-uvicorn-0.42.0 yprcwha8bf8cag7kzbsiyfa180vm595w-python3-3.11.16
+Deriver: lqn960c30fvffy60is83c1krac4va38b-uvicorn-0.42.0.drv
+Sig: Frysuni-nix-repo-1:YQKNX42cJ6by+04LbRAyrOHOPPzypy8bbHVsD5RhOJy1oiypvFt9Gjp82RWH66n2pbL47ENdmlV/GhwBC6n9AQ==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/80c50gsgpxymdhvs5c2vvnq4zfc44k2r-gnutar-1.35
+URL: https://cache.nixos.org/nar/0xnaf7xdb5zg2spvfmq9l3b86w8nlhlb899rvj8fjfm9yaswwm6z.nar.zst
+Compression: zstd
+FileHash: sha256:0qw0zms4kfa2231if0il1wwc59q8p95wxjqnhlc7c6m1r6ixnc4p
+FileSize: 741501
+NarHash: sha256:0xnaf7xdb5zg2spvfmq9l3b86w8nlhlb899rvj8fjfm9yaswwm6z
+NarSize: 2861168
+References: 80c50gsgpxymdhvs5c2vvnq4zfc44k2r-gnutar-1.35 j7nqmiia4h15b5gsqjdv091nsg9i1axp-acl-2.4.0 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 819rjwa8y8wlggml4v2mzfby0r3ciyn9-gnutar-1.35.drv
+Sig: cache.nixos.org-1:ZPrRxDpY+iQcnp4Opmho8O7vtSi426JWkAszobgPJss1p41NBB/nV9xpJrtZZsMkIQmzjgHsSoMb2TAXckZ8Bw==

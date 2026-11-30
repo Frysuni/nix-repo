@@ -1,0 +1,10 @@
+StorePath: /nix/store/98khjhvic12c7gsqhcc9jx9rpyb88clr-glew-1.10.0
+URL: https://cache.nixos.org/nar/0gnjcgriwhfa1lc1p7pv4wdnjmk6m80xi536rbqiisad9yvjyvcf.nar.zst
+Compression: zstd
+FileHash: sha256:1x4n1f7sba5fbh78k6z9cjhibp0fhrvkp0zsplhfanzgscwwc5ir
+FileSize: 585742
+NarHash: sha256:0gnjcgriwhfa1lc1p7pv4wdnjmk6m80xi536rbqiisad9yvjyvcf
+NarSize: 3892000
+References: 0pizli872p6agz2xcab0p87m153d15si-libxmu-1.3.1 98khjhvic12c7gsqhcc9jx9rpyb88clr-glew-1.10.0 cyhr3klhvaggc0bcqqb67b25ly33bgfg-libxi-1.8.4 ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7 j6crvk2m147s1wp0gs26iyqm26srchxz-libglvnd-1.7.0 nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 22fp07k1s346rybws0x29n1p6ayqr1v1-glew-1.10.0.drv
+Sig: cache.nixos.org-1:D5kBWJcuxbjJ9C9nYT9vyGsbRHvqPsMgV+Oq1Mz5tVS+WrcO2J7bmLiCNZE+xrzOFlt8nM+fDIdvoUQDtGMRDA==

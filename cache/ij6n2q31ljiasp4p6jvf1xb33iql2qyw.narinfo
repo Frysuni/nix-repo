@@ -1,0 +1,10 @@
+StorePath: /nix/store/ij6n2q31ljiasp4p6jvf1xb33iql2qyw-libadwaita-1.10.0
+URL: https://cache.nixos.org/nar/0j7d8ihrbkzv8fhgz3fg0ygj17f8y3iv0a140dmk2h09n3hywvc9.nar.zst
+Compression: zstd
+FileHash: sha256:1g7plmfpmzbhgz31mx9lgwm8mdr90ap4kjqggl4ya7dsj026qqgx
+FileSize: 905056
+NarHash: sha256:0j7d8ihrbkzv8fhgz3fg0ygj17f8y3iv0a140dmk2h09n3hywvc9
+NarSize: 3316400
+References: 5bgva9w514aypg82hrdvmnywas88arma-ministream-0.99.1 6pjjrqlhqii4j4cpnz67zpgf74dkd1jn-gtk4-4.24.0 6v9lkf7a07n9v3yva5mw6nhjzbv0d9k0-fribidi-1.0.18 dhagc9qa1h9yr6v370z0ypvz0qsqk23b-graphene-1.10.8 ij6n2q31ljiasp4p6jvf1xb33iql2qyw-libadwaita-1.10.0 qz6h0r7f1jwa8dv10jz6n7wjwk9s4v9k-pango-1.58.2 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0
+Deriver: 2ika7b4g2lk19vd5yslz22ryyr5vbfny-libadwaita-1.10.0.drv
+Sig: cache.nixos.org-1:2r+Jpk5aWKZURCBdQ+lwU2VJJTmdwozrPqZGM/1tjSiwyMIwXzvQgVwHSYEi0/FV/jcU4WDQ8XsGArkNOdtiCA==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/d70ciig1wfzvq0y3gy828l6ylrf0cyjp-libopus-1.6.1
+URL: https://cache.nixos.org/nar/029zvkrdyvd3abni0wbgl99vsc4pw9835jpji7q6qcw0z3wk20mi.nar.zst
+Compression: zstd
+FileHash: sha256:1nq8iyl4yms4qm0mf444ch6fz9yirk6agw1w7pv5aa2sld871zw5
+FileSize: 291824
+NarHash: sha256:029zvkrdyvd3abni0wbgl99vsc4pw9835jpji7q6qcw0z3wk20mi
+NarSize: 513192
+References: r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: kb251b9z2dp324zv2lz8wfi1n9l3p4sw-libopus-1.6.1.drv
+Sig: cache.nixos.org-1:DmP8JuY6uftDCghvXM8lzdq++kGyA5r9MPtwhTPMeUdNEJeT7rr9TCJm/FFa9Oj9lBS5N/VwtWCONZFy3y+3Bg==

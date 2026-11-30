@@ -1,0 +1,10 @@
+StorePath: /nix/store/iv0yvsywa1v35xzdkqz9wdzhg7vshpdd-fontconfig-2.18.2-lib
+URL: https://cache.nixos.org/nar/1qp2qi87yydwd71mv0zfq37z24v05zvpm57n2yqki0vxxxr6q376.nar.zst
+Compression: zstd
+FileHash: sha256:02ac1b8r45irms0cxrf59vihsy1nkwng156v8aa8yflv0nrrvd54
+FileSize: 202422
+NarHash: sha256:1qp2qi87yydwd71mv0zfq37z24v05zvpm57n2yqki0vxxxr6q376
+NarSize: 582360
+References: 2gkqj0v0msfcagwf5ix199rf1lnwf2a1-expat-2.8.3 dczkv6755chri9gsvacxvqpz9nn2dwld-freetype-2.14.3 iv0yvsywa1v35xzdkqz9wdzhg7vshpdd-fontconfig-2.18.2-lib n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84 qdbcjg7j3rxr1bvh1qhldk5aqjz7vlx6-fontconfig-2.18.2 zqhby0xidpi0xsafsbl4l7dc72imqqq6-dejavu-fonts-minimal-2.37
+Deriver: 4ywkkkd7sk7smficb78zcfj8j9rp2j26-fontconfig-2.18.2.drv
+Sig: cache.nixos.org-1:k+QSKE3D7WWXLj3NbL6mkiEtDOdYLua9oNTd5bhVqgNEUqEnlf3KNgpc12OjP9NwKmQ+qF4NS9C/3U9TJDBPDg==

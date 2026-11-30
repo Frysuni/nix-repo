@@ -1,0 +1,10 @@
+StorePath: /nix/store/8c5lw9fmbdl774v6242qmkcis10jdkl6-libogg-1.3.6
+URL: https://cache.nixos.org/nar/17jvqd4kwyflwgshh2zy3y5yy263mfhbiwns6vpr78sl0b7inkip.nar.zst
+Compression: zstd
+FileHash: sha256:1pdg2qnw0s61hqcp1rkzdl5phxs6wz9hqzkdykclvgi8hnq36xjs
+FileSize: 22988
+NarHash: sha256:17jvqd4kwyflwgshh2zy3y5yy263mfhbiwns6vpr78sl0b7inkip
+NarSize: 48216
+References: r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: pm27v0nj21ra9anwai3a33kcc4dxcari-libogg-1.3.6.drv
+Sig: cache.nixos.org-1:IH7M8S//jTKnHqplkq9HjwRWkAJUZtD9BCHGOidNxrDCWdG5cqteunwa5QS+fMPhjm01qro0/PIDmh4SzRdPAA==

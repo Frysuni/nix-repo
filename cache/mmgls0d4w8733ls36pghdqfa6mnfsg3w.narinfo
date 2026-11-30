@@ -1,0 +1,10 @@
+StorePath: /nix/store/mmgls0d4w8733ls36pghdqfa6mnfsg3w-util-linux-minimal-2.42.4-bin
+URL: https://cache.nixos.org/nar/0610pljl8ymrvi568pyarzxrw58v5hvbl2fmdhwckpl41id1zrp6.nar.zst
+Compression: zstd
+FileHash: sha256:091r42ac24inz7rnpnx3y4zh6isywhfqgnkmrrnn0hxpaawl5d8z
+FileSize: 1910203
+NarHash: sha256:0610pljl8ymrvi568pyarzxrw58v5hvbl2fmdhwckpl41id1zrp6
+NarSize: 9377504
+References: 459kh2fvd4n7ayy4jbmsafq64pm4yyhj-util-linux-minimal-2.42.4-lib bsrf6vrcvp6vnfg99ksq07bd355mx8v5-util-linux-minimal-2.42.4-login kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 mkxif1sr97103nfqlcpb89dvq9vh25k6-util-linux-minimal-2.42.4-mount mmgls0d4w8733ls36pghdqfa6mnfsg3w-util-linux-minimal-2.42.4-bin r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 wlwfib24sapw01gny10balapq1pakz10-libcap-ng-0.9.6 zm2cpgy1cz7y80ryhxym05wwzgqxz4zx-util-linux-minimal-2.42.4-swap
+Deriver: bvyx1dgrmcprg2r0nry95gd2k6gx961q-util-linux-minimal-2.42.4.drv
+Sig: cache.nixos.org-1:eyPAtDQZOMePoD+B13HhHaHDIaWGosck4zgrg2Uu8Oaze1IagaAgdz0Nlyt9QRiDPDUOwMmOeK5HfiX0S/ivBg==

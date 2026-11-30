@@ -1,0 +1,10 @@
+StorePath: /nix/store/wb232z007b8qynidq89lli8lb2c4q0r4-libffi-3.8.0
+URL: https://cache.nixos.org/nar/09nnrbk6a6y3cpal07jn8zqa1877cyrrl7idcl928c6ggxg2s4vy.nar.zst
+Compression: zstd
+FileHash: sha256:0i752763myvpgqavyhkyv7v2fhw6mv92qqglj1hvvc53nlgb4fbi
+FileSize: 37277
+NarHash: sha256:09nnrbk6a6y3cpal07jn8zqa1877cyrrl7idcl928c6ggxg2s4vy
+NarSize: 95792
+References: n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84 wb232z007b8qynidq89lli8lb2c4q0r4-libffi-3.8.0
+Deriver: byqalqsy0m9sn8ww73pknzvs36vw72n0-libffi-3.8.0.drv
+Sig: cache.nixos.org-1:rCoD7Meza5gXCKa+B7JsFg6/zpELdRZ6o/KyTKvBvc7IZ9nxXrr1k/5fpmUeVSnZboqEg/tjmFxka69ulu/RAw==

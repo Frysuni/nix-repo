@@ -1,0 +1,10 @@
+StorePath: /nix/store/rarvfpm927fcbd6b9p0crg09w9r3ywb3-libglvnd-1.7.0
+URL: https://cache.nixos.org/nar/0dli3pnr44a3hqaw27msd8b1nj10rq0m427p0z2a1rbpdn4f580n.nar.zst
+Compression: zstd
+FileHash: sha256:1qqmqqs0xyl6fhf0qakvnzk534hf4pxp18d63q47kxmr6diwkk4c
+FileSize: 480161
+NarHash: sha256:0dli3pnr44a3hqaw27msd8b1nj10rq0m427p0z2a1rbpdn4f580n
+NarSize: 2620480
+References: 3vlnkr6z7hh86rrn087df45s4cfjxy65-libx11-1.8.13 m51xyp95w4gnhcbncz6xi0x5519m293i-libxext-1.3.7 n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84 rarvfpm927fcbd6b9p0crg09w9r3ywb3-libglvnd-1.7.0
+Deriver: qx1z97fnpj7rxjz8cx82zr162z0753bq-libglvnd-1.7.0.drv
+Sig: cache.nixos.org-1:evJW5XtnFPUo1F3Rcc5YtQtXymTSYNYIhDQBvfqdrJlw0C4OAATGP4XUCdze6TdlQKO/X0vFTNU4pddjz1/lBg==

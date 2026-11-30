@@ -1,0 +1,10 @@
+StorePath: /nix/store/67v01g28viia1dl0i48zpdxj3732wn4a-libheif-1.23.7-lib
+URL: https://cache.nixos.org/nar/0gb8ax6j9f6z7qpm0flixbkm3ccfxqv2dp40nh29aqlnyznmahv6.nar.zst
+Compression: zstd
+FileHash: sha256:0sqmycjmsylm1rlvk865h4p8b4mywp0xrkw1mrd2fsyswhingysc
+FileSize: 1185143
+NarHash: sha256:0gb8ax6j9f6z7qpm0flixbkm3ccfxqv2dp40nh29aqlnyznmahv6
+NarSize: 3228048
+References: 67v01g28viia1dl0i48zpdxj3732wn4a-libheif-1.23.7-lib b0gpq7815bq5bssdv0fkk8kpxrnjhcbm-libwebp-1.6.0 bgrrk1crwbmc7phgzkipmrzc9x257i88-gdk-pixbuf-2.44.8 m5559wb4wia7rdaws9jp8r14w7jbp59v-x265-4.2 myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0 vcnh80mmsp10ybh4azw4vrxlczb0jyds-libaom-3.15.2 yvrza8c4fczvj5m8ihc36zr4x48p06g3-libde265-1.1.3
+Deriver: sck0h47jdnfqcqnwvg1hgrqkyg0fs73q-libheif-1.23.7.drv
+Sig: cache.nixos.org-1:xMrMmwbPcT6dlaS5Ypp3+DrSZJ8P0VKYnZO6LnmwYmzMEk1Xczq9sZwDhHvQnAp95pzafYRWywF0fpbP50IGAw==

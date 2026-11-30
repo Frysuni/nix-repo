@@ -1,0 +1,9 @@
+StorePath: /nix/store/h6q94p1jw42irzqybm1049fmxakh8701-mailcap-2.1.54
+URL: https://cache.nixos.org/nar/1xbjd7qddfb3r809w1dyp7bhbpa8xvll9n295q1x38fa05v68spz.nar.zst
+Compression: zstd
+FileHash: sha256:1v38kwnl0l228vsgmvvv3z8i19pvvl00a4bgkbs7jlki54jmzsr6
+FileSize: 32571
+NarHash: sha256:1xbjd7qddfb3r809w1dyp7bhbpa8xvll9n295q1x38fa05v68spz
+NarSize: 119360
+Deriver: qiiqfp0bcj0hvq7inaf512akpi3hviyg-mailcap-2.1.54.drv
+Sig: cache.nixos.org-1:cKPUpThiR4mDdR3f0MkWyygVyKsgMJlmMtdb+mwmEZI2yhEtknIfOkl5Lx73kyUW1RSm1IfeA5nRlnOyFZD9DQ==

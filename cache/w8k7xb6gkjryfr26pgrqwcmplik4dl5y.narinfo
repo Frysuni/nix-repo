@@ -1,0 +1,9 @@
+StorePath: /nix/store/w8k7xb6gkjryfr26pgrqwcmplik4dl5y-networkmanager-1.58.1-man
+URL: https://cache.nixos.org/nar/025qk1cd5kjw0lhyabbfwjrzd1v6hjvzzrip0d2xkybamsgada55.nar.zst
+Compression: zstd
+FileHash: sha256:0mns3a30zzh0c3kwdxjwh079irjbyzca5glhw3vnvz0kvwdq7xpl
+FileSize: 167038
+NarHash: sha256:025qk1cd5kjw0lhyabbfwjrzd1v6hjvzzrip0d2xkybamsgada55
+NarSize: 244424
+Deriver: 6ffjxjcgxg7f9aqzhw9n1xgw013nxpr6-networkmanager-1.58.1.drv
+Sig: cache.nixos.org-1:vWC8wBhBbaK5MgFtnunwGPbm909hCIGjikfrDPv1SLrZVsAH6K8HP4QvVt5Mwl8CrAmysqVTqODM5fLB2LRACw==

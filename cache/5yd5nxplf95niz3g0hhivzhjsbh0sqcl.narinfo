@@ -1,0 +1,9 @@
+StorePath: /nix/store/5yd5nxplf95niz3g0hhivzhjsbh0sqcl-dbus-1.16.2-man
+URL: https://cache.nixos.org/nar/0hwyzq49rj6kzmrvn4p98zbzz39yrrxsqpi479x3lf1jkqnlma9d.nar.zst
+Compression: zstd
+FileHash: sha256:0yvy0ff7pxf3gznp4brvd2i4v2hp2sq29j21qwfc6bkcd6ycr9vn
+FileSize: 33159
+NarHash: sha256:0hwyzq49rj6kzmrvn4p98zbzz39yrrxsqpi479x3lf1jkqnlma9d
+NarSize: 35144
+Deriver: gljp9lixgv9qzl56rqv001d41xk6qcd2-dbus-1.16.2.drv
+Sig: cache.nixos.org-1:EC9wAw+i9AIuYSrR17CK8pxH2bKOFgK45JApim2D872Ir2HzqMDiFwnVhdLCczMqk1ilzj59NRQkR3LSqWCxDQ==

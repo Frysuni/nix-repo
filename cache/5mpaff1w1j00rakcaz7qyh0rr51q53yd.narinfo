@@ -1,0 +1,10 @@
+StorePath: /nix/store/5mpaff1w1j00rakcaz7qyh0rr51q53yd-rdma-core-65.0
+URL: https://cache.nixos.org/nar/0fl741655nkrspdwhjja8c3vsi0v07778adxs91xfs3b4x9wpfpx.nar.zst
+Compression: zstd
+FileHash: sha256:0yjy8j6q6wk9xbr73ags96kfq5gx8g1xb1rxbv5c6nf1sf8c8yik
+FileSize: 1358816
+NarHash: sha256:0fl741655nkrspdwhjja8c3vsi0v07778adxs91xfs3b4x9wpfpx
+NarSize: 4516248
+References: 5j2w6s0j5jnjdb07qcgka29lblnrszrf-systemd-minimal-libs-262 5mpaff1w1j00rakcaz7qyh0rr51q53yd-rdma-core-65.0 cnnfsnxc45a4p3h92xlmxy2gcm9c09l8-libnl-3.12.0 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 8d9qfym4wqfzx95gl6jbdb7w28jydg8i-rdma-core-65.0.drv
+Sig: cache.nixos.org-1:rNAt+OJtsm80lG8nUCWdAjFp2cOvkdOt5GlLhgHpHWdi4IORs9djPTTUM+sKECVe5h38aXCmY6OouSJqys5ZDw==

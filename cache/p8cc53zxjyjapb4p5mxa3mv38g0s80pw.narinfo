@@ -1,0 +1,10 @@
+StorePath: /nix/store/p8cc53zxjyjapb4p5mxa3mv38g0s80pw-fluidsynth-2.5.6
+URL: https://cache.nixos.org/nar/0n51hlr2dk6lm3ps312ilci485kqq2k9jy68yzhk7by7fm05gg5z.nar.zst
+Compression: zstd
+FileHash: sha256:1rcwyfz0904g4bq8sfg0mpqcl7s712gan3pq2bzd0xa8dpca3lpm
+FileSize: 366390
+NarHash: sha256:0n51hlr2dk6lm3ps312ilci485kqq2k9jy68yzhk7by7fm05gg5z
+NarSize: 833824
+References: 4anfh4wyg0bckkj4h29lda6n5v7kq6hh-alsa-lib-1.2.16.1 kvm3ixhh24wzgws7fk50vb4zqh5hzcqp-libjack2-1.9.22 myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib p8cc53zxjyjapb4p5mxa3mv38g0s80pw-fluidsynth-2.5.6 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 r645g67lgfmnzxkx46dllaw526r4a72v-libpulseaudio-17.0 sqrv5n1sfwp1amsy9mg0swd82kv16ryq-libsndfile-1.2.2
+Deriver: hgaarcirm82kw0b323hp2xzayvqxk5n0-fluidsynth-2.5.6.drv
+Sig: cache.nixos.org-1:+UUGAXbNf4tdUNexidn79/hxS5dRpSnaJwsgsky21X/fqbXzq0tnqYNfs2FChbJu8a2OkxKmvU+4C6eAg4mMBw==

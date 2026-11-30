@@ -1,0 +1,10 @@
+StorePath: /nix/store/0z0hxkm1wsw7990q9i8376i4qa0l94lk-filelock-3.25.2
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/16qcf2q3qyaxn8b74c3yisaabw7d0cjxwrzv002is7mbjvvdhza3.nar.zst
+Compression: zstd
+FileHash: sha256:16qcf2q3qyaxn8b74c3yisaabw7d0cjxwrzv002is7mbjvvdhza3
+FileSize: 51847
+NarHash: sha256:0f6f68w9pr28a1szwivzlv5icg07lczkimxfngcfh0hsjn6q9grj
+NarSize: 191512
+References: 0z0hxkm1wsw7990q9i8376i4qa0l94lk-filelock-3.25.2
+Deriver: c7yamqkv8744pl3h8k4ppvnbmkqk3hys-filelock-3.25.2.drv
+Sig: Frysuni-nix-repo-1:9rSeCJl4XJH5SbC5M03bkdvhT7fm8p/nXl/iw/RG3ckKy86139CArptSfEvfaoN9Q20n+2/gbJKNL/mzYkKxDg==

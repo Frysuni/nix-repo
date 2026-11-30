@@ -1,0 +1,10 @@
+StorePath: /nix/store/w36wvn85cba0a3iq4j6wvx6pd566ra24-perl5.42.3-HTTP-Message-7.02
+URL: https://cache.nixos.org/nar/0rwccrbbw793d8smxbwj5p1kvvxgyzhmw9sicwrqxigxrbnmvjg2.nar.zst
+Compression: zstd
+FileHash: sha256:1vj2grrbxarzwc2iswiwbld95g75bn87aiy0phvnr3h35v4my21g
+FileSize: 42960
+NarHash: sha256:0rwccrbbw793d8smxbwj5p1kvvxgyzhmw9sicwrqxigxrbnmvjg2
+NarSize: 145864
+References: 7cqh7msdgiicsi9ci9ixwsv0q418wd3v-perl5.42.3-LWP-MediaTypes-6.04 81j2drxfncs50d3h83xxq1a9k113rxcx-perl5.42.3-Compress-Raw-Zlib-2.222 dk23kv1h58r3ls64j9ril1kd1nahj54r-perl5.42.3-URI-5.36 gqxyzfy67v1s7yl7xb9gi7a0sqk40qy4-perl5.42.3-HTTP-Date-6.08 ppyrcwzvsvvp281b563d3xrh2i23qrcz-perl5.42.3-Compress-Raw-Bzip2-2.218 qllbgmyl1g66cm4jim588nrdhasri0r7-perl5.42.3-Clone-0.46 w36wvn85cba0a3iq4j6wvx6pd566ra24-perl5.42.3-HTTP-Message-7.02 xjc0lll58x60kjv144r4wsqdqs9kxpbf-perl5.42.3-Encode-Locale-1.05 xp0qrpwv2s633q2shwism4a4rv7dyv68-perl5.42.3-IO-HTML-1.004 z1zddxd889q91bfkn0al6krqdqidj06f-perl5.42.3-IO-Compress-2.221
+Deriver: wvm2rb2g74pxpz1h4jmgrcr1fkckr3rq-perl5.42.3-HTTP-Message-7.02.drv
+Sig: cache.nixos.org-1:JHM4hEFDItfsALWICcqlMYdZTk7WaPTSHhqZGg1ok72Q3GFixViwxImVDY3cHzuu3oOdG63lfovyL8lKayAIAQ==

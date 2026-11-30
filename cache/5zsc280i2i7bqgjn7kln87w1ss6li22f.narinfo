@@ -1,0 +1,10 @@
+StorePath: /nix/store/5zsc280i2i7bqgjn7kln87w1ss6li22f-findutils-4.11.0
+URL: https://cache.nixos.org/nar/0pwsj9vgh5hjb95ymfb7mnq3nklnjpwmi1qznkq7v14f42k6wbal.nar.zst
+Compression: zstd
+FileHash: sha256:096vjdk9dkv6lynb9wlwfha1x0fvsx9c2szg70zs3zyqxmi5imym
+FileSize: 472978
+NarHash: sha256:0pwsj9vgh5hjb95ymfb7mnq3nklnjpwmi1qznkq7v14f42k6wbal
+NarSize: 1930064
+References: 5zsc280i2i7bqgjn7kln87w1ss6li22f-findutils-4.11.0 a50ml7za6h61m4mv4cdbvkl33c6sx5yn-coreutils-9.12 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: zpilsxlbhj1lkljylifmhch5l61hlkhp-findutils-4.11.0.drv
+Sig: cache.nixos.org-1:n7awRmvd+RNfdgjfcok9qF37ogj6IgN3RetXEdTkQN1sNBc5oJuju8rChbDFuNQmWLhWiBlLd9Ab6L1YfjxYCw==

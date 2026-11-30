@@ -1,0 +1,10 @@
+StorePath: /nix/store/4rc46c0mslhd0rs0pg4jzv5wsvbkfnbd-openapv-1.1.2.0
+URL: https://cache.nixos.org/nar/152awsndpql6pzjp6xv4n8vyqq96y6qrdrydxif91rn8j4jvjv6w.nar.zst
+Compression: zstd
+FileHash: sha256:1qi4390sx1phfa8b6srdig0lvdd4qjv2yhyb1f48r55nzh1m4wk0
+FileSize: 170265
+NarHash: sha256:152awsndpql6pzjp6xv4n8vyqq96y6qrdrydxif91rn8j4jvjv6w
+NarSize: 866624
+References: 4rc46c0mslhd0rs0pg4jzv5wsvbkfnbd-openapv-1.1.2.0 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: mca1ykp5birhz2mzs5q1mlrcb66r4nn1-openapv-1.1.2.0.drv
+Sig: cache.nixos.org-1:nIOICVU7sMgo0thOTFKF3NCveRzz6POS49GzPnvdK+++hBi6UHIrk2dXnwk49oDwEyfmSHJ+PmYnN138DWH3AQ==

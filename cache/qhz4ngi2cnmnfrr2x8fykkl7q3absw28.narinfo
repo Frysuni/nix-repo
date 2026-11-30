@@ -1,0 +1,10 @@
+StorePath: /nix/store/qhz4ngi2cnmnfrr2x8fykkl7q3absw28-gst-libav-1.28.8
+URL: https://cache.nixos.org/nar/0c6f5mh02xhhishmssyfnjq4cykzjs5qi742kdvc71yah6h2bbc3.nar.zst
+Compression: zstd
+FileHash: sha256:1cpgby13zn00xjhmxhvzarvv59dgpz6xn2nhx7didfdc2vmqq6p6
+FileSize: 134423
+NarHash: sha256:0c6f5mh02xhhishmssyfnjq4cykzjs5qi742kdvc71yah6h2bbc3
+NarSize: 328368
+References: 08a9clp2nbr02icjj50v81d7f5v5aam3-gst-plugins-base-1.28.8 c0p36bscf8c22s8g122kkhdffn6z6ryf-gstreamer-1.28.8 ljgm77kn0w7p2zlclsda9k3l6xmrx1r9-ffmpeg-headless-9.0.2-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0
+Deriver: mginwzv4xl1z27k4465875dsqfmhiiln-gst-libav-1.28.8.drv
+Sig: cache.nixos.org-1:1pgWVM6Jjluf2vdiOOoqz/OsLKopnBVCzUi5vTprBJShZpVNJ4h94O90MQYNyhuepPZSF/g2n+rjDJcy03BxBQ==

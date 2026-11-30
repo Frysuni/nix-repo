@@ -1,0 +1,10 @@
+StorePath: /nix/store/w1ygx01imlfqdyggsnlgby7nw2jwz154-liberica-jre8-full-8u514-5
+URL: https://github.com/Frysuni/nix-repo/releases/download/onlinefix-linux-launcher-2.7.1-52413b92fe4f37d5e283/1pccsar26vx4dm235mfkrl65sw3kql4nmdzds0qsickqalbj5hwz.nar.zst
+Compression: zstd
+FileHash: sha256:1pccsar26vx4dm235mfkrl65sw3kql4nmdzds0qsickqalbj5hwz
+FileSize: 91912131
+NarHash: sha256:1h0rjg6h29fhxns3gs40911zfa53wnzvzz944c0s2mbvwml0qwyg
+NarSize: 274136552
+References: 2nxx4nyf7i5a9gbcq7wm6qy9bhx5c6by-libxtst-1.2.6 4anfh4wyg0bckkj4h29lda6n5v7kq6hh-alsa-lib-1.2.16.1 92ymwd3gpjn4gf4gs9rhddmy3wi4zsb4-freetype-2.14.3 bgrrk1crwbmc7phgzkipmrzc9x257i88-gdk-pixbuf-2.44.8 cyhr3klhvaggc0bcqqb67b25ly33bgfg-libxi-1.8.4 hnc70ljl3bkjd21979s3r5pqwn8kar3q-libxxf86vm-1.1.7 ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7 j6crvk2m147s1wp0gs26iyqm26srchxz-libglvnd-1.7.0 lymi4f7x5f54mwc8hhj5cpg0n8z82jaz-gtk+3-3.24.52 nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14 qk6cz4ba571znqrsyhma192y8h50yi05-gcc-16.2.0-libgcc qz6h0r7f1jwa8dv10jz6n7wjwk9s4v9k-pango-1.58.2 r020s04y8608q03ayybg2kssia1jc9z2-cairo-1.18.6 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rbppbs3qnv7as8wnz7mn5h4wx0wjq4yn-fontconfig-2.18.3-lib rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0 rqq907s6kn0d7b2n737c5v6qqgbp5p8x-libxrender-0.9.13 w1ygx01imlfqdyggsnlgby7nw2jwz154-liberica-jre8-full-8u514-5 wjwvwflfn09jks2gq6w470cf4qn6cbx1-at-spi2-core-2.62.0
+Deriver: 3a31116hz9hj4zl0njc4qkmzzwrgysqa-liberica-jre8-full-8u514-5.drv
+Sig: Frysuni-nix-repo-1:ahle5sOFi4WICsqBYmLHjYvagAGt+i9QY9T+CS1bEXpz4MHSO8h0fQA5Ub5wXySGd3sryW1OtW5lC9JF4T2WCg==

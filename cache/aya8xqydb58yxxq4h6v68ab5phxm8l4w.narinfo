@@ -1,0 +1,10 @@
+StorePath: /nix/store/aya8xqydb58yxxq4h6v68ab5phxm8l4w-overrides-7.7.0
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/1dyix0ffy6k7ii7sbf3mrqghfh1mkc58d98bl7jqdyk17sr3rgqf.nar.zst
+Compression: zstd
+FileHash: sha256:1dyix0ffy6k7ii7sbf3mrqghfh1mkc58d98bl7jqdyk17sr3rgqf
+FileSize: 36184
+NarHash: sha256:0nvxib47dv1s253k00y73za7xqfl4pdb2ccj7rc0dddcq9qkbdmw
+NarSize: 112936
+References: aya8xqydb58yxxq4h6v68ab5phxm8l4w-overrides-7.7.0
+Deriver: pzg54vqaspi0g8z0lkwahd18r8c6c6lm-overrides-7.7.0.drv
+Sig: Frysuni-nix-repo-1:IEzybtxyABcX+W+AB/p7P8vXhNCIX/f1rcCdRZg42D/z/gsjvH+Y4m92X131qa8j+CeW04VUf7pT+Xj+Y0WUDQ==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/w1yw5az5ah4j4csh053pdhq8iyzfs53y-libass-0.17.5
+URL: https://cache.nixos.org/nar/12rbj5qc305ghpx3lrlnmgdwsqkaiis2g8qcqz22flk8jazl78gc.nar.zst
+Compression: zstd
+FileHash: sha256:169s9378x3g1rs84fi8924qpi353jspvqaq7rnkly6sscjgqnhri
+FileSize: 131786
+NarHash: sha256:12rbj5qc305ghpx3lrlnmgdwsqkaiis2g8qcqz22flk8jazl78gc
+NarSize: 267808
+References: 6v9lkf7a07n9v3yva5mw6nhjzbv0d9k0-fribidi-1.0.18 92ymwd3gpjn4gf4gs9rhddmy3wi4zsb4-freetype-2.14.3 930sd5x7lp8xnwvzk2fpzg5ffwbjgbcz-bzip2-1.0.8 d7pn11xv3qyfdfx33fgwvcqlnxhlnhpj-libpng-apng-1.6.59 kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 l4cxxsx2zpmwm275wck1pmcl4g98dsy2-harfbuzz-14.5.1 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rbppbs3qnv7as8wnz7mn5h4wx0wjq4yn-fontconfig-2.18.3-lib sx0fyd6228r3m84d5bccs6d5kz81lh9n-brotli-1.2.1-lib w1yw5az5ah4j4csh053pdhq8iyzfs53y-libass-0.17.5
+Deriver: k1hlx51lh0pgma2dxk7kxjwvdyi8xfp1-libass-0.17.5.drv
+Sig: cache.nixos.org-1:K3dFVh9er/Lx7e3oK8TsDZSbaalKok1JpPnpZUmgk+aCE9axf+QXHq5gKdRSuKdsZ747Fo7cthQ6Ut4VhhKCAQ==

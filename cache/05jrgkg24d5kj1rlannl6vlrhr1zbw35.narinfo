@@ -1,0 +1,10 @@
+StorePath: /nix/store/05jrgkg24d5kj1rlannl6vlrhr1zbw35-libxscrnsaver-1.2.5
+URL: https://cache.nixos.org/nar/10v76a7f4ayxizk9jyd41qcx7vqd5526v102bwl834qypqnzf1fn.nar.zst
+Compression: zstd
+FileHash: sha256:0zgw9cr3qmamjxgpmcxpnf9g96iirs3sdmfa7sg6ccw796g6xnsz
+FileSize: 14129
+NarHash: sha256:10v76a7f4ayxizk9jyd41qcx7vqd5526v102bwl834qypqnzf1fn
+NarSize: 33656
+References: 05jrgkg24d5kj1rlannl6vlrhr1zbw35-libxscrnsaver-1.2.5 ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7 nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 vmk9saz7p9k5g94k6387qyfy4w1gl45c-xorgproto-2025.1
+Deriver: sn0ayxjfwf45cdmdrjc2709kr70mbx4r-libxscrnsaver-1.2.5.drv
+Sig: cache.nixos.org-1:oOuieTxuz+18HlDySmV38aSJAbs1xPP/A1nXXY21AlhfHotNEDhfrMXXSbGoRdRGiQSsE+xFs2xieOyC2EXnCw==

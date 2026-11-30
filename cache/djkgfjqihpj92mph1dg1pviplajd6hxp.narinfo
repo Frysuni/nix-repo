@@ -1,0 +1,10 @@
+StorePath: /nix/store/djkgfjqihpj92mph1dg1pviplajd6hxp-duktape-2.7.0
+URL: https://cache.nixos.org/nar/05kgip0cfiz78wdp13h8pi7f12gl62pikfh9m6cbijlcdz1p1v89.nar.zst
+Compression: zstd
+FileHash: sha256:0ajj5gy97h250j9gg1p09dx297gpfnvy5m3s9m2hvi5hrvz8hibi
+FileSize: 355061
+NarHash: sha256:05kgip0cfiz78wdp13h8pi7f12gl62pikfh9m6cbijlcdz1p1v89
+NarSize: 1280144
+References: djkgfjqihpj92mph1dg1pviplajd6hxp-duktape-2.7.0 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: pmdxlbb8py8gldjcccj1d5m6hnlbmmd1-duktape-2.7.0.drv
+Sig: cache.nixos.org-1:9Phh3NHth0wC7D9cPlmbGttnXRR8lxE/o0UKyowXt71CpzDHoP5LqbI4lCYZOBChYpfuOlYNIuasbXr70IeVDw==

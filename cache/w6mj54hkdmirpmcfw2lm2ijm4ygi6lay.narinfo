@@ -1,0 +1,10 @@
+StorePath: /nix/store/w6mj54hkdmirpmcfw2lm2ijm4ygi6lay-serena-agent-2.1.1.dev0
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/0q586cyqg3cqbab52yg3ds0ri7d651ll8g4jg8nm5im7z5rkfdsk.nar.zst
+Compression: zstd
+FileHash: sha256:0q586cyqg3cqbab52yg3ds0ri7d651ll8g4jg8nm5im7z5rkfdsk
+FileSize: 2089874
+NarHash: sha256:1m0lqasw658h8dzqywi712aq4d5al0czp2qs3jynryh3inj8r20l
+NarSize: 8301624
+References: w6mj54hkdmirpmcfw2lm2ijm4ygi6lay-serena-agent-2.1.1.dev0 yprcwha8bf8cag7kzbsiyfa180vm595w-python3-3.11.16
+Deriver: si5ra4dwq8p6r5pgaaj2wlw7z8pp3szg-serena-agent-2.1.1.dev0.drv
+Sig: Frysuni-nix-repo-1:LE+23xo2Loi+6Eeaq2rtMM/2z83PKej6grcuMkrYYd2+6Sxbvd8I7lFrXIWJXzIdBczEQtj5O+rLBGO2lqMQDA==

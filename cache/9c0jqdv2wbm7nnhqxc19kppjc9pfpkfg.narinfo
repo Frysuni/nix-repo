@@ -1,0 +1,10 @@
+StorePath: /nix/store/9c0jqdv2wbm7nnhqxc19kppjc9pfpkfg-zxing-cpp-3.1.1
+URL: https://cache.nixos.org/nar/1wx76ah4nhjbhsm13k9s99wkxcnrpcnvdy946xgmjwkhb5r4f311.nar.zst
+Compression: zstd
+FileHash: sha256:0736n293bwbqvr3x3b6xkh74532w25f0kz35qj51l4ws7p0n74xw
+FileSize: 1015534
+NarHash: sha256:1wx76ah4nhjbhsm13k9s99wkxcnrpcnvdy946xgmjwkhb5r4f311
+NarSize: 1993080
+References: 6h04ppiw35za2jag1972hb9pnwj3yf7v-zint-2.16.0-lib 9c0jqdv2wbm7nnhqxc19kppjc9pfpkfg-zxing-cpp-3.1.1 d7pn11xv3qyfdfx33fgwvcqlnxhlnhpj-libpng-apng-1.6.59 kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 1vq55j6kczkw9ki061icgl1vczzmhbc8-zxing-cpp-3.1.1.drv
+Sig: cache.nixos.org-1:NxCkLTUHejdkDlIaqPIRyMxvKMLhe40s3pH3PQ41M51FjKgeD74SVDLfnJ5NDdZDiE2nwiuFm1buiQ3K9J+5Dw==

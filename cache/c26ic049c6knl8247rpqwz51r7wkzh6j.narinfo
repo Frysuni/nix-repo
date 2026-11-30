@@ -1,0 +1,10 @@
+StorePath: /nix/store/c26ic049c6knl8247rpqwz51r7wkzh6j-roc-toolkit-0.4.0
+URL: https://cache.nixos.org/nar/1s3m0fi3ykwm9qiv2iq4822v5z1yk04mxzs8yhs5r4j08vcw6fn7.nar.zst
+Compression: zstd
+FileHash: sha256:19fam4lwfq6dj1xgpikgqmiypd166djv3spdsyl6zfqwf38n3fi1
+FileSize: 2066170
+NarHash: sha256:1s3m0fi3ykwm9qiv2iq4822v5z1yk04mxzs8yhs5r4j08vcw6fn7
+NarSize: 8443816
+References: 3g8gp28230alvgxxn47w38y1lbhj7bx2-sox-14.4.2-unstable-2021-05-09-lib 3h4ifcg10i9j0kj5c0cmas23v15pc7cl-openssl-3.5.9 dyvl2ip4lhcdbavvb79fflj2vnxcbr80-libuv-1.53.0 h39qml87bd24gdsvnmgspcf1awi5c57p-libunwind-1.8.3 k2r0paqyw97frkqkcrafzw3w2hjxpriz-speexdsp-1.2.1 myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 r645g67lgfmnzxkx46dllaw526r4a72v-libpulseaudio-17.0 sqrv5n1sfwp1amsy9mg0swd82kv16ryq-libsndfile-1.2.2 yz24hfhirjp4mpm8mkain25h9cdr52pr-openfec-1.4.2.12
+Deriver: b6i2vasixq87nj6a906fz4yy19j11fi4-roc-toolkit-0.4.0.drv
+Sig: cache.nixos.org-1:fNYyDfy7eVQYV8KA1AoVB+eHmG2QFbdwIE6BUumm9kS6sYp+eD3lBDl+Uv+WATTssxZa0DNWaEcNyBiIWb/hCw==

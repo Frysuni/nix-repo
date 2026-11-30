@@ -1,0 +1,10 @@
+StorePath: /nix/store/08a9clp2nbr02icjj50v81d7f5v5aam3-gst-plugins-base-1.28.8
+URL: https://cache.nixos.org/nar/0spwp77p50z9b9wn1q28r2r3faiynbrpfibnfgy2r8376gs8gxja.nar.zst
+Compression: zstd
+FileHash: sha256:0170xik7gzjmc1dnaa7pbks74vl0zyxz8adzr206xs04870yxciw
+FileSize: 3229413
+NarHash: sha256:0spwp77p50z9b9wn1q28r2r3faiynbrpfibnfgy2r8376gs8gxja
+NarSize: 9405736
+References: 08a9clp2nbr02icjj50v81d7f5v5aam3-gst-plugins-base-1.28.8 254b1mxrkhfykqrrw4fhzf4ks9scgm1q-libjpeg-turbo-3.2.0 4anfh4wyg0bckkj4h29lda6n5v7kq6hh-alsa-lib-1.2.16.1 8c5lw9fmbdl774v6242qmkcis10jdkl6-libogg-1.3.6 c0p36bscf8c22s8g122kkhdffn6z6ryf-gstreamer-1.28.8 cyhr3klhvaggc0bcqqb67b25ly33bgfg-libxi-1.8.4 d70ciig1wfzvq0y3gy828l6ylrf0cyjp-libopus-1.6.1 d7pn11xv3qyfdfx33fgwvcqlnxhlnhpj-libpng-apng-1.6.59 dhagc9qa1h9yr6v370z0ypvz0qsqk23b-graphene-1.10.8 fwl3lwrldy9m3cdsych8jsm86njpvd31-libvorbis-1.3.7 gdqmbpbjwb6ff8bcllblc4pv69v0qafs-iso-codes-4.20.1 hnprfn6a77gb9lk42h0ib1dhqd944rvp-libxcb-1.17.0 ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7 j6crvk2m147s1wp0gs26iyqm26srchxz-libglvnd-1.7.0 kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 lipmwbxmy250vzhdb64804n6aafs9z9l-libxv-1.0.13 md555jfqdvwxhzm93mv3yl1ki6a2yd3g-wayland-1.26.0 nm4nadhjw0m873b1g7b63jlv9qwhphqg-libdrm-2.4.134 nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14 pylq65rq1dhsmgs62ijplf3c603wh4jl-cdparanoia-iii-10.2 qz6h0r7f1jwa8dv10jz6n7wjwk9s4v9k-pango-1.58.2 r020s04y8608q03ayybg2kssia1jc9z2-cairo-1.18.6 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0 rv93yisy1qr0v0lwzmf6nl0wknnhyqi3-libtheora-1.2.0 zzb4hjz8zr0275lnjyjcp481gl630fml-orc-0.4.44
+Deriver: yk44s6vf68bzm5y820i3scnis3hsr38d-gst-plugins-base-1.28.8.drv
+Sig: cache.nixos.org-1:C/TT9bjGEUvrm4RfrjWH8bFfTIuRPzSqGc6fJpFyfOPNdFi5qdDVLlSG/2PsTqrkJfm5pVJh0hNten7y9vJLCw==

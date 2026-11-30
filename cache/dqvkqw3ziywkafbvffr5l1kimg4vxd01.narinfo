@@ -1,0 +1,10 @@
+StorePath: /nix/store/dqvkqw3ziywkafbvffr5l1kimg4vxd01-wavpack-5.9.0
+URL: https://cache.nixos.org/nar/1xanv86qwiqmaw5lrnrw5v753sc5wlmcl0qvb3ra8xi8xjxzpl2k.nar.zst
+Compression: zstd
+FileHash: sha256:0p0dzi3iiyvf9g5iyfpg5bj803w0rhqk41hqyz64pknh33h0ywxh
+FileSize: 236681
+NarHash: sha256:1xanv86qwiqmaw5lrnrw5v753sc5wlmcl0qvb3ra8xi8xjxzpl2k
+NarSize: 568448
+References: dqvkqw3ziywkafbvffr5l1kimg4vxd01-wavpack-5.9.0 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 03v74q1pq4l3h7s4jvjg9lg60lkp7ajl-wavpack-5.9.0.drv
+Sig: cache.nixos.org-1:4WF6gIp7IwQU3U4J/vZOPqQUmCHvN6IDftpPwnLiFs+Feu1pCgOh2qrxypxC6MZMx53td23a5Uhpixu0nV3sDw==

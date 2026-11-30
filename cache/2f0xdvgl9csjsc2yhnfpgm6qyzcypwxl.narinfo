@@ -1,0 +1,10 @@
+StorePath: /nix/store/2f0xdvgl9csjsc2yhnfpgm6qyzcypwxl-libdeflate-1.25
+URL: https://cache.nixos.org/nar/19k5sbrqn6pykb52cbq8y22jml7a0ldcglxz6w5kvg1vw2plypwx.nar.zst
+Compression: zstd
+FileHash: sha256:067s8s3wvvb678qg8993qln1fqp0qnpfxr9ca7z58ikp55g1lqkf
+FileSize: 83561
+NarHash: sha256:19k5sbrqn6pykb52cbq8y22jml7a0ldcglxz6w5kvg1vw2plypwx
+NarSize: 469632
+References: 2f0xdvgl9csjsc2yhnfpgm6qyzcypwxl-libdeflate-1.25 n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84
+Deriver: l1cm8zblxky63cymciwhks68m00gp4gl-libdeflate-1.25.drv
+Sig: cache.nixos.org-1:qUYnZJchNXZPzex6zAYY1Fyw9Cu7qBWNSIk8VHEVFq18S7EQr+A4V9BXiId0eaoY+3AFwGqM8v2WgW2SqaAXBA==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/5bgva9w514aypg82hrdvmnywas88arma-ministream-0.99.1
+URL: https://cache.nixos.org/nar/1v5wczpykdbd8qs5ghwvhah9fdk2l73cs61his2cp7zvk30dc175.nar.zst
+Compression: zstd
+FileHash: sha256:0nwpbnfz8d8rkjjrr4hlfq1kn6qc68qpb0rsw4pzzck5jb65m71p
+FileSize: 20220
+NarHash: sha256:1v5wczpykdbd8qs5ghwvhah9fdk2l73cs61his2cp7zvk30dc175
+NarSize: 69632
+References: 5bgva9w514aypg82hrdvmnywas88arma-ministream-0.99.1 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0
+Deriver: vp865v73n2mgywg0c6r2ggfw4s2m531s-ministream-0.99.1.drv
+Sig: cache.nixos.org-1:Lt1tdd1VoUCc891f3/ShK0halTBdWKzOCbkPkPqKn82ziGz8Y1e2R2A06mQ4ayZzF/q1G7SG6ZxR9wt1WctlCg==

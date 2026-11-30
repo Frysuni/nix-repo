@@ -1,0 +1,10 @@
+StorePath: /nix/store/dlksx1080qkdaxwg2k6bzdva8gk7vn8v-xdg-utils-1.2.1
+URL: https://cache.nixos.org/nar/0nakq4kqkpdc17rzj0anmdbz1klvx95k5dbpzsa594y7i6igb469.nar.zst
+Compression: zstd
+FileHash: sha256:077p9bb853lnw05x7naxcs841r04g5mhb8z380pp42iapxqq2gkx
+FileSize: 70916
+NarHash: sha256:0nakq4kqkpdc17rzj0anmdbz1klvx95k5dbpzsa594y7i6igb469
+NarSize: 400296
+References: 5sgjjiqn90zmvlvlgadw7ss00nn3hpjb-gnugrep-3.12 6jw5614njszmn5v325j9lq1fwp4p6lyx-gawk-5.4.1 a50ml7za6h61m4mv4cdbvkl33c6sx5yn-coreutils-9.12 aj08b694apkc1jay2akywym9ghlailf5-procps-4.0.7 azrmzxmgjrmy6zsb7v1gvrq991r2n3h3-glib-2.90.0-bin dgw3wazl4xc5yq9wbw12wvk8j09k6jhq-perl5.42.3-X11-Protocol-0.56 dlksx1080qkdaxwg2k6bzdva8gk7vn8v-xdg-utils-1.2.1 hnp3lapw13m6bsirdb8pkvawbzx87npg-perl5.42.3-File-MimeInfo-0.33 iq5dawb3dbacx7m35brfvi5819r30sz2-perl5.42.3-Net-DBus-1.2.0 jv5kdlkwx0l8a7jdpg21g934ff30s319-which-2.25 kfsjrlmpvyxha1xfpkl9w38zykkz194a-file-5.48 lfm00fnq66xfgbn099vqckabyl5jllz6-bash-interactive-5.3p20 nh0wly5a1h79bfjgw46sly70ljdy1xkl-jq-1.8.2-bin niqsa6mxqsyax9lzbm261a2ml6m71vb6-perl-5.42.3 q7id0clxrx62irdiqhdqhkrib54frbgf-xdg-user-dirs-0.20 qxsgf6s93kxv3gchswnglnnbciz37bpj-perl5.42.3-XML-Twig-3.54 rnzlf21q2brhailm00xkir9d6w8z8c3s-hostname-hostname-debian-3.25 rx33jq9zbm69l1md73ykipbvjvxmfzly-perl5.42.3-XML-Parser-2.46 x275j18p7dx6kv7vfj45saapbhbljia4-gnused-4.10 ylyx1gjlsbvfm1q5xh7f5x1d5bxa1gbd-dbus-1.16.2 z3a2jiqszbcix6rqnknzvaxvp0ihh6fc-shared-mime-info-2.5.1
+Deriver: 1fiixnr66h6k03ms0l83navky1bdai73-xdg-utils-1.2.1.drv
+Sig: cache.nixos.org-1:22YuZuJ0mqA/lI3HZt4K7LIz8AO+B697vEwTyX1Rho3e4doKQfYfyuckad+kuYxG648Z31pjr5kyv6g9A4iYDQ==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/fl089m700c7zxqwgly18jyx0fs4lgbbj-gtk+3-3.24.52
+URL: https://cache.nixos.org/nar/0arx81vfdj3c0w57lhqp1cwvyqxxs6q48v5gvchw8pxy641jnbp8.nar.zst
+Compression: zstd
+FileHash: sha256:03lg7plm36ksd4fq2zqma8cx65qqm1v12a9d9604h0kxqjxrbd4r
+FileSize: 11949684
+NarHash: sha256:0arx81vfdj3c0w57lhqp1cwvyqxxs6q48v5gvchw8pxy641jnbp8
+NarSize: 43627584
+References: 3vlnkr6z7hh86rrn087df45s4cfjxy65-libx11-1.8.13 65582sxlfkllmxwp1l4dwbsfzymzyxry-pango-1.57.1 9mlc8y3ykj14p4nwadw93g4s8zgw4skn-gdk-pixbuf-2.44.7 a3hr0l5skscvbkcr7kz3nhi4linz1p71-glib-2.88.3 algvsjnffll23bmirbg4a6aycfavk609-libxcursor-1.2.3 amzq7dzfjjrxcy6cf03v69rpihigsax5-iso-codes-4.20.1 bn8sa8p2ss2y03iwsyy5w6nlzmfd9avg-harfbuzz-13.2.1 fl089m700c7zxqwgly18jyx0fs4lgbbj-gtk+3-3.24.52 fnwi54n3m48apqgfl6dskyc5zd2bxjp8-fribidi-1.0.16 fvjava8j30snn73swinnx10x8c6s8sy7-libxinerama-1.1.6 i4f1ydn42hii1y1sz1wx2pl6lkqyby1l-libxfixes-6.0.2 imkw2kilahmpk5c2n0img67wq8ij717v-cairo-1.18.4 iv0yvsywa1v35xzdkqz9wdzhg7vshpdd-fontconfig-2.18.2-lib iw5kcyxqr3c4w4m2d2yaqxkkis07awr3-at-spi2-core-2.60.6 jvmx7p97pjyz4a67001lg9yhk0g7qbfm-libxrandr-1.5.5 kfnh089ilp2acq3iyrj2bcf7p0gij1j6-libepoxy-1.5.10 kvg5r55y17ybrs2gccjbj4vdg9sp69ia-libxi-1.8.3 m51xyp95w4gnhcbncz6xi0x5519m293i-libxext-1.3.7 n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84 n9p41ljslm8qcpw26mwh9spw75bi0wsm-libxcomposite-0.4.7 sgad4zxa77b97mmy5h5pllzwvjd8bm1l-libxdamage-1.1.7 vgzsyq4nhmbgfzfxfjqvc3vg61sn4px3-tinysparql-3.11.1 vjaz8yglcqmbihslm7qj5gkrdz7cd3hi-cups-2.4.19-lib vjcwhp0milwa1jqy1inpjxrsh8hjrgwc-wayland-1.26.0 yk95z4hjlzdk418px0fc797qszccfj5p-libxkbcommon-1.13.2
+Deriver: cp33nc348f5zvlid0xwrflj32li7zvpq-gtk+3-3.24.52.drv
+Sig: cache.nixos.org-1:cKmEiEtMJSRTBqWHNBYyZ3Q0wgBOrwLGLAdmYVhGcVey/DZ63/H2Tcm6oFTazIgtUBfd1FFeW/BtHUuPOwA5BQ==

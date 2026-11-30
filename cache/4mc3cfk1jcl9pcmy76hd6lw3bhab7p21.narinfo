@@ -1,0 +1,10 @@
+StorePath: /nix/store/4mc3cfk1jcl9pcmy76hd6lw3bhab7p21-SDL2_ttf-2.24.0
+URL: https://cache.nixos.org/nar/0jkj708iza0x021mx2qs2gc7q5bcp82l01ndv1b1w2vkp99asbw5.nar.zst
+Compression: zstd
+FileHash: sha256:1wdzsnmqh93mdvx37w64xg0q9v24a3bz1lhx763pwr1qnah102b0
+FileSize: 38895
+NarHash: sha256:0jkj708iza0x021mx2qs2gc7q5bcp82l01ndv1b1w2vkp99asbw5
+NarSize: 94864
+References: 4mc3cfk1jcl9pcmy76hd6lw3bhab7p21-SDL2_ttf-2.24.0 92ymwd3gpjn4gf4gs9rhddmy3wi4zsb4-freetype-2.14.3 930sd5x7lp8xnwvzk2fpzg5ffwbjgbcz-bzip2-1.0.8 d7pn11xv3qyfdfx33fgwvcqlnxhlnhpj-libpng-apng-1.6.59 k9svd6yg57nmxj0409lz8v07h0kr0jp0-sdl2-compat-2.32.74 kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 l4cxxsx2zpmwm275wck1pmcl4g98dsy2-harfbuzz-14.5.1 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 sx0fyd6228r3m84d5bccs6d5kz81lh9n-brotli-1.2.1-lib
+Deriver: s0swdg4ypllha5xig6dqddvc8jkhchb3-SDL2_ttf-2.24.0.drv
+Sig: cache.nixos.org-1:lNEABRTfsMVBaBEyxogiJCao4JTWBOwXPLodtU5+tYYBzPltqugAwQNyPeBbTUJy8IFH/ExboSahcIzBs0bLBg==

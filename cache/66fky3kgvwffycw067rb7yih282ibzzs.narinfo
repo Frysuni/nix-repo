@@ -1,0 +1,10 @@
+StorePath: /nix/store/66fky3kgvwffycw067rb7yih282ibzzs-libtiff-4.7.2
+URL: https://cache.nixos.org/nar/0bcyn1b31xh4f8mdykgm7dlv1rlb795hfi7hjdk5aynqy65nm1pg.nar.zst
+Compression: zstd
+FileHash: sha256:06681b7izwnj24bvhi3g0sdjaklqck60hmvp2i85bh194cbl9qsw
+FileSize: 295848
+NarHash: sha256:0bcyn1b31xh4f8mdykgm7dlv1rlb795hfi7hjdk5aynqy65nm1pg
+NarSize: 766176
+References: 0vqb1mcas5j8dv6bhbrshinlgsg6bvgi-gcc-15.3.0-lib 2f0xdvgl9csjsc2yhnfpgm6qyzcypwxl-libdeflate-1.25 3rynmgnsaz28k69zs2gfqwqnz0ayps5c-lerc-4.2.0 66fky3kgvwffycw067rb7yih282ibzzs-libtiff-4.7.2 bdwsskqikgdlq94xqh5dvyd8263w995g-xz-5.8.3 bwaay526pyr0wf3wksskivgxzriyrmld-libwebp-1.6.0 l3p6y554mkxi4vipnnp8809kxj0g1lyv-zlib-1.3.2 n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84 nc95dy5ln9slqmw1s151mk30ks5f6na6-libjpeg-turbo-3.1.4.1 xcwclh5qgw2x6qc39x6ixara06xczzlw-zstd-1.5.7
+Deriver: r3h51c2601y4nvzrlkkj0j5qv9ydx8wq-libtiff-4.7.2.drv
+Sig: cache.nixos.org-1:w0HOQNASpltw7z4GeF3zr6dFmIGbpAdAOOhM6G0s8DGFBC7m+q2DkOhNwG4xRFN65eeDRbNt+8Ie4E/heb4qCQ==

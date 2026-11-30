@@ -1,0 +1,10 @@
+StorePath: /nix/store/ky9xfcbn00fl3mxrhdscpxi9c6njzlh4-libsrtp-2.8.1
+URL: https://cache.nixos.org/nar/02fc89hb91s75dncwmz1xkwnhcaga5v6cfwv7wjx2gjk2y0bmqkg.nar.zst
+Compression: zstd
+FileHash: sha256:1q2dwyycj9jhcn392m88m8g95ckc62klwh2knmhih0pq9r91hdj1
+FileSize: 50764
+NarHash: sha256:02fc89hb91s75dncwmz1xkwnhcaga5v6cfwv7wjx2gjk2y0bmqkg
+NarSize: 117064
+References: 3h4ifcg10i9j0kj5c0cmas23v15pc7cl-openssl-3.5.9 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: gangxqsfkl1jnapbahxvnw5jmn0wn0ln-libsrtp-2.8.1.drv
+Sig: cache.nixos.org-1:Kp4DX57H4ydT3Htug2F33kLTWv65tv6Mi3a48GA+2bu8Wkg+C0SQ2qqWV8R3WArrMeJ5ehkau2a2ef7jIUZ+Ag==

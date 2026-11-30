@@ -1,0 +1,10 @@
+StorePath: /nix/store/fr1nbg6z20py9gz4v0mmqfnlgiabwlz3-libnice-0.1.24
+URL: https://cache.nixos.org/nar/13hcmixpvhc5x5vj1bxjbwzfdcxc5vmlq77l39z7aq7rdci1mlv7.nar.zst
+Compression: zstd
+FileHash: sha256:0ngyid6ffgbc4lr8jarz2nmfamghd89zn8rsk761qrraxas64b8x
+FileSize: 212329
+NarHash: sha256:13hcmixpvhc5x5vj1bxjbwzfdcxc5vmlq77l39z7aq7rdci1mlv7
+NarSize: 501696
+References: bd5vvqlsarkblmbqbqlpsmxcazw2j69l-gupnp-igd-1.6.0 c0p36bscf8c22s8g122kkhdffn6z6ryf-gstreamer-1.28.8 fr1nbg6z20py9gz4v0mmqfnlgiabwlz3-libnice-0.1.24 ig6jj8rp18mdzzjy0z1yjrnx881r5sqv-gnutls-3.8.13 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0
+Deriver: dp301lid5z683hmc0bib4snp54316x2c-libnice-0.1.24.drv
+Sig: cache.nixos.org-1:lF2NBOoUzY8NtEdsHTOppYWOVumb45/e7lkoVwCYT7J5ewOWJ8myQAaJZPEPTyqJehR9gqZVfq+4yDPp8ebfDA==

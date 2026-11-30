@@ -1,0 +1,10 @@
+StorePath: /nix/store/ck36cr8xnhgy4mxv38x1xjyqp95w59vq-avahi-0.8
+URL: https://cache.nixos.org/nar/1sqi2x15rjc3dspcpk6wksfky2mdx77m0d78x5w2l56h4cf2qkii.nar.zst
+Compression: zstd
+FileHash: sha256:0cn4zv69iby7d00cga307s2c5nbxrxflgjri726l50bii1c1lhiw
+FileSize: 441231
+NarHash: sha256:1sqi2x15rjc3dspcpk6wksfky2mdx77m0d78x5w2l56h4cf2qkii
+NarSize: 1666432
+References: 40ixrl4ppcv6xa7r17pqxrllb9wj3b6s-expat-2.9.0 ck36cr8xnhgy4mxv38x1xjyqp95w59vq-avahi-0.8 fx3qv8qzc64y9sm1z3gd7qh4vmjww17h-libdaemon-0.14 hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20 myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib qbv74lpzb7i6zkv1kd3wzm7i758vmn1v-dbus-1.16.2-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0 rlddw02a2zkm0qjrzxqn3542l5p0div5-libevent-2.1.13
+Deriver: xv27v0v51kpynm1ch23p1s3scmlqh7r1-avahi-0.8.drv
+Sig: cache.nixos.org-1:08XAD7FOciLo/sGvMzapsc7bwshlN6qufEKkhfGPrbiuxrOWXkGyMXk6E3p332iLGNt7JX3Tid3DajRaSYDEBw==

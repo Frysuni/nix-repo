@@ -1,0 +1,9 @@
+StorePath: /nix/store/zvmbvbp5v4vy997rc996gbbi8bail00n-hostname-debian-3.25-man
+URL: https://cache.nixos.org/nar/1lrsi1grl2pjzdl6x6ydazaskrbd4p535x8i67yx26rgmjw0dhvy.nar.zst
+Compression: zstd
+FileHash: sha256:1fsr9c44m21gj4knaciihh1ibwgx8cwbs3jm2z61lq07vwbs51rq
+FileSize: 2993
+NarHash: sha256:1lrsi1grl2pjzdl6x6ydazaskrbd4p535x8i67yx26rgmjw0dhvy
+NarSize: 4368
+Deriver: lrx0icmmrz428b41acvksw6i35qxh52m-hostname-debian-3.25.drv
+Sig: cache.nixos.org-1:kb9zJx/pybVdVyDXvX1PLPAzqZxBhZIy4j8W67pdQmcNhhsMCflq8Q0UkqUm3SCMEku0rZwxv8JubYYlp+c9AQ==

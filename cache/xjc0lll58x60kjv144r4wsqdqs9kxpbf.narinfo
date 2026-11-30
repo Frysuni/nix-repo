@@ -1,0 +1,10 @@
+StorePath: /nix/store/xjc0lll58x60kjv144r4wsqdqs9kxpbf-perl5.42.3-Encode-Locale-1.05
+URL: https://cache.nixos.org/nar/0y4rcqf33sgg1aizfvj5bh2qirm6xy2w0j3rwd58qakr74ms0msj.nar.zst
+Compression: zstd
+FileHash: sha256:19r1h6v1k4qiwxqr0rl19i2hcyyp1fg2yplqnvlxdgnk888h45s5
+FileSize: 5193
+NarHash: sha256:0y4rcqf33sgg1aizfvj5bh2qirm6xy2w0j3rwd58qakr74ms0msj
+NarSize: 15472
+References: xjc0lll58x60kjv144r4wsqdqs9kxpbf-perl5.42.3-Encode-Locale-1.05
+Deriver: 921jqrg0j7gy9zpi9hfs0x3ynd468wzb-perl5.42.3-Encode-Locale-1.05.drv
+Sig: cache.nixos.org-1:RRiZPqWBPZ0yf5J2p6GYURAUmXeq/sEf5AZPciIzDOGX+NSfnjV3xENrS6sqE0haelQid4fqOD4v6I0TNRvmCA==

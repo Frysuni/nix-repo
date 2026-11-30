@@ -1,0 +1,10 @@
+StorePath: /nix/store/12lfqqy6hi7nd6caw8sfbxp5qylf3634-mslex-1.3.0
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/1ysgdsflkwa1yjsvvshbknxcq8wmq62jz8r47nw0rpwjn53ghrqz.nar.zst
+Compression: zstd
+FileHash: sha256:1ysgdsflkwa1yjsvvshbknxcq8wmq62jz8r47nw0rpwjn53ghrqz
+FileSize: 12928
+NarHash: sha256:15kshzz5hip637ajw90bda4ahqyvld1drq7hlz6mv1x23rcmzja8
+NarSize: 38672
+References: 12lfqqy6hi7nd6caw8sfbxp5qylf3634-mslex-1.3.0 yprcwha8bf8cag7kzbsiyfa180vm595w-python3-3.11.16
+Deriver: 00lrmgq0nyidia776pfibs94kgbxkaff-mslex-1.3.0.drv
+Sig: Frysuni-nix-repo-1:p4aVhHwNCOrTCxorb460XXfUjyYo4oPTWZAyHwCCNwmFbiV/p/WXglUFEfZWVHDfvAEJl7AQJVrs3kfMCk0dDA==

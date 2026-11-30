@@ -1,0 +1,10 @@
+StorePath: /nix/store/r020s04y8608q03ayybg2kssia1jc9z2-cairo-1.18.6
+URL: https://cache.nixos.org/nar/06fvkh48hnnpcanx2rc85x65amsw34i18qs08akx69hvhirkij5h.nar.zst
+Compression: zstd
+FileHash: sha256:1aamhpki7fnvlqxz128n0b2x8fip7nqjd97g2p4xp3x1sszic070
+FileSize: 905955
+NarHash: sha256:06fvkh48hnnpcanx2rc85x65amsw34i18qs08akx69hvhirkij5h
+NarSize: 2087928
+References: 92ymwd3gpjn4gf4gs9rhddmy3wi4zsb4-freetype-2.14.3 d7pn11xv3qyfdfx33fgwvcqlnxhlnhpj-libpng-apng-1.6.59 hnprfn6a77gb9lk42h0ib1dhqd944rvp-libxcb-1.17.0 ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7 kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 lc5vzk58j2xh96ckiklh7z820n3ym9y7-pixman-0.46.4 nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14 r020s04y8608q03ayybg2kssia1jc9z2-cairo-1.18.6 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rbppbs3qnv7as8wnz7mn5h4wx0wjq4yn-fontconfig-2.18.3-lib rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0 rqq907s6kn0d7b2n737c5v6qqgbp5p8x-libxrender-0.9.13 s1zgzkkphrz14x4sz7np8w619im8xf9x-lzo-2.10
+Deriver: xnc9yk5ilmscyzcb4srx1wbs0wijdri6-cairo-1.18.6.drv
+Sig: cache.nixos.org-1:v1q34F+nqUvsSl2k0p5ZsSO/ECiaTgSQRD/t2cDsu7fzDG3YuJ7NmkH2LI+ypvCCyg5Fitj0dTyM+AhIkGNIBw==

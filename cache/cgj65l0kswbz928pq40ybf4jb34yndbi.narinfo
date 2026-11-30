@@ -1,0 +1,10 @@
+StorePath: /nix/store/cgj65l0kswbz928pq40ybf4jb34yndbi-squashfs-tools-4.7.5
+URL: https://cache.nixos.org/nar/1zq8k5bj2zm3q5b04jc88vqjzwsgb9p7lmsd461aya5fdww0k5q2.nar.zst
+Compression: zstd
+FileHash: sha256:0qrydv15p4d7bas0l2j2fp11ys5r6pn4bcx02ap6rdwfsxa3cyg2
+FileSize: 294554
+NarHash: sha256:1zq8k5bj2zm3q5b04jc88vqjzwsgb9p7lmsd461aya5fdww0k5q2
+NarSize: 705016
+References: 2a69456iqj6rzzc2ys7l2yypsv1w6l5m-zstd-1.5.7 2f32l9p6dchas8d1gbybzqvx2mnfinww-lz4-1.10.0-lib 5n1qsd423q10dlscj3k4np04imfv4nm2-xz-5.8.4 kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 s1zgzkkphrz14x4sz7np8w619im8xf9x-lzo-2.10
+Deriver: 5qyajx7kpmgpal0zk54w3mpn2kvfws0d-squashfs-tools-4.7.5.drv
+Sig: cache.nixos.org-1:4/sq1v110/8u2QTTTjm9YPIL9EvH5o3usfkiKpt+7Tt3PZAICvpvRTs/K77oSV0NwjZCa1m2HHAzHdW8dVihCw==

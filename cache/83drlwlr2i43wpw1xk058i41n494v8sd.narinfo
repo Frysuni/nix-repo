@@ -1,0 +1,10 @@
+StorePath: /nix/store/83drlwlr2i43wpw1xk058i41n494v8sd-libva-2.24.1
+URL: https://cache.nixos.org/nar/09j2vq4p0bx4v5pyzghzf4gmfxdszg7b9wybkayiiwf9gcxbk82z.nar.zst
+Compression: zstd
+FileHash: sha256:0gj5gf532bq9bl9xb2snck61j3k05ifm6746rwmw6nas5wchjvb8
+FileSize: 122787
+NarHash: sha256:09j2vq4p0bx4v5pyzghzf4gmfxdszg7b9wybkayiiwf9gcxbk82z
+NarSize: 370752
+References: 83drlwlr2i43wpw1xk058i41n494v8sd-libva-2.24.1 hhp85inw9g37xmgqny2ii4bdrfy06fwj-libxfixes-6.0.2 hnprfn6a77gb9lk42h0ib1dhqd944rvp-libxcb-1.17.0 ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7 j6crvk2m147s1wp0gs26iyqm26srchxz-libglvnd-1.7.0 md555jfqdvwxhzm93mv3yl1ki6a2yd3g-wayland-1.26.0 nm4nadhjw0m873b1g7b63jlv9qwhphqg-libdrm-2.4.134 nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: z850002sp6hgj115ckk4xbw684x5yrdr-libva-2.24.1.drv
+Sig: cache.nixos.org-1:JZNJvMX3LEcHJDEWf4yoTazuAMo11Ksy7ukx2vHTarkQ/Co7Aw9Tav8XTibpeztcdDmXxcKyeXLB+TifaiWSCw==

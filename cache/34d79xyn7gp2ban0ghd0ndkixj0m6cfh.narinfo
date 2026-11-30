@@ -1,0 +1,10 @@
+StorePath: /nix/store/34d79xyn7gp2ban0ghd0ndkixj0m6cfh-potrace-1.16
+URL: https://cache.nixos.org/nar/0fk9yw7qqlxv1isysz1973y4f4y9dfwx37859q9ixzc1qnvk2c08.nar.zst
+Compression: zstd
+FileHash: sha256:0s9cs23i5rzy8fziwihzp6iiyamj4sw8ivsrj148kfhs2daz0ll2
+FileSize: 116082
+NarHash: sha256:0fk9yw7qqlxv1isysz1973y4f4y9dfwx37859q9ixzc1qnvk2c08
+NarSize: 259984
+References: 34d79xyn7gp2ban0ghd0ndkixj0m6cfh-potrace-1.16 kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 20ny9jy2qxq9fhzmivvsvcjwr0bacn99-potrace-1.16.drv
+Sig: cache.nixos.org-1:RLl7z3Bus1hM2cn6TeWiG2LUm7hpcs+Ghx5/NoLXV8X7H0Jr4vSWDIoEvJABekJv87J9eNo7Rn1iotGhnNzKBg==

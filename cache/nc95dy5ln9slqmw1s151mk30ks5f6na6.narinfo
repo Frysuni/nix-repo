@@ -1,0 +1,10 @@
+StorePath: /nix/store/nc95dy5ln9slqmw1s151mk30ks5f6na6-libjpeg-turbo-3.1.4.1
+URL: https://cache.nixos.org/nar/0wy8aymfi3i1xliy2pzchbxijgj5iz0gd6zpf6gzcllcsjj9axrl.nar.zst
+Compression: zstd
+FileHash: sha256:0gbrxh9wr5af2aqnmpjnidl2ssay0w28ldfdz72vcq81hvj1h7p5
+FileSize: 398018
+NarHash: sha256:0wy8aymfi3i1xliy2pzchbxijgj5iz0gd6zpf6gzcllcsjj9axrl
+NarSize: 2057824
+References: n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84
+Deriver: 9268df6yv1nmkijanzb5rg8jkx3dlipq-libjpeg-turbo-3.1.4.1.drv
+Sig: cache.nixos.org-1:vTDGLWSwiM9Xct8IufCFE+W9y4xHat8Tef1i/Ev1UxZx1RqTwHV5Auyve3Mjsz5hLD4G2SZCPEZsrM6eMTFqBg==

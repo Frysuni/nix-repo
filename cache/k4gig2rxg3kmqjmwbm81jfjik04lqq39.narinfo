@@ -1,0 +1,10 @@
+StorePath: /nix/store/k4gig2rxg3kmqjmwbm81jfjik04lqq39-timidity-2.15.0
+URL: https://cache.nixos.org/nar/1zhrgd0vwza16b2d02i31b87p4js8zmf711ng1rhs1dyi2ljlknx.nar.zst
+Compression: zstd
+FileHash: sha256:1i1yw20zaj6davaf63rm89ncq47qgpvmnk6dgwj30mhzpwgy8dbp
+FileSize: 8563142
+NarHash: sha256:1zhrgd0vwza16b2d02i31b87p4js8zmf711ng1rhs1dyi2ljlknx
+NarSize: 10143896
+References: 4anfh4wyg0bckkj4h29lda6n5v7kq6hh-alsa-lib-1.2.16.1 adz753psjvfr4j597fprrh4p0cvjylx9-ncurses-6.6 k4gig2rxg3kmqjmwbm81jfjik04lqq39-timidity-2.15.0 kvm3ixhh24wzgws7fk50vb4zqh5hzcqp-libjack2-1.9.22 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: hnhad2nxinxpn7l4whpzahiq343g020s-timidity-2.15.0.drv
+Sig: cache.nixos.org-1:EOrhgoXZqlZ6dhFGbXk+wWiGlXnqqabVyhVptSZGi7yAiOkEYNwGPjtmcgrEokBDmrQKq/8jyspSaWbqeU9GAw==

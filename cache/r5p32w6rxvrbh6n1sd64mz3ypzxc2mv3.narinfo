@@ -1,0 +1,10 @@
+StorePath: /nix/store/r5p32w6rxvrbh6n1sd64mz3ypzxc2mv3-nettle-3.10.2
+URL: https://cache.nixos.org/nar/0848mgw8frv3539iyai0j9xmqai7l80gwrinjd5xvsmf1w81dmg9.nar.zst
+Compression: zstd
+FileHash: sha256:0ldhnp3iw2q43r0gfn2v6ii1awkydfkpgzpfwpqr3p6v92piawrp
+FileSize: 423466
+NarHash: sha256:0848mgw8frv3539iyai0j9xmqai7l80gwrinjd5xvsmf1w81dmg9
+NarSize: 726992
+References: 92ja7vd34akp38q0isl4hcniz5fm5njr-gmp-with-cxx-6.3.0 hd6qrzgv3g0079rb7xgkc58q17hxjygd-glibc-2.44-57 r5p32w6rxvrbh6n1sd64mz3ypzxc2mv3-nettle-3.10.2
+Deriver: 8f7b3r1ih47ndhgiqzzlr4pgp6gx08jw-nettle-3.10.2.drv
+Sig: cache.nixos.org-1:5ilnByJOYELocn6yrrTLLlIr3ofFL+Spm51reGRz8ufVTeaQrwrgdzs3MNp6ThIGSrlhZyQZdAHtPsPMrzToBA==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/s2z5f55il5f71gd992a6jc7l1jyk9g0c-pillow-13.0.0
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/0zgv1034l167jp2xxl7l18q9xrjxjrpi3ayph5m41kykbsgh54f5.nar.zst
+Compression: zstd
+FileHash: sha256:0zgv1034l167jp2xxl7l18q9xrjxjrpi3ayph5m41kykbsgh54f5
+FileSize: 7676383
+NarHash: sha256:1vfsd27jw3pjl5bwzblrg6b46j479k2clnp1x9d2cga4w67018mp
+NarSize: 22070176
+References: 0vqb1mcas5j8dv6bhbrshinlgsg6bvgi-gcc-15.3.0-lib l3p6y554mkxi4vipnnp8809kxj0g1lyv-zlib-1.3.2 s2z5f55il5f71gd992a6jc7l1jyk9g0c-pillow-13.0.0 wi6kaycsa2479qrxv9xy6yg3q5ggfs6j-gcc-15.3.0-libgcc
+Deriver: 85xavjqmdvdvhr36g6m4lh4p6xsvvm8z-pillow-13.0.0.drv
+Sig: Frysuni-nix-repo-1:16sDn2dwVxqGTc/agvDP0Fsg6yMpWbooNDBjvUufxRroj068es4x93rsohPoFFJYgvccXY0VgQ9yOZ15gPyADw==

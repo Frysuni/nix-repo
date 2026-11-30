@@ -1,0 +1,10 @@
+StorePath: /nix/store/y90izk14blcvhl249ml690rlw2fbzi7f-libfreeaptx-0.2.2
+URL: https://cache.nixos.org/nar/1c93bk8a0709lrgk05p90kfn40yfcbqji0vwdra2fhclmnhvsi0l.nar.zst
+Compression: zstd
+FileHash: sha256:10zglx8dkxj994kf2w67lrb1az54dhpl7jrkyyfn9bns6n2jr43s
+FileSize: 18451
+NarHash: sha256:1c93bk8a0709lrgk05p90kfn40yfcbqji0vwdra2fhclmnhvsi0l
+NarSize: 56800
+References: r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 y90izk14blcvhl249ml690rlw2fbzi7f-libfreeaptx-0.2.2
+Deriver: 3f9xplga9xk4zqa2v62zxn5phj0hcviq-libfreeaptx-0.2.2.drv
+Sig: cache.nixos.org-1:DlPONoVa+T0SVeIdroED14cGORYExOMfN0l6D6259g08koXtJ3XwoAdfnpAdcBI0ZxMY0ScnLWhzFCMngD00Aw==

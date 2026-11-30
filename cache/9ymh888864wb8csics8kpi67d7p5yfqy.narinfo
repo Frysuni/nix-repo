@@ -1,0 +1,10 @@
+StorePath: /nix/store/9ymh888864wb8csics8kpi67d7p5yfqy-abseil-cpp-20260817.0
+URL: https://cache.nixos.org/nar/1vcpzh93fi8phbaa98m3qq9p6kbfmdclqrzi4650pzgh2rrlxiyd.nar.zst
+Compression: zstd
+FileHash: sha256:0hsq8kdl64yfg2mj8h45ljls1jprkqcynsg8kyblggm4i4pmhm1d
+FileSize: 867794
+NarHash: sha256:1vcpzh93fi8phbaa98m3qq9p6kbfmdclqrzi4650pzgh2rrlxiyd
+NarSize: 3445640
+References: 9ymh888864wb8csics8kpi67d7p5yfqy-abseil-cpp-20260817.0 myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 5q218nz6b8sbvpyy7lk34hi2l0ac1my3-abseil-cpp-20260817.0.drv
+Sig: cache.nixos.org-1:m3+yZAQOOEpLSHQe8ExQNVyRlKbNzY/Pbs5ILGrcn+nzjWDXnXD/pNxeq81DjhFVhJaHFMnmBfnDVGVmRqf9Bg==

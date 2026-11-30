@@ -1,0 +1,10 @@
+StorePath: /nix/store/qdzn5piljhvzcjwxkxfyi0bc0m215wdb-libxau-1.0.12
+URL: https://cache.nixos.org/nar/03h361bky23wf8k40qm6jjkfwljvpycm4zrh54xvnrmzp3r5y3g9.nar.zst
+Compression: zstd
+FileHash: sha256:1x1yap4n22arvcb72byhb8246y495xrarnl9glns51400f0i3li8
+FileSize: 9243
+NarHash: sha256:03h361bky23wf8k40qm6jjkfwljvpycm4zrh54xvnrmzp3r5y3g9
+NarSize: 27792
+References: n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84 qdzn5piljhvzcjwxkxfyi0bc0m215wdb-libxau-1.0.12
+Deriver: cy129qb1akim2y6y493sl2ir3llsbnjy-libxau-1.0.12.drv
+Sig: cache.nixos.org-1:EHW5S1NpuVH2arTkrfkyDqk4Ij+d+r7ER0VX7g1CcHZoZRFIyZgrsk+ugOWhNXj1iYl4EkIEfLwAhCbWb1PPAA==

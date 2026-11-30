@@ -1,0 +1,10 @@
+StorePath: /nix/store/jcfp7ykkgcc3k0dda8j0km7ma0viaizh-diffutils-3.12
+URL: https://cache.nixos.org/nar/04brm30hx5i9rpm0fj52zqqcgv0pqismia5yikbrc8g4s70vf22a.nar.zst
+Compression: zstd
+FileHash: sha256:0jqkrvqzz5frppaywkcaa4p54flgi9cdv4c28zh4mmb9fvghps25
+FileSize: 362530
+NarHash: sha256:04brm30hx5i9rpm0fj52zqqcgv0pqismia5yikbrc8g4s70vf22a
+NarSize: 1631280
+References: a50ml7za6h61m4mv4cdbvkl33c6sx5yn-coreutils-9.12 jcfp7ykkgcc3k0dda8j0km7ma0viaizh-diffutils-3.12 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: a6cygjkdyggnvkl5r625j830p7rlmfga-diffutils-3.12.drv
+Sig: cache.nixos.org-1:GiFx4rkm8qaQacTUlNbNLIuMS8OU9AjyVg0JrhoiMyZ6kJtG6T1Lx0gnPQsgt2EtbzD6dgSkML+c4Z3hU8cYCg==

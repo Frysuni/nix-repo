@@ -1,0 +1,10 @@
+StorePath: /nix/store/np1m0xxipmbqa98h3irmkb1barchcfnx-gstreamer-1.28.8-bin
+URL: https://cache.nixos.org/nar/0m5v3j9l9dbd64qijxmzf2mk6my4cl7wfsv9xbhyym43rynjk97q.nar.zst
+Compression: zstd
+FileHash: sha256:0nw1s8wkmp2lccqbpm68wr0v2hyjygr5k5pz25ql9vppkym0aczi
+FileSize: 82158
+NarHash: sha256:0m5v3j9l9dbd64qijxmzf2mk6my4cl7wfsv9xbhyym43rynjk97q
+NarSize: 250776
+References: c0p36bscf8c22s8g122kkhdffn6z6ryf-gstreamer-1.28.8 hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20 np1m0xxipmbqa98h3irmkb1barchcfnx-gstreamer-1.28.8-bin r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0
+Deriver: 9pw800jxp1v60s6i0c4jav0hsca7dc60-gstreamer-1.28.8.drv
+Sig: cache.nixos.org-1:NeoC13yK/nwIKV+vlXevX+Oz2YV0i+z6OfTmsd7smeEnMgonMqhHHXiOK4l2EC8/2sg5EpCWWU/UaiM3WxbSAg==

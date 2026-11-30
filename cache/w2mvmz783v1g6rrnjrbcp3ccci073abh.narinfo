@@ -1,0 +1,10 @@
+StorePath: /nix/store/w2mvmz783v1g6rrnjrbcp3ccci073abh-strata-1.2.2
+URL: https://github.com/Frysuni/nix-repo/releases/download/strata-1.2.2-a6b0998caa13bd7f9308/02g732aim7bzwjnamyamwmclidf7ip08lywh9cin3lfmw44ggysj.nar.zst
+Compression: zstd
+FileHash: sha256:02g732aim7bzwjnamyamwmclidf7ip08lywh9cin3lfmw44ggysj
+FileSize: 21679985
+NarHash: sha256:118szbbn8s33hhhkf52xfngfplbs66z18g99ai5mk2xswnjppdnp
+NarSize: 52203856
+References: 08a9clp2nbr02icjj50v81d7f5v5aam3-gst-plugins-base-1.28.8 0qdxkid681vmg63xsyc6y1pnpffbrxg5-imagemagick-7.1.2-35 2g6c6lh1dg082axhl0vhhcamx1ifm740-ffmpegthumbnailer-2.4.1 6pjjrqlhqii4j4cpnz67zpgf74dkd1jn-gtk4-4.24.0 80c50gsgpxymdhvs5c2vvnq4zfc44k2r-gnutar-1.35 8yv8prpsksr6sx7i0gqlq1120w6yg9bc-libraw-0.22.3 92g7ar34k5k0lsf8604b8rxr6brnjbjg-poppler-glib-26.11.0 bgrrk1crwbmc7phgzkipmrzc9x257i88-gdk-pixbuf-2.44.8 c0p36bscf8c22s8g122kkhdffn6z6ryf-gstreamer-1.28.8 cgj65l0kswbz928pq40ybf4jb34yndbi-squashfs-tools-4.7.5 dhagc9qa1h9yr6v370z0ypvz0qsqk23b-graphene-1.10.8 dlksx1080qkdaxwg2k6bzdva8gk7vn8v-xdg-utils-1.2.1 g02x8w554zwgflvm6fdnafqzzkrhh3rp-ffmpeg-9.0.2-bin hbr878lpbvawd9f1gy5jbz6la1rnlhr1-librsvg-2.63.0 hml6pncqhrrkba777kbji154ndkv2z8j-gst-plugins-good-1.28.8 k93nhk2b8g7ivwm66zma4d86fafabg3f-gsettings-desktop-schemas-51.0 m50dfhnbbqpvj79i444kcdd2zsfwr4hk-bubblewrap-0.13.1 myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib qhz4ngi2cnmnfrr2x8fykkl7q3absw28-gst-libav-1.28.8 qk6cz4ba571znqrsyhma192y8h50yi05-gcc-16.2.0-libgcc qz6h0r7f1jwa8dv10jz6n7wjwk9s4v9k-pango-1.58.2 r020s04y8608q03ayybg2kssia1jc9z2-cairo-1.18.6 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rbppbs3qnv7as8wnz7mn5h4wx0wjq4yn-fontconfig-2.18.3-lib rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0 v1jy8ggciqlyv5j297jhr9ybsv5fj5k9-dconf-51.0-lib w2mvmz783v1g6rrnjrbcp3ccci073abh-strata-1.2.2 xjnv7xhbi5hk6gprhr414mnkkn0v9y7w-gtksourceview-5.22.0
+Deriver: qck4sjn3568980yd73khic7sg4i3hacg-strata-1.2.2.drv
+Sig: Frysuni-nix-repo-1:QC++ogudK8m0hbHl/i88KW9wqug+UP/BHdrM6nGwa/IOB55874QCWHpbZOHLPLgaTp2LRUFF6qHm3vmzBDaOAg==

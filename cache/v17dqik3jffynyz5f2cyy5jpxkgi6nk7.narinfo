@@ -1,0 +1,10 @@
+StorePath: /nix/store/v17dqik3jffynyz5f2cyy5jpxkgi6nk7-lame-4.0-lib
+URL: https://cache.nixos.org/nar/11yr97pfcz7nbh5djkadpbkr6kw4dhnhampwbbw73c21gvj24j0k.nar.zst
+Compression: zstd
+FileHash: sha256:1sgghcqa0w5lm7kfwwfqw7akds88vvms2lah2fz8hwfrwwv0gbmk
+FileSize: 192743
+NarHash: sha256:11yr97pfcz7nbh5djkadpbkr6kw4dhnhampwbbw73c21gvj24j0k
+NarSize: 389336
+References: k0byqkpzxbfnf4wj57d22wkry9wckrn4-libmpg123-1.33.7 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 v17dqik3jffynyz5f2cyy5jpxkgi6nk7-lame-4.0-lib
+Deriver: 6i2m3zl7q1h80fhza89y575yf0nl1nmv-lame-4.0.drv
+Sig: cache.nixos.org-1:7FpfGiXt/kxXcssJ0iVlOk8npgQl0z0kvLnfT4f37Po5zqB2mDkrxzoRegf+eiKESBbBaovCT/guLfAzgdjZCA==

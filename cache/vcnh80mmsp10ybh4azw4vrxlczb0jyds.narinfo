@@ -1,0 +1,10 @@
+StorePath: /nix/store/vcnh80mmsp10ybh4azw4vrxlczb0jyds-libaom-3.15.2
+URL: https://cache.nixos.org/nar/0560896kqcs7n95aff1qb1nvgcr6pz0abq9565yg7780yvzn04w6.nar.zst
+Compression: zstd
+FileHash: sha256:1rwiif447h7ypsrjjp3ai8fdymzn78rybisfhivicl476j8gc2lc
+FileSize: 3314990
+NarHash: sha256:0560896kqcs7n95aff1qb1nvgcr6pz0abq9565yg7780yvzn04w6
+NarSize: 8844040
+References: hz5k84g1n07h1bjwpgl7z7v01rgizn2k-libvmaf-3.0.0 myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: a7bqrdfzzrxz3hk2yd30paybj8yimbqb-libaom-3.15.2.drv
+Sig: cache.nixos.org-1:qMdJ4susNqjt4EqOKDW7zLMaenenoeNpYlzXBwvpDbCpEE0XGA+Nmc27r5nZfsI8tVO/fgtIC3uqfPgS2lgGDg==

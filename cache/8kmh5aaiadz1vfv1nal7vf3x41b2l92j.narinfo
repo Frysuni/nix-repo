@@ -1,0 +1,10 @@
+StorePath: /nix/store/8kmh5aaiadz1vfv1nal7vf3x41b2l92j-pixman-0.46.4
+URL: https://cache.nixos.org/nar/1xcim3v74k6afk68k86ad1gkpv5zjx0faj90am0x00d4zwvq2387.nar.zst
+Compression: zstd
+FileHash: sha256:1v1kf2j3xh0f327d97sq6h9czq2pvv3455naz0xf7v2mvhs842dc
+FileSize: 356519
+NarHash: sha256:1xcim3v74k6afk68k86ad1gkpv5zjx0faj90am0x00d4zwvq2387
+NarSize: 878864
+References: 8kmh5aaiadz1vfv1nal7vf3x41b2l92j-pixman-0.46.4 n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84
+Deriver: yp1l75srfd4dz2jrd0ag9sz57r9ddsmx-pixman-0.46.4.drv
+Sig: cache.nixos.org-1:ebR+aGa6tkRVzqr3n1NIHWfa2zlJqSOV2nAkw/RWjWLRcZap8eGhBoNqd949Rtce9UMhm7i6l4QFXyNI+ykzDQ==

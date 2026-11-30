@@ -1,0 +1,10 @@
+StorePath: /nix/store/aq0bs4p0h1c1ddg9xq143l3bi690ylxc-libnetfilter_conntrack-1.1.1
+URL: https://cache.nixos.org/nar/05f60dlyzhga84ixmkzjyfzsyrhjxsgq3ym1iqk4ah6p3dzrpw93.nar.zst
+Compression: zstd
+FileHash: sha256:0z2a2rgbwpc5qqr32pp5aqc6jqkb37vzpn9bgb413i06zzx1a24s
+FileSize: 73494
+NarHash: sha256:05f60dlyzhga84ixmkzjyfzsyrhjxsgq3ym1iqk4ah6p3dzrpw93
+NarSize: 213192
+References: aq0bs4p0h1c1ddg9xq143l3bi690ylxc-libnetfilter_conntrack-1.1.1 jrv8c12l249m8xacb6vbgsbjzjk1z79h-libmnl-1.0.5 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 r9ydhjg7bzlk5niq8mxmskz17x4kw7dv-libnfnetlink-1.0.2
+Deriver: k20crkni3cqi9v4cgv3jz00idir9b80b-libnetfilter_conntrack-1.1.1.drv
+Sig: cache.nixos.org-1:g6sG0EK51A5IpgOqZ/uMvKQZ/cZaPn/uRO3GrXNZTgZgoROp09qMwS+kW1ACNjVmCJg/Fp2GaY+ENh/hbElsAg==

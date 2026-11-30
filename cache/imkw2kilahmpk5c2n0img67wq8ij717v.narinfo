@@ -1,0 +1,10 @@
+StorePath: /nix/store/imkw2kilahmpk5c2n0img67wq8ij717v-cairo-1.18.4
+URL: https://cache.nixos.org/nar/0kcrvskca736wwii0bhfz7qka1wc7pj8v51i6dqymwywav04hzig.nar.zst
+Compression: zstd
+FileHash: sha256:1931vzjacrm58d301fxhysyqrr59kbm4bgd15vgimy8nikj6p1r5
+FileSize: 926072
+NarHash: sha256:0kcrvskca736wwii0bhfz7qka1wc7pj8v51i6dqymwywav04hzig
+NarSize: 2171680
+References: 3vlnkr6z7hh86rrn087df45s4cfjxy65-libx11-1.8.13 8kmh5aaiadz1vfv1nal7vf3x41b2l92j-pixman-0.46.4 a3hr0l5skscvbkcr7kz3nhi4linz1p71-glib-2.88.3 avkwd1sfvr31c5ffd06qj0grvyp9pb2w-libxrender-0.9.12 d3f7r44z2px98z479jgf7qdwqn96jgf6-libpng-apng-1.6.58 dczkv6755chri9gsvacxvqpz9nn2dwld-freetype-2.14.3 imkw2kilahmpk5c2n0img67wq8ij717v-cairo-1.18.4 iv0yvsywa1v35xzdkqz9wdzhg7vshpdd-fontconfig-2.18.2-lib j5ml0bwadkmxc6185ilixlw85ywagxgv-libxcb-1.17.0 m51xyp95w4gnhcbncz6xi0x5519m293i-libxext-1.3.7 n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84 rfc4532vl951yraz9dwcj1lahpm7r6sk-lzo-2.10
+Deriver: iv6ya4fzcvng0lx1apxrmpdc0ps0bk37-cairo-1.18.4.drv
+Sig: cache.nixos.org-1:9kqJGQD6yJwajSavwDECGHJ4is14vz9Qs/BoSbhPOvE4sDCCdHwngpj6hKwjRfypTC/UP/nc4NM0TTJdJpbOAg==

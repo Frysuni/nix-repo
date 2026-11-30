@@ -1,0 +1,9 @@
+StorePath: /nix/store/0i27fscd9b6qmmrmwplmgzhglx5n08cv-fhsenv-ensure-gsettings-schemas-directory
+URL: https://cache.nixos.org/nar/0cwx1b8i7a61yjl2f8p7wqr3sgmkrm7f58dbpada0c1ns11wjvsh.nar.zst
+Compression: zstd
+FileHash: sha256:1c1g6m6msmgmn2yq3nxb7zwn2lg9kh1gylywyqffgnak2kjbpykv
+FileSize: 163
+NarHash: sha256:0cwx1b8i7a61yjl2f8p7wqr3sgmkrm7f58dbpada0c1ns11wjvsh
+NarSize: 784
+Deriver: jc2fpgym5l1hs9d2z4pr4wzyp01l3g06-fhsenv-ensure-gsettings-schemas-directory.drv
+Sig: cache.nixos.org-1:iglpy+ahJhzs++Yn2PmnbM5rsuLKrObukV94K+ZbHVq+ucv4E5egCg1ZLNvlltBmD7m2De8KXxFlYCSZg2wpAA==

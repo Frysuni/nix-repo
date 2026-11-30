@@ -1,0 +1,10 @@
+StorePath: /nix/store/c9rbiwa8a0rvip450qgw6zx4r0vg2y12-libultrahdr-1.4.0
+URL: https://cache.nixos.org/nar/1v9abhj1sncsm39wl114wksqcbpqkljsnc9bl9hvlszf5fswpn4v.nar.zst
+Compression: zstd
+FileHash: sha256:0nfxg27ljxv8yvr2k8xi1j2iqd8rzpdwq73a9w98b074pym6g77r
+FileSize: 598441
+NarHash: sha256:1v9abhj1sncsm39wl114wksqcbpqkljsnc9bl9hvlszf5fswpn4v
+NarSize: 2980784
+References: 254b1mxrkhfykqrrw4fhzf4ks9scgm1q-libjpeg-turbo-3.2.0 myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 7r388mz4wv3pdkj4jscwh6c0jg9rsg1a-libultrahdr-1.4.0.drv
+Sig: cache.nixos.org-1:KG4V8+Wpl/m4pK8Eax7gxMmGfwiqZuG/O6BdkGBBxFe9ft6fLVIz4yg1rzh4D0a7KzytU+NqDtbhsr0/UyQ3CA==

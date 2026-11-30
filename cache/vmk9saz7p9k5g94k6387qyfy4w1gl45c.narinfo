@@ -1,0 +1,10 @@
+StorePath: /nix/store/vmk9saz7p9k5g94k6387qyfy4w1gl45c-xorgproto-2025.1
+URL: https://cache.nixos.org/nar/0gqvlsjizbv33205c95h0vap5b2s2pjmqvslpxw4ddva2jb798z8.nar.zst
+Compression: zstd
+FileHash: sha256:10jnnfq7ym76nans65w3bfbmfxbz8dx72sa5iw9k4vgbp7n3kk0i
+FileSize: 324517
+NarHash: sha256:0gqvlsjizbv33205c95h0vap5b2s2pjmqvslpxw4ddva2jb798z8
+NarSize: 1715192
+References: vmk9saz7p9k5g94k6387qyfy4w1gl45c-xorgproto-2025.1
+Deriver: ky3gkw61yfhpwbx71sr3dqpjdwm65jjp-xorgproto-2025.1.drv
+Sig: cache.nixos.org-1:qtnWa/Bf4HHtHvugd5EbxbumHfyTA2EJc82e5IMfF7DbpIPTtUtM+K87AzPYhEBHP0/48JJRqjqDIgLDV7TaAg==

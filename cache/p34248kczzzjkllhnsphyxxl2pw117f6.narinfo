@@ -1,0 +1,10 @@
+StorePath: /nix/store/p34248kczzzjkllhnsphyxxl2pw117f6-fftw-double-3.3.11
+URL: https://cache.nixos.org/nar/0x6ljs7y0n0y6268jrb26n4wl46gn3lhq9f5w05hhszrb7kq1d5a.nar.zst
+Compression: zstd
+FileHash: sha256:17vk9xqdc5syjqlcx2qirmsi9za7bda75a8jxvpnf6d2r6gcq5ii
+FileSize: 1591880
+NarHash: sha256:0x6ljs7y0n0y6268jrb26n4wl46gn3lhq9f5w05hhszrb7kq1d5a
+NarSize: 4073160
+References: myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib p34248kczzzjkllhnsphyxxl2pw117f6-fftw-double-3.3.11 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: r9fpw8fdnzx4y1fjasv0fwpgknqrmcdx-fftw-double-3.3.11.drv
+Sig: cache.nixos.org-1:xzkde5EoMbRnEkdY1TleVMG3IqI4yU39KE+UD4eiqKZQN5r1PxVOycemgpR087o5DM1prleLixlyWLR/xb9DBg==

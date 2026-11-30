@@ -1,0 +1,10 @@
+StorePath: /nix/store/xcv2rrfly0za0kdhzvmc0j2a6074zkib-sqlite-3.53.3
+URL: https://cache.nixos.org/nar/1sh2qg0ag1lqyh55yfyg09544ljdqnnlgmfc5ym83hx8n9856jzs.nar.zst
+Compression: zstd
+FileHash: sha256:1s4ri5w1kanxa0vnddnh9x20741bg97nj2sldhkvpsxa10j62c1a
+FileSize: 2285787
+NarHash: sha256:1sh2qg0ag1lqyh55yfyg09544ljdqnnlgmfc5ym83hx8n9856jzs
+NarSize: 6027056
+References: l3p6y554mkxi4vipnnp8809kxj0g1lyv-zlib-1.3.2 n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84
+Deriver: bynan2sv1c3hf88wvrqnp8yh2wz3rsnk-sqlite-3.53.3.drv
+Sig: cache.nixos.org-1:HNhRE7NCNQ+K57cCn+/Cr4jOg07xsyeNUpTMUDO+DAQ9ROZdanjsv2xpLIq3p62bugDbeGv9TG7SyTmnWR+OAA==

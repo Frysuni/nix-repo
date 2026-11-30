@@ -1,0 +1,10 @@
+StorePath: /nix/store/84xy4w9xamjkiiw2kbml67h414i8la4l-libgudev-238
+URL: https://cache.nixos.org/nar/1q1sq5p56i73mzfzymp2k31g13izg4yb4zn0njnqq52i5lysd8pv.nar.zst
+Compression: zstd
+FileHash: sha256:09pilkfb8f4bvwnj8r4zjn0s01m2nvf9vv5qzqmw5gf0rxhvfy05
+FileSize: 20762
+NarHash: sha256:1q1sq5p56i73mzfzymp2k31g13izg4yb4zn0njnqq52i5lysd8pv
+NarSize: 75024
+References: 5j2w6s0j5jnjdb07qcgka29lblnrszrf-systemd-minimal-libs-262 84xy4w9xamjkiiw2kbml67h414i8la4l-libgudev-238 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0
+Deriver: lbj3sb9iinqkgv5pa9ghj479d6n70sv9-libgudev-238.drv
+Sig: cache.nixos.org-1:SjJVpJnWY/2/+gGt5OTykyM7IghX73AZN5iUXGNGC7eslHI33SSjdUMoOST3EgApq53/UgyYLRNWm1HZ2kdOCA==

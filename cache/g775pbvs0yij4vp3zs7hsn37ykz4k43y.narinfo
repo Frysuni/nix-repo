@@ -1,0 +1,10 @@
+StorePath: /nix/store/g775pbvs0yij4vp3zs7hsn37ykz4k43y-gnutls-3.8.13
+URL: https://cache.nixos.org/nar/0jmk76167lllx423z611acn0mzrlyrwqa76mj2q7jn1cjm825hxh.nar.zst
+Compression: zstd
+FileHash: sha256:0mdjfjcjhap3awia12iqdn7zmqjx8802qs8w0zihk8lw68gcd2yr
+FileSize: 1384667
+NarHash: sha256:0jmk76167lllx423z611acn0mzrlyrwqa76mj2q7jn1cjm825hxh
+NarSize: 3793760
+References: 3nhl96asmphfb8j2fzjk6fl1irvv8lga-zlib-1.3.2 92ja7vd34akp38q0isl4hcniz5fm5njr-gmp-with-cxx-6.3.0 93hji1776aamdv6hngmg3kw1hk11bckm-unbound-1.26.2-lib g775pbvs0yij4vp3zs7hsn37ykz4k43y-gnutls-3.8.13 hd6qrzgv3g0079rb7xgkc58q17hxjygd-glibc-2.44-57 j1fp4l94knjbq1sjjgzbsdczp1iyw4cj-dns-root-data-2025-04-14 lp0rphjd5cqs0ilkd4by8klywxp8wq49-gcc-16.2.0-lib qjqqig86ibjsh68xw9hkp85as9f9z89v-p11-kit-0.26.5 qnlhmxlgaspnpan6l7b5a2f42nsazls7-libidn2-2.3.8 r5p32w6rxvrbh6n1sd64mz3ypzxc2mv3-nettle-3.10.2 v4vjqxppyslb8kb2cn9kyyyb0p9h8hhf-libunistring-1.4.2 w8iyjb51hmbzf852ir6mgwx1kqh07k8g-libtasn1-4.21.0
+Deriver: nkkacmkbr4wfmrpk0jhlaan75igyh8bh-gnutls-3.8.13.drv
+Sig: cache.nixos.org-1:gg1Ymk+eVa9eO+9T9jDmy6DfkKFLwYpWv0KNwV9cQ68T3omnVVx1m2MNAMnHp4Nud/DrLB6WnIrhtNlR+M06Ag==

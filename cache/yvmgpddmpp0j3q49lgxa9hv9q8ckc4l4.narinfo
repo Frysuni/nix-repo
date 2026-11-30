@@ -1,0 +1,10 @@
+StorePath: /nix/store/yvmgpddmpp0j3q49lgxa9hv9q8ckc4l4-pystray-0.19.5
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/1hv3dgi0a0j99kl68g5k0dfnn8fhjypcqmj65dbsikcc0wksrapy.nar.zst
+Compression: zstd
+FileHash: sha256:1hv3dgi0a0j99kl68g5k0dfnn8fhjypcqmj65dbsikcc0wksrapy
+FileSize: 82583
+NarHash: sha256:019g0v334vfvcn6in5462b6v9r2djn392qgg033hkinsggnl1cqb
+NarSize: 275616
+References: yvmgpddmpp0j3q49lgxa9hv9q8ckc4l4-pystray-0.19.5
+Deriver: wxk50w7jy48y895rs10n36gy6yq409ld-pystray-0.19.5.drv
+Sig: Frysuni-nix-repo-1:u36aCmkz9Kds5R0akJk4F8yTUO7MXma9jLkbhDRC35qz57Iby7LOgddg4KfRRglIf7Dzr75aAVCVOz8G4FqtBg==

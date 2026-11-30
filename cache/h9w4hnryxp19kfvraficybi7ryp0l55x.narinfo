@@ -1,0 +1,10 @@
+StorePath: /nix/store/h9w4hnryxp19kfvraficybi7ryp0l55x-libedit-20260508-3.1
+URL: https://cache.nixos.org/nar/10qlirdaxdsma7j2l6ilx21h7nddxblq70q76gs2gwfypirjykcq.nar.zst
+Compression: zstd
+FileHash: sha256:187kdg75p2g9y8kmaxi10q38cyzds7lg0b44h6j7ddqjy5ip7wm3
+FileSize: 127632
+NarHash: sha256:10qlirdaxdsma7j2l6ilx21h7nddxblq70q76gs2gwfypirjykcq
+NarSize: 277992
+References: h9w4hnryxp19kfvraficybi7ryp0l55x-libedit-20260508-3.1 hd6qrzgv3g0079rb7xgkc58q17hxjygd-glibc-2.44-57 w6aax1mjk2ybvhg6hbpckx2yv5xnqm73-ncurses-6.6
+Deriver: mrf2zg7c37lshf9wq3hasq8z2k13x2fk-libedit-20260508-3.1.drv
+Sig: cache.nixos.org-1:6tgBfhhymWT2kEUkSMfQWCaMekkmbznV4/0qjx8FEN8P79ZmAZ1bDXAe2JysvmWaKO1S6IZJpdfHcrX7Mw/6Bg==

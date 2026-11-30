@@ -1,0 +1,10 @@
+StorePath: /nix/store/p1idd0bmcakmdzpgk0pvmg24wd7kb4zi-libcaca-0.99.beta20
+URL: https://cache.nixos.org/nar/1h514lf0mav2kkxzhmhvmhw4hbvriysx6qyg89nipl67ngh0ah1s.nar.zst
+Compression: zstd
+FileHash: sha256:04g440733mgmkv9pyh1dfr6nr903kbngx9753g6rm25lqrw2xny5
+FileSize: 253167
+NarHash: sha256:1h514lf0mav2kkxzhmhvmhw4hbvriysx6qyg89nipl67ngh0ah1s
+NarSize: 910536
+References: adz753psjvfr4j597fprrh4p0cvjylx9-ncurses-6.6 kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14 p1idd0bmcakmdzpgk0pvmg24wd7kb4zi-libcaca-0.99.beta20 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: r3rsqv2hwfzm6mxkhdghl7hba7yfngxg-libcaca-0.99.beta20.drv
+Sig: cache.nixos.org-1:EHiicpCG6BGh9CAfOF/tD9QdphQ6f11nt/D30/hVxCXcYhtrnDz+hr1U6aPRnrsmA53z/5ilVc8dXxUBiKr2Cw==

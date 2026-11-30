@@ -1,0 +1,10 @@
+StorePath: /nix/store/pnxvd50raf8l2j8qx4cdpk6g5hp2fp7x-nspr-4.40
+URL: https://cache.nixos.org/nar/1prc1qz8zn5gsmhridbz0ww0xcc769567wgngcg0rw60nzikds4y.nar.zst
+Compression: zstd
+FileHash: sha256:1mm8zy5i32pri12r5ncwgma8rl7s7yg8hrqbkka42ma66ijqvn43
+FileSize: 161750
+NarHash: sha256:1prc1qz8zn5gsmhridbz0ww0xcc769567wgngcg0rw60nzikds4y
+NarSize: 374576
+References: pnxvd50raf8l2j8qx4cdpk6g5hp2fp7x-nspr-4.40 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: xx3ssg7fgp67c1a72ajdw8ln8dvnapah-nspr-4.40.drv
+Sig: cache.nixos.org-1:Tp1IBXV9HlBWSt455THDGxeW9iG4C1yQXmFWjjNZRg6D1DsZPh+n3rYCNU2kGGJGu2KpZOkVPGocVPuAh5YiAQ==

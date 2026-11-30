@@ -1,0 +1,10 @@
+StorePath: /nix/store/y0x03hfsmq1lmwgskh4w03vv5xxzbl4p-python-dotenv-1.2.2
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/0jy6xj1aalsxcff7s9spj7hhyh0mkh7sc2qgyfcnj94vw4gf38l5.nar.zst
+Compression: zstd
+FileHash: sha256:0jy6xj1aalsxcff7s9spj7hhyh0mkh7sc2qgyfcnj94vw4gf38l5
+FileSize: 44216
+NarHash: sha256:0s3hjvmh10ip8q77a888l7yp1jf9nnzxy269zm9x9haaqdm66cmy
+NarSize: 124576
+References: y0x03hfsmq1lmwgskh4w03vv5xxzbl4p-python-dotenv-1.2.2 yprcwha8bf8cag7kzbsiyfa180vm595w-python3-3.11.16
+Deriver: nv60w2hlp1lj3vbw7wnip17r1jwxp1r7-python-dotenv-1.2.2.drv
+Sig: Frysuni-nix-repo-1:RS1LVnntPXtOvfZgr6FA7DUDVU6WPiWMIlcFNoa4CFKITeGnxClL4kQOzm7UCk8XkNYJbYoetFY+N4u3KJANAw==

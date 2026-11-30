@@ -1,0 +1,10 @@
+StorePath: /nix/store/pccp92fz19awp8wl8ni89wb4pzc47r8x-elfutils-0.195
+URL: https://cache.nixos.org/nar/0nbb5nm3jms1nvi4i6rvc9a1ksl19ms639clmlx7azkn75n89g0n.nar.zst
+Compression: zstd
+FileHash: sha256:15aydhqjqsq2mgknnwwk995awz7k5g5nly700g3iz42wlh6m9w64
+FileSize: 859908
+NarHash: sha256:0nbb5nm3jms1nvi4i6rvc9a1ksl19ms639clmlx7azkn75n89g0n
+NarSize: 4324160
+References: 2a69456iqj6rzzc2ys7l2yypsv1w6l5m-zstd-1.5.7 3h4ifcg10i9j0kj5c0cmas23v15pc7cl-openssl-3.5.9 5n1qsd423q10dlscj3k4np04imfv4nm2-xz-5.8.4 930sd5x7lp8xnwvzk2fpzg5ffwbjgbcz-bzip2-1.0.8 kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 ny8j1b6r6m67jnid9dhjrwspkvh8gpg7-json-c-0.19 pccp92fz19awp8wl8ni89wb4pzc47r8x-elfutils-0.195 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 ykyk7ajsw31ybw4yq72pa4a6xp7jl3zs-curl-8.23.0
+Deriver: 5zrwx3jpxlk6f23wnivikwg689g007b1-elfutils-0.195.drv
+Sig: cache.nixos.org-1:yJKF8JoG1w7FfL0gDsHOvUmF3kDVzjCYrLfpkLXMf5KBEnhRjBLAfbgSkGSL/1WImcDziD1b4Kjf16LnL85pCQ==

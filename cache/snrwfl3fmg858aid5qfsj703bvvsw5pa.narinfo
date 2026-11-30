@@ -1,0 +1,10 @@
+StorePath: /nix/store/snrwfl3fmg858aid5qfsj703bvvsw5pa-openresolv-3.17.4
+URL: https://cache.nixos.org/nar/15vx8kcwhh938diwb6xc1jqvlkk9q945m9dxy0qdi399ihhda85h.nar.zst
+Compression: zstd
+FileHash: sha256:1xnjwdpnlsq7068n7b5pxqs3k80710yy8v1r8rjzval0wmclcvpm
+FileSize: 28087
+NarHash: sha256:15vx8kcwhh938diwb6xc1jqvlkk9q945m9dxy0qdi399ihhda85h
+NarSize: 86184
+References: 8rl3icp3pgbbg6kmc145g7hb9cd78cp0-coreutils-9.12 h7s2nblqhmqk4slx3nkq82v7qzh14a5i-bash-5.3p20 snrwfl3fmg858aid5qfsj703bvvsw5pa-openresolv-3.17.4
+Deriver: h064k2b8lxfajqy6iajsd6lpxzkyy0cj-openresolv-3.17.4.drv
+Sig: cache.nixos.org-1:fchZuEf5A8PyawpdpEvQ63I8lqSSbC09OjPaXvTxzUi2zhrn2QmzWnyaIChKGLDE1TpYCZNDentesSJRH/NnAw==

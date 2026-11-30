@@ -1,0 +1,10 @@
+StorePath: /nix/store/jwyvw11c6943vss7idigzz3kz76i0m2b-shadow-4.20.3-su
+URL: https://cache.nixos.org/nar/0mnvmkid54bkpb466vqfxls55p3ibkxvgh0llhgjngq2km4a0dw2.nar.zst
+Compression: zstd
+FileHash: sha256:19qb82rh85pmixw3h6grmcnyjqwdqj872qcs53cawa074h8wdcd1
+FileSize: 23599
+NarHash: sha256:0mnvmkid54bkpb466vqfxls55p3ibkxvgh0llhgjngq2km4a0dw2
+NarSize: 66824
+References: 2lm7ds4yw7m4gzmxxd2j7w9zsnlrxgpc-tcb-1.2 4vdll3ayvj82s2x722w9jzh1vqh6qj6p-libxcrypt-4.5.2 71x9j34qp7zj8awfcnmhvnna4m1qsx78-libbsd-0.12.2 7jik7skaxj1m75kjryzzybk7s9g23g5h-shadow-4.20.3 ajn83h1fdvxjv69fg1fpi6wcmhbkmzh3-linux-pam-1.7.2 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: g2m1i7smkfvvnfa5sijmjbaa6gxymz1i-shadow-4.20.3.drv
+Sig: cache.nixos.org-1:afOTHMtJZOR6ecFLER47V8mUHvgDsDyYvq4ztkMzzydnClNcQkzJt7nnojeWwrOu0nVjo8GrQz7duUdL9G3kDQ==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/2qa7rjvxjs97lidvc9d0hqwmz60djml7-unrar-7.3.2
+URL: https://github.com/Frysuni/nix-repo/releases/download/onlinefix-linux-launcher-2.7.1-52413b92fe4f37d5e283/0srh6zfgw6d991l6c15algqrji0nf5kf7x512wz4al0lr5hxblrd.nar.zst
+Compression: zstd
+FileHash: sha256:0srh6zfgw6d991l6c15algqrji0nf5kf7x512wz4al0lr5hxblrd
+FileSize: 337959
+NarHash: sha256:0pka4ivvzx4n5vrqajsxq7qwl2hn83sxw5w21wmzndfg60800c4h
+NarSize: 1002400
+References: myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 79wbyw0r8j6x6hgwspakbhp9038p2ivs-unrar-7.3.2.drv
+Sig: Frysuni-nix-repo-1:mhNGqUFcVFmjSS7t1IWK0rABcpdco0GZhBKxKL9/RGnzoSQkphgsgcPKOEyXQTU4coeefE7Hu25ZqW3EiGKPAg==

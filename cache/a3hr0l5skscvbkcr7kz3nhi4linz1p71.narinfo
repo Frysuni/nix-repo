@@ -1,0 +1,10 @@
+StorePath: /nix/store/a3hr0l5skscvbkcr7kz3nhi4linz1p71-glib-2.88.3
+URL: https://cache.nixos.org/nar/0kp4fipfg69cyhdmvnpn7yfrhz92kh89pvfgxm18xskmyvmc53rg.nar.zst
+Compression: zstd
+FileHash: sha256:1p3jv4n51fcky0vjzfd3rf31w34mvvr133gnjhqskgbvf1190fci
+FileSize: 4133461
+NarHash: sha256:0kp4fipfg69cyhdmvnpn7yfrhz92kh89pvfgxm18xskmyvmc53rg
+NarSize: 16119128
+References: 17xmg38m60inc59az3frp540ccrwn2r8-util-linux-minimal-2.42.2-lib 88rpjhka2v8d01frjnsl6chvlv9lnvjc-libselinux-3.10 a3hr0l5skscvbkcr7kz3nhi4linz1p71-glib-2.88.3 cj9443b6ljpw3pzxa3x3ck7vrig9kkc0-pcre2-10.47 n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84 wb232z007b8qynidq89lli8lb2c4q0r4-libffi-3.8.0
+Deriver: sj74f0nffm0l1h1k1ynb9z9fp86m4ac2-glib-2.88.3.drv
+Sig: cache.nixos.org-1:fBiZw+aj24gLYUFAb+IHs5MLzVj8gi8TOHyaC+gBGgrU+RxcSw8mM4VUGIaTafNOKYCo5I4n7crt6zo6hAhEDA==

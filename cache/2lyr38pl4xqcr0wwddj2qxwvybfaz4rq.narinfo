@@ -1,0 +1,10 @@
+StorePath: /nix/store/2lyr38pl4xqcr0wwddj2qxwvybfaz4rq-soupsieve-2.8.4
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/0qrplp67c8by5c7hcqp402rfb3xxbbafc4w3407si9y2dnbgmpr2.nar.zst
+Compression: zstd
+FileHash: sha256:0qrplp67c8by5c7hcqp402rfb3xxbbafc4w3407si9y2dnbgmpr2
+FileSize: 101520
+NarHash: sha256:0v2gf6wpsr5jrkdicy1pfs63z5hhmix194dvn0pnch435q3vpy21
+NarSize: 326288
+References: 2lyr38pl4xqcr0wwddj2qxwvybfaz4rq-soupsieve-2.8.4
+Deriver: yfa50y8rags2xjn0mpar23w756hng41b-soupsieve-2.8.4.drv
+Sig: Frysuni-nix-repo-1:I8PsIod/X9+WOC71/CSEy1u8SZ6lMIHSL4NTnfuRZR0l9ARGUV50cHMv4B+zmGfA/xdfWOZUoDC5e/kv150qAg==

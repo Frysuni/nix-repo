@@ -1,0 +1,10 @@
+StorePath: /nix/store/dhqsy67cw5cid7dhah87gdrjhkd346b0-openssl-3.5.9-bin
+URL: https://cache.nixos.org/nar/0svr81vssgaylmd9ax6zdzpyywhg8mccggcpxqi9cy3n9hr7z34h.nar.zst
+Compression: zstd
+FileHash: sha256:0j6g86ms3d7c1cfzhg8s8b0dc9p0ilnh55jxmlx48lx85naqws8a
+FileSize: 488305
+NarHash: sha256:0svr81vssgaylmd9ax6zdzpyywhg8mccggcpxqi9cy3n9hr7z34h
+NarSize: 1317224
+References: 3h4ifcg10i9j0kj5c0cmas23v15pc7cl-openssl-3.5.9 dhqsy67cw5cid7dhah87gdrjhkd346b0-openssl-3.5.9-bin r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: p6zdpdh0f2xv391pzhwxhb2kiqmwlqa7-openssl-3.5.9.drv
+Sig: cache.nixos.org-1:G5H1fPinjlDkTSnEIwvcDPk5x5G/T+P20RXmMClM8xYIR5zgOMtP+0SR+H9K6p8k2w+mLeakbv7GQNDBPDGlCw==

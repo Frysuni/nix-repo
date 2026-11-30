@@ -1,0 +1,10 @@
+StorePath: /nix/store/lfm00fnq66xfgbn099vqckabyl5jllz6-bash-interactive-5.3p20
+URL: https://cache.nixos.org/nar/05dqwb9wz9nmmi0b93lv9cc4c4gw4f2hzqg1bzgrwxwlpcqsdbcr.nar.zst
+Compression: zstd
+FileHash: sha256:1qw81pxhpqyx74j17z2jf67sv61y2h7szd859acsqqn359dyfvxk
+FileSize: 1656738
+NarHash: sha256:05dqwb9wz9nmmi0b93lv9cc4c4gw4f2hzqg1bzgrwxwlpcqsdbcr
+NarSize: 7444592
+References: adz753psjvfr4j597fprrh4p0cvjylx9-ncurses-6.6 ga33b6wdnwl7lzkizgxfs9fraramsajy-readline-8.3p3 lfm00fnq66xfgbn099vqckabyl5jllz6-bash-interactive-5.3p20 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: kflvs7jxvlz0ipa80jxkn0dpgngnn53s-bash-interactive-5.3p20.drv
+Sig: cache.nixos.org-1:xzRNheSjR6Zx2xQS4InHfIg4wAv2vY9/HPRHJpCj9RQ04XJRqaA2WcxdlKeczVvP3AwzAx28/Mbomrhd0yUUBg==

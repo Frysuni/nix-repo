@@ -1,0 +1,10 @@
+StorePath: /nix/store/pi780wawqhdq6ynm5jxw92q087igq8c2-ethtool-7.2
+URL: https://cache.nixos.org/nar/03dbky4icx3qsv90ki44xr9vx0a8csaiqzny6nyci62yn9amrhl3.nar.zst
+Compression: zstd
+FileHash: sha256:0b57cmygklm8dr34f2ijfnqj1js8wj29xybfb1mm6bzvq71y86cn
+FileSize: 382533
+NarHash: sha256:03dbky4icx3qsv90ki44xr9vx0a8csaiqzny6nyci62yn9amrhl3
+NarSize: 1134112
+References: jrv8c12l249m8xacb6vbgsbjzjk1z79h-libmnl-1.0.5 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 97vxc3n4f9ry4vcvk728ik9p84i35s38-ethtool-7.2.drv
+Sig: cache.nixos.org-1:HTGD9fWHoAJZHRbdnNSBuT5u2r4X+lNfExL1NfPvNJ78FSkwNtxKdAMy/UiI3Sn2/8dMsNtaW6DvGXKZZS/iBQ==

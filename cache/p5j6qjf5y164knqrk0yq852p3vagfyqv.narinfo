@@ -1,0 +1,10 @@
+StorePath: /nix/store/p5j6qjf5y164knqrk0yq852p3vagfyqv-cabextract-1.11
+URL: https://cache.nixos.org/nar/1kqiy7rm95k8xv7yjmxaaqamqgxz3gkk6944a48cx7kmjivadiy9.nar.zst
+Compression: zstd
+FileHash: sha256:0dprcfi2h26ccbbpsvyz34fl89nvpmrjy7cgswm44ch7l8kn85iq
+FileSize: 46588
+NarHash: sha256:1kqiy7rm95k8xv7yjmxaaqamqgxz3gkk6944a48cx7kmjivadiy9
+NarSize: 90704
+References: r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 07ajhc26xkirg8p9mdww50zybc128z37-cabextract-1.11.drv
+Sig: cache.nixos.org-1:CXXn5qBe9NDzoE1HVXUw2bqV6fT8KX8GDq1HH1a2qublYfV+oe/mNO8s0l84qmvap2JKcirv0V47eM6ivAn/CA==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/r9y52b25068r9yjphsczsxpkhpqxh70l-pango-1.58.2-bin
+URL: https://cache.nixos.org/nar/0hvyfc9663xvfvg64f4xapxnya4bs2pp5gvpk6svdf8i54y7mqam.nar.zst
+Compression: zstd
+FileHash: sha256:0dk3gf09jyyxgbfgmyv57k5pgsg2jjy9nh5fbybwdsg62abr7lgg
+FileSize: 43253
+NarHash: sha256:0hvyfc9663xvfvg64f4xapxnya4bs2pp5gvpk6svdf8i54y7mqam
+NarSize: 138584
+References: l4cxxsx2zpmwm275wck1pmcl4g98dsy2-harfbuzz-14.5.1 nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14 qz6h0r7f1jwa8dv10jz6n7wjwk9s4v9k-pango-1.58.2 r020s04y8608q03ayybg2kssia1jc9z2-cairo-1.18.6 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rbppbs3qnv7as8wnz7mn5h4wx0wjq4yn-fontconfig-2.18.3-lib rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0 xq1ghdipcm4b86qpbrkscqiaswlmcdzp-libxft-2.3.9
+Deriver: 20arz84q1a4jcl4q22xwhjr2r3r5g3y8-pango-1.58.2.drv
+Sig: cache.nixos.org-1:NrBN1QguALGr7olm+Q9ZEVCbxserEB+cPN4q+CJ9H/qprAhVt8U/LILHuunfXWODJnp0kRTcjm5o8j+0h7X4Cg==

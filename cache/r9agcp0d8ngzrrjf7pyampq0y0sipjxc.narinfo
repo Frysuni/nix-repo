@@ -1,0 +1,9 @@
+StorePath: /nix/store/r9agcp0d8ngzrrjf7pyampq0y0sipjxc-publicsuffix-list-0-unstable-2026-08-14
+URL: https://cache.nixos.org/nar/1x57fkgwj059x4ymcbv0bki0lviv1sqyb045rsz1wyxbqmj0hp38.nar.zst
+Compression: zstd
+FileHash: sha256:07dmhwqjw0imhkw2v1wn7m2rp7wqq10rwjj5c4x7dj1vf52hvgh0
+FileSize: 94375
+NarHash: sha256:1x57fkgwj059x4ymcbv0bki0lviv1sqyb045rsz1wyxbqmj0hp38
+NarSize: 337912
+Deriver: vf18vkkfm7wry19vxk7dv8pfr3pj48w9-publicsuffix-list-0-unstable-2026-08-14.drv
+Sig: cache.nixos.org-1:0musN74tz8TfRMboICwt15UYYyfZy3R3gCTgU05Q/QcWeCs7tWeIuT+XdebIrxQW/oBDiFMTAf40tmXUrg8/CA==

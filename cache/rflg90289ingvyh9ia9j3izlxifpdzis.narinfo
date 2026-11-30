@@ -1,0 +1,10 @@
+StorePath: /nix/store/rflg90289ingvyh9ia9j3izlxifpdzis-mpg123-1.33.7
+URL: https://cache.nixos.org/nar/0dfh6m8s2yc9yjw3prn15slyymsgzr757v97hnycsahji7fc8xfd.nar.zst
+Compression: zstd
+FileHash: sha256:04b3miyf3jhnrr3dyx7ha5gckm8m0f79w3wa3p2wqv8ysxa7999g
+FileSize: 526905
+NarHash: sha256:0dfh6m8s2yc9yjw3prn15slyymsgzr757v97hnycsahji7fc8xfd
+NarSize: 1205896
+References: 4anfh4wyg0bckkj4h29lda6n5v7kq6hh-alsa-lib-1.2.16.1 kvm3ixhh24wzgws7fk50vb4zqh5hzcqp-libjack2-1.9.22 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 r645g67lgfmnzxkx46dllaw526r4a72v-libpulseaudio-17.0 rflg90289ingvyh9ia9j3izlxifpdzis-mpg123-1.33.7
+Deriver: k4lk93hznr66imal54dg8fh3nzsqhxrz-mpg123-1.33.7.drv
+Sig: cache.nixos.org-1:irse6YUzAjd4GT2KwKt2xpvQp3c5oA4SwWgDhJLsGkMWwTctELEQ1qSEs9sKMlFoAXkxl+imoepp+2nlWj+pDw==

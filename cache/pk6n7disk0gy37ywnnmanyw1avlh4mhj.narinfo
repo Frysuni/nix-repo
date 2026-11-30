@@ -1,0 +1,10 @@
+StorePath: /nix/store/pk6n7disk0gy37ywnnmanyw1avlh4mhj-openjdk-25.0.5.0.3+1
+URL: https://cache.nixos.org/nar/0mb8aj80wnp63pyd0bmsbkwaphfhc8w19lnjyk5m6pcd0ri8lbyn.nar.zst
+Compression: zstd
+FileHash: sha256:0qch16qc0jwgzf1lcw2m1j806aziq2a36xfsvm8p7vl2if5x8qc3
+FileSize: 482763654
+NarHash: sha256:0mb8aj80wnp63pyd0bmsbkwaphfhc8w19lnjyk5m6pcd0ri8lbyn
+NarSize: 688386920
+References: 254b1mxrkhfykqrrw4fhzf4ks9scgm1q-libjpeg-turbo-3.2.0 28z11yz990sjcd8hh73r66mfk3mc4gab-lcms2-2.19.1 2nxx4nyf7i5a9gbcq7wm6qy9bhx5c6by-libxtst-1.2.6 4anfh4wyg0bckkj4h29lda6n5v7kq6hh-alsa-lib-1.2.16.1 5v5157x6b5s80yin21mzbrr7iqc566sp-libxinerama-1.1.6 92ymwd3gpjn4gf4gs9rhddmy3wi4zsb4-freetype-2.14.3 cyhr3klhvaggc0bcqqb67b25ly33bgfg-libxi-1.8.4 d7pn11xv3qyfdfx33fgwvcqlnxhlnhpj-libpng-apng-1.6.59 ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7 kfsjrlmpvyxha1xfpkl9w38zykkz194a-file-5.48 kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 lymi4f7x5f54mwc8hhj5cpg0n8z82jaz-gtk+3-3.24.52 mwyp302dp3vc6r5dysnv3zb4m5py9gl5-cups-2.4.19-lib myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14 pk6n7disk0gy37ywnnmanyw1avlh4mhj-openjdk-25.0.5.0.3+1 qk6cz4ba571znqrsyhma192y8h50yi05-gcc-16.2.0-libgcc r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rbppbs3qnv7as8wnz7mn5h4wx0wjq4yn-fontconfig-2.18.3-lib rfqdjviny2xms6x4pfxxcvvpbc1947lm-set-java-classpath-hook rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0 rqq907s6kn0d7b2n737c5v6qqgbp5p8x-libxrender-0.9.13 s50a95k9yig5a9y1v014yg47kj0cy638-libxrandr-1.5.5 w4cjyk294i1h68z75z46dgws7hmma7m6-giflib-6.1.3
+Deriver: x7bhvq3s7jvrzxshdvmjm99n0a69lj2l-openjdk-25.0.5.0.3+1.drv
+Sig: cache.nixos.org-1:YeXS/Fi5fs99lC7eIsqXknzonDILdvyFPWAUMMDiGFBihcYhnNB8IiLDo1r6FrVQqsxW/PE05P075Pofp9c1DA==

@@ -1,0 +1,9 @@
+StorePath: /nix/store/wg1aklasnh70fk2b39nsgw7rx45lcjxm-djvulibre-3.5.30
+URL: https://cache.nixos.org/nar/10xj3jc4y29mckri5k7lmck3zl4b6x2pz3wzyfiz665cw5yln3qz.nar.zst
+Compression: zstd
+FileHash: sha256:0ysxsjp8a19kjs1a3sxv3hi94j7fv7cf3czvlrqlrkhl0z97xgsn
+FileSize: 139385
+NarHash: sha256:10xj3jc4y29mckri5k7lmck3zl4b6x2pz3wzyfiz665cw5yln3qz
+NarSize: 405680
+Deriver: mwhilyx0s8z96gw5jdrq0fnhhfxvy4sb-djvulibre-3.5.30.drv
+Sig: cache.nixos.org-1:22cr1hMXx++iqxfvJUrn5gsG3Y7/7zdBH0rSAY6RUDM5LSUSDaHLvsO8IMr2aNvDP2ltPHA6/BHf0kYBDRDVCQ==

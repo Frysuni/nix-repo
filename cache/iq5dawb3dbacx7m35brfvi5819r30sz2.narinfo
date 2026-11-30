@@ -1,0 +1,10 @@
+StorePath: /nix/store/iq5dawb3dbacx7m35brfvi5819r30sz2-perl5.42.3-Net-DBus-1.2.0
+URL: https://cache.nixos.org/nar/11z688r55zfi9mzvfbf1h087kky4fj9csj1hd8fg7ka7gkw9gal4.nar.zst
+Compression: zstd
+FileHash: sha256:0fiqswykinf8z7ckcrggjp15i0gh4l3my1f9151msli4jbrviyqx
+FileSize: 93455
+NarHash: sha256:11z688r55zfi9mzvfbf1h087kky4fj9csj1hd8fg7ka7gkw9gal4
+NarSize: 472296
+References: iq5dawb3dbacx7m35brfvi5819r30sz2-perl5.42.3-Net-DBus-1.2.0 qbv74lpzb7i6zkv1kd3wzm7i758vmn1v-dbus-1.16.2-lib qxsgf6s93kxv3gchswnglnnbciz37bpj-perl5.42.3-XML-Twig-3.54 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: ryzknnf0aq2vp36wr7hq007ary349paf-perl5.42.3-Net-DBus-1.2.0.drv
+Sig: cache.nixos.org-1:Gg5XqQKWdqvwvAyro2dX8kclhydY/Mfx79Op5JnI0nIHHGdYJLOLbZnVyC4Amio94lZGATlgCCRTKN9BKtlmBA==

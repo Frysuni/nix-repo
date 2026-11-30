@@ -1,0 +1,10 @@
+StorePath: /nix/store/pnha1h2g3axz66nmyp9kw2yrzy876wyd-libidn-1.44-bin
+URL: https://cache.nixos.org/nar/1nczb8wgppb0mlvhks38fb48cqysz36l2n4fv4608c9c8pj9nvhm.nar.zst
+Compression: zstd
+FileHash: sha256:15lj0w8xh2p75rdx3aan9pb4sdsj2ag275i8wvk74qnchjc5adib
+FileSize: 17401
+NarHash: sha256:1nczb8wgppb0mlvhks38fb48cqysz36l2n4fv4608c9c8pj9nvhm
+NarSize: 48072
+References: 153p0zwj3a9llh1ihc0fayzscwk9a1jp-libidn-1.44 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 329lrfjic579wr03bb38swwspjb72fql-libidn-1.44.drv
+Sig: cache.nixos.org-1:ufoDgacZEEKl57iCxkZ6fWBQ/5GKWMCGRdXbstIT9wAdQprzgWnfCHl9pN20sAUs4ZoaqqThjGML0m5EzgFtAg==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/liwzpwmsi4l4qaf9b3m8p8kf10p6dv1p-steam-run-1.0.0.87-bwrap
+URL: https://github.com/Frysuni/nix-repo/releases/download/onlinefix-linux-launcher-2.7.1-52413b92fe4f37d5e283/0nlmn5j7fljdlpdbap055k5p4w9kng2kga5zpv4fy2xcjbmrd1sv.nar.zst
+Compression: zstd
+FileHash: sha256:0nlmn5j7fljdlpdbap055k5p4w9kng2kga5zpv4fy2xcjbmrd1sv
+FileSize: 2533
+NarHash: sha256:0yxsljx8pjc3rd0cm0hgjrj4dcfa11s986x637fxsk4nyvi0pk1i
+NarSize: 6224
+References: 5gav6ri0cal7sipn8a3wi44bkp3bq1z0-container-init a50ml7za6h61m4mv4cdbvkl33c6sx5yn-coreutils-9.12 hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20 hd6qrzgv3g0079rb7xgkc58q17hxjygd-glibc-2.44-57 m50dfhnbbqpvj79i444kcdd2zsfwr4hk-bubblewrap-0.13.1 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 r662z0d7f486s9lly87n30akvdf0v1d0-steam-run-1.0.0.87-init wymqn4hg3dq8f62qf380imbizi2kxcmy-steam-run-1.0.0.87-fhsenv-rootfs
+Deriver: rdb9ly22n6j6v31zs47bx6c5rdgwr92a-steam-run-1.0.0.87-bwrap.drv
+Sig: Frysuni-nix-repo-1:Ju+hvhOFKhTfChhXLY+mmdkaS1T1WA/a7ZMelZ4lQJbJZrQPDQb/kV3FlHDFOEiAAqgVryd8qNDK5WYy0M7jDg==

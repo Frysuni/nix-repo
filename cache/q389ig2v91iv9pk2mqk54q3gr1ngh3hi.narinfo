@@ -1,0 +1,10 @@
+StorePath: /nix/store/q389ig2v91iv9pk2mqk54q3gr1ngh3hi-steam-run
+URL: https://cache.nixos.org/nar/1s704psgd8m85n2h0y3hglychv5ax2n3x6fdary1vfmzvyamw7qx.nar.zst
+Compression: zstd
+FileHash: sha256:0h3xfi2yd357d541g88z2nmaziinb3jh8bw5ff8dnbh35jw7mcbi
+FileSize: 236
+NarHash: sha256:1s704psgd8m85n2h0y3hglychv5ax2n3x6fdary1vfmzvyamw7qx
+NarSize: 312
+References: hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20
+Deriver: k56yap1cc0pjlnj5mby3j201i8b0ii99-steam-run.drv
+Sig: cache.nixos.org-1:+pGygYDI/419EcGSrIbWnDdZ5fvllRsVId5cBN4U+EVJZmIReAsBq7Ou787nR/GUDYMJi/X6gJCB9Xh0kjIcDg==

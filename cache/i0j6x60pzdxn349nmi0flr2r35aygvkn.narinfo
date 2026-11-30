@@ -1,0 +1,10 @@
+StorePath: /nix/store/i0j6x60pzdxn349nmi0flr2r35aygvkn-jq-1.8.2
+URL: https://cache.nixos.org/nar/1ckg1idys59k53schc4bihchi6g052vwx7nf7dn5kmbklk53vvkn.nar.zst
+Compression: zstd
+FileHash: sha256:009rsmqi5p8gqgp2jjgbjwhxrl2ycrx1vxapfqbjyyfx7y7xk2s9
+FileSize: 207492
+NarHash: sha256:1ckg1idys59k53schc4bihchi6g052vwx7nf7dn5kmbklk53vvkn
+NarSize: 458776
+References: 9dz2ajm9m4hbxkp35slgkiihbdzgh9ja-oniguruma-6.9.10-lib i0j6x60pzdxn349nmi0flr2r35aygvkn-jq-1.8.2 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 8ydjymrq0hlzxz7c1h1r1qsa19iw8js6-jq-1.8.2.drv
+Sig: cache.nixos.org-1:Iki6a/rSot1kFO4LYyy46haz9Bp1LWLF443nbs/XraEfdSdUGomGIwNwJYe++MOg8zNczaTbfPAqeOP+Hl47Aw==

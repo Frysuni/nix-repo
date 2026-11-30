@@ -1,0 +1,10 @@
+StorePath: /nix/store/68bjb69rvvs3q68pyzpxc6l9ziwv310k-gupnp-1.6.10
+URL: https://cache.nixos.org/nar/1vy6sw1x35ia38h7lwm9d5wz3i25v9dn3fdfj8hkj2dlgn30bsmq.nar.zst
+Compression: zstd
+FileHash: sha256:0qm0lx48i532fzzh8l7w750hwd6vw43cigmklx1mflcx9cjwqgr1
+FileSize: 123342
+NarHash: sha256:1vy6sw1x35ia38h7lwm9d5wz3i25v9dn3fdfj8hkj2dlgn30bsmq
+NarSize: 361192
+References: 68bjb69rvvs3q68pyzpxc6l9ziwv310k-gupnp-1.6.10 dwrskfk76k1025ihwh43w4210isqk5wv-gssdp-1.6.6 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0 srd6l83hc8dr35kbnll2cpwhpr44sbcn-libsoup-3.8.0 wa7a9r7b6asfir8r8wdp7wbzx3dj8qhm-libxml2-2.15.4
+Deriver: awwpqblxal6jz50hwaps291yz0a6zxm8-gupnp-1.6.10.drv
+Sig: cache.nixos.org-1:U8YvQnCpLIwpPHjw7rSyuL+Muz2nz5KZJO6MdewHFWVL4IM0Xgk9L6ZzswB2FgBotB+3CipmoqddnHOOL/drBg==

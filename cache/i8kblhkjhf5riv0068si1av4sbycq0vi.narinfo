@@ -1,0 +1,10 @@
+StorePath: /nix/store/i8kblhkjhf5riv0068si1av4sbycq0vi-libapparmor-5.0.2
+URL: https://cache.nixos.org/nar/06r2zn1syx5cypfppb2fnbz7ma9gq9mn2pilp87k0jk0x3c4b5zj.nar.zst
+Compression: zstd
+FileHash: sha256:01x80yja39ibldc3jnafk794bbcsx9ihck5nfwy8fhcvh0fn2gs2
+FileSize: 180153
+NarHash: sha256:06r2zn1syx5cypfppb2fnbz7ma9gq9mn2pilp87k0jk0x3c4b5zj
+NarSize: 626360
+References: i8kblhkjhf5riv0068si1av4sbycq0vi-libapparmor-5.0.2 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 2hl4kiwa3b90w2i934p0k2qxm0bjvihv-libapparmor-5.0.2.drv
+Sig: cache.nixos.org-1:PyivIXzfZCZsLFinCGsPvX9X2P61RVybzBnKJ4lKyXaTRntpaYQkSjEOw5CC3gNVeNcvKxHpKpgrVrHTbzIOBA==

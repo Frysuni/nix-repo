@@ -1,0 +1,10 @@
+StorePath: /nix/store/5lqymc67jcb3jwir3ymk79g7gcbinvja-libraqm-0.11.0
+URL: https://cache.nixos.org/nar/084lkpq09vkc4yj541p75h1pqxpq3rj24fpsk6mqiw5ldi0kkqv3.nar.zst
+Compression: zstd
+FileHash: sha256:0h38kdgx2m57473gavhffmkjvmkscnx7ypxf5x123ycdx6xsd2g3
+FileSize: 23801
+NarHash: sha256:084lkpq09vkc4yj541p75h1pqxpq3rj24fpsk6mqiw5ldi0kkqv3
+NarSize: 57344
+References: 5lqymc67jcb3jwir3ymk79g7gcbinvja-libraqm-0.11.0 6v9lkf7a07n9v3yva5mw6nhjzbv0d9k0-fribidi-1.0.18 92ymwd3gpjn4gf4gs9rhddmy3wi4zsb4-freetype-2.14.3 l4cxxsx2zpmwm275wck1pmcl4g98dsy2-harfbuzz-14.5.1 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: mbhgr4snz13a1pcbk386sxl6npbq77p8-libraqm-0.11.0.drv
+Sig: cache.nixos.org-1:O8DOkMhCmXesuJwTTrUuT0LXBhNggDsa6RyQvdBH4UrpCKqmwh8WRfhL3KcdqIG46OSdzMBpRAnWWwDJEQJDCg==

@@ -1,0 +1,9 @@
+StorePath: /nix/store/rfqdjviny2xms6x4pfxxcvvpbc1947lm-set-java-classpath-hook
+URL: https://cache.nixos.org/nar/150qy2q5j8a4fcn6j54lhcbpml0zammb6wfy0wfac673490i8033.nar.zst
+Compression: zstd
+FileHash: sha256:0v4b50nc4hgs061f8p25rw6x4xarqh77yl91sq0drpmfgjkwml4b
+FileSize: 347
+NarHash: sha256:150qy2q5j8a4fcn6j54lhcbpml0zammb6wfy0wfac673490i8033
+NarSize: 792
+Deriver: mw0flyka9dvjp64kbdzqdr2yrqaybb82-set-java-classpath-hook.drv
+Sig: cache.nixos.org-1:znDRpI3TR48AM37y9TKAB3w5IbzDIJsNlaLU6vsc2kiIF9jEXZHyBv1SZwHUcztGUM+g6UfjWGYFpDNUN5BwDw==

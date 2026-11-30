@@ -1,0 +1,10 @@
+StorePath: /nix/store/wgx3k60g8na3mva33k630p3mmmfhgcxi-lz4-1.10.0-lib
+URL: https://cache.nixos.org/nar/19pqifdqia8gybkkln43fjjgmni2xcvw89azrvw2lldx7yjhw1fc.nar.zst
+Compression: zstd
+FileHash: sha256:1j26qqwnl92mjh3gm77wfic4y3xrbq8f01isqkzanlnj4cgp7fhs
+FileSize: 93872
+NarHash: sha256:19pqifdqia8gybkkln43fjjgmni2xcvw89azrvw2lldx7yjhw1fc
+NarSize: 196424
+References: hd6qrzgv3g0079rb7xgkc58q17hxjygd-glibc-2.44-57
+Deriver: 4620i313g1212jdyq87g53y2hf05h972-lz4-1.10.0.drv
+Sig: cache.nixos.org-1:izsaddmds5DNmv46hKTQC7TRHwVb4EDhoDB4CAtkeHEfIpZtsZ14x0gau4O8fNVNyf3gBit89O9p2RwzbyYVCw==

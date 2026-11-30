@@ -1,0 +1,10 @@
+StorePath: /nix/store/9l2yid960i5dssh6q8glzqly4983cff0-onlinefix-linux-launcher
+URL: https://github.com/Frysuni/nix-repo/releases/download/onlinefix-linux-launcher-2.7.1-52413b92fe4f37d5e283/025gdh4d6plplspmqvlmxjh7g8z0rmmiwm7xbk5ginwz0vfahh43.nar.zst
+Compression: zstd
+FileHash: sha256:025gdh4d6plplspmqvlmxjh7g8z0rmmiwm7xbk5ginwz0vfahh43
+FileSize: 863
+NarHash: sha256:1qvfnrmk7plchn1h2qq57g4y51wr1zrxi96ajm3bqzdmsicnzcbh
+NarSize: 1608
+References: 1a72kbgcs88hzjiqsrb26z3r7h6y4rrz-aria2-1.37.0-bin 2p4fm5lwgb7nqblq8rgmw67l711dn32i-winetricks-20260125 2qa7rjvxjs97lidvc9d0hqwmz60djml7-unrar-7.3.2 8ndp2rxpv8w7vlgqx438rvb2hgil2fkv-OFMELauncher.jar b18xmfv4zvbf4pk11mw4if0i4905smxd-steam-run-1.0.0.87 g02x8w554zwgflvm6fdnafqzzkrhh3rp-ffmpeg-9.0.2-bin hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20 lymi4f7x5f54mwc8hhj5cpg0n8z82jaz-gtk+3-3.24.52 nhl2x86nicpb25kgg8m3r76bmyly7196-icoextract-0.3.1 w1ygx01imlfqdyggsnlgby7nw2jwz154-liberica-jre8-full-8u514-5
+Deriver: 729r6dib6q88w0y61q01dncqpzbm5lfw-onlinefix-linux-launcher.drv
+Sig: Frysuni-nix-repo-1:7uqB1ynlF3ScW15DSX7HlrPxlu7/Glbtqch6UViJwPFBOL+qmGxZjucdFIJbwXk2fd3kHMPeGYDVBg3oXFTQBg==

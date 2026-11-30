@@ -1,0 +1,10 @@
+StorePath: /nix/store/jrip5d2719b1dppri6gwbfv42ipvqwfg-gst-plugins-ugly-1.28.8
+URL: https://cache.nixos.org/nar/1vjxfhzmfp22a03pd006hzfz082bndbp135wdydvmb2429yh1xyp.nar.zst
+Compression: zstd
+FileHash: sha256:0hccjhjpq5bic30krhi9yg339lpgm7zhdcgdnv535lc1lnrd6r3p
+FileSize: 239644
+NarHash: sha256:1vjxfhzmfp22a03pd006hzfz082bndbp135wdydvmb2429yh1xyp
+NarSize: 728240
+References: 08a9clp2nbr02icjj50v81d7f5v5aam3-gst-plugins-base-1.28.8 4h49nryzsakx11hwbpl72apgwshspw3i-libmpeg2-0.5.1 a969xj4rzqgl6hw3myjxsyfnfy2sb04r-libdvdread-7.0.1 bf3k5pjdn27i5p3ah9nm2m283jp64kh3-x264-0-unstable-2025-09-10-lib c0p36bscf8c22s8g122kkhdffn6z6ryf-gstreamer-1.28.8 gyx9rp0hxppapf8243c34l6gxnfs9snw-a52dec-0.8.0 jjk4lq1chv21vcb3pfin7cmb0fkxqfxq-libcdio-2.3.0-lib jrip5d2719b1dppri6gwbfv42ipvqwfg-gst-plugins-ugly-1.28.8 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0
+Deriver: x4vqzl4ps3cirqy7jclax7wy3gsllq5h-gst-plugins-ugly-1.28.8.drv
+Sig: cache.nixos.org-1:6iFgTkb0R95GhrdFFKAWnifmiS6OYQFIJpav9dNQOtaTtBqMW7tBdKqpZWoGQdur1RaO0XxaLKCaZ7rJEQDWBQ==

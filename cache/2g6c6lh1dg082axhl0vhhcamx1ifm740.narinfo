@@ -1,0 +1,10 @@
+StorePath: /nix/store/2g6c6lh1dg082axhl0vhhcamx1ifm740-ffmpegthumbnailer-2.4.1
+URL: https://cache.nixos.org/nar/0d2ix9gpbbfc7q5hp12ybq4wlf0pj7a0hg4brfnaqxs0am186rhc.nar.zst
+Compression: zstd
+FileHash: sha256:00gc5dxlw45aq427w3lv8blv3xz73vzr2bj55jr8ilgwbrak4qnz
+FileSize: 115468
+NarHash: sha256:0d2ix9gpbbfc7q5hp12ybq4wlf0pj7a0hg4brfnaqxs0am186rhc
+NarSize: 415056
+References: 254b1mxrkhfykqrrw4fhzf4ks9scgm1q-libjpeg-turbo-3.2.0 2g6c6lh1dg082axhl0vhhcamx1ifm740-ffmpegthumbnailer-2.4.1 d7pn11xv3qyfdfx33fgwvcqlnxhlnhpj-libpng-apng-1.6.59 kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 ljgm77kn0w7p2zlclsda9k3l6xmrx1r9-ffmpeg-headless-9.0.2-lib myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: qwjnx160p231rrhh69spfw3x52fqcnmc-ffmpegthumbnailer-2.4.1.drv
+Sig: cache.nixos.org-1:+CAk4g4Iy5ALus1Q/AxyjlLLah78alOy9Y1cWtnKf6D1Lt5N/FntsTA7nxAoaqEHUCd6UgnmmWNVUen/zZ3MBA==

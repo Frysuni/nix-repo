@@ -1,0 +1,10 @@
+StorePath: /nix/store/6z7mrpadigh3wk6ysy07277xw1vbsc30-dhcpcd-10.3.2
+URL: https://cache.nixos.org/nar/0k38sj4m67jaxz6vwdzkyz2j87zj5z1p6h7fvi0c449q5q4cyqgs.nar.zst
+Compression: zstd
+FileHash: sha256:0favynwzvjkyclhs70abb1nw3wavi33rblv0ikji43nv14lmb4fd
+FileSize: 245104
+NarHash: sha256:0k38sj4m67jaxz6vwdzkyz2j87zj5z1p6h7fvi0c449q5q4cyqgs
+NarSize: 501640
+References: 5j2w6s0j5jnjdb07qcgka29lblnrszrf-systemd-minimal-libs-262 6z7mrpadigh3wk6ysy07277xw1vbsc30-dhcpcd-10.3.2 hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: ram15qnjrax6sd4kr502wzpba2wx8270-dhcpcd-10.3.2.drv
+Sig: cache.nixos.org-1:BkWntISppd+zRSbEEZC5sitDRIUgWJ48DE+kd54IN6sAT/nE33MP0eSJ6KCAsWMRv5Uo9SXJyftaL83jBF1QDQ==

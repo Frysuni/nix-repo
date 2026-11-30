@@ -1,0 +1,10 @@
+StorePath: /nix/store/xwichq09hbc163klzdlbkmz0r8bb6sng-libtasn1-4.21.0
+URL: https://cache.nixos.org/nar/13qfdg9zbnr4dzsx2c956nsyk8g8x7zib5rnik34hl55gdp3wbhl.nar.zst
+Compression: zstd
+FileHash: sha256:1mqgnxkgz71magy1nrqzza21s9j7jb567rggh065x7g0q3acddah
+FileSize: 48399
+NarHash: sha256:13qfdg9zbnr4dzsx2c956nsyk8g8x7zib5rnik34hl55gdp3wbhl
+NarSize: 102200
+References: r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 xwichq09hbc163klzdlbkmz0r8bb6sng-libtasn1-4.21.0
+Deriver: qcp7ysny9hfkr4pi5mhsk6jyccvvjf1x-libtasn1-4.21.0.drv
+Sig: cache.nixos.org-1:NjVPBSS3eS6hWLl4HSMaVcRh5bV7IckW4sbJKb6r7t441lL0akJcFQFYOXDyIPByHFbMdLE6b+CZliBiW4mhDg==

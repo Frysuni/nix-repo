@@ -1,0 +1,10 @@
+StorePath: /nix/store/iglscs8ia6vhi957yxsj3dfaarjjmiww-opentelemetry-api-1.44.0
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/13lbjgyr66al04gdd7ixq0yfqf8smf82fwn41vjg2m41zvwx2pf0.nar.zst
+Compression: zstd
+FileHash: sha256:13lbjgyr66al04gdd7ixq0yfqf8smf82fwn41vjg2m41zvwx2pf0
+FileSize: 111271
+NarHash: sha256:1662zad88y0r5cd388zh754p1xd7wl24jd79vqakbri1ndg14jpp
+NarSize: 458264
+References: iglscs8ia6vhi957yxsj3dfaarjjmiww-opentelemetry-api-1.44.0
+Deriver: 74167p47v9fv1j39ns4rhawq1jcrbx47-opentelemetry-api-1.44.0.drv
+Sig: Frysuni-nix-repo-1:H1uZ7fV0/4b0HM1sBs7eYAJ7WlW9pdJ6dkLKOgKGIE9+/8pWmR0SHew3fGCuQ+tO+0EsKfynnbed1pgVH87cAQ==

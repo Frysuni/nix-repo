@@ -1,0 +1,10 @@
+StorePath: /nix/store/l7lzn9837jfssgca875k9amkyim8i77g-raptor2-2.0.16
+URL: https://cache.nixos.org/nar/05xfvizhi65jf0xrvnj0sh4r7n5kqcbvhc8fvd5mh7b15r76yigm.nar.zst
+Compression: zstd
+FileHash: sha256:1ambm0xs12q2mn6wvfi2khl21xy35blad4drqq6jp198623cgyz8
+FileSize: 265849
+NarHash: sha256:05xfvizhi65jf0xrvnj0sh4r7n5kqcbvhc8fvd5mh7b15r76yigm
+NarSize: 656504
+References: 9b50fb0vfa0k7amzz4ybqnhw9vq2shxl-libxslt-1.1.45 l7lzn9837jfssgca875k9amkyim8i77g-raptor2-2.0.16 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 wa7a9r7b6asfir8r8wdp7wbzx3dj8qhm-libxml2-2.15.4 ykyk7ajsw31ybw4yq72pa4a6xp7jl3zs-curl-8.23.0
+Deriver: nr2x3x9wxh7cjwmsa2qp82yyajhyjsq2-raptor2-2.0.16.drv
+Sig: cache.nixos.org-1:1A/UiGMw9j+D03zUb9aQViDZDbrngabuWVE8ZtiERRyFgnSIJJP5LzW5vIlMPKVN8Ya7cScI3m+U+rVEo5lzAg==

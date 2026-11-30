@@ -1,0 +1,10 @@
+StorePath: /nix/store/vjcwhp0milwa1jqy1inpjxrsh8hjrgwc-wayland-1.26.0
+URL: https://cache.nixos.org/nar/0fcydkm65xmk23143wmdy4hqg24cdvvrfa72kv81931180yqlr7g.nar.zst
+Compression: zstd
+FileHash: sha256:1as7ing9azqicbqxsq76bv989wz295i9pc6k69ykgdd38klzvs9d
+FileSize: 79193
+NarHash: sha256:0fcydkm65xmk23143wmdy4hqg24cdvvrfa72kv81931180yqlr7g
+NarSize: 274840
+References: n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84 vjcwhp0milwa1jqy1inpjxrsh8hjrgwc-wayland-1.26.0 wb232z007b8qynidq89lli8lb2c4q0r4-libffi-3.8.0
+Deriver: 6kmgqxgqs5f6fdnggwsfwwcah3vqmkqi-wayland-1.26.0.drv
+Sig: cache.nixos.org-1:Pc+jWg3KYEJURjsiEWgxrKN4p2MtRXhtSmwux8C+JQoqFI5ER33KdlledVgmHNZIYCEMqIM0mQJnBf0PPigWCw==

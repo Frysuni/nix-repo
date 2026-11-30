@@ -1,0 +1,10 @@
+StorePath: /nix/store/yk78n107w0yzp5n0bfbf9axwwpvqgyww-openjpeg-2.5.4
+URL: https://cache.nixos.org/nar/05g4y99h4alx0flw1s9dy7fmq3dfay2jbpj48q6pzgafshxxck0w.nar.zst
+Compression: zstd
+FileHash: sha256:11pib21dfnh3ry2j4llw3xn4px3qxq6r0cgz786jpcpsz3h8814d
+FileSize: 427721
+NarHash: sha256:05g4y99h4alx0flw1s9dy7fmq3dfay2jbpj48q6pzgafshxxck0w
+NarSize: 1723600
+References: 28z11yz990sjcd8hh73r66mfk3mc4gab-lcms2-2.19.1 d7pn11xv3qyfdfx33fgwvcqlnxhlnhpj-libpng-apng-1.6.59 kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 v154wvscivq3j7cizhnfccyi8b1ws0kl-libtiff-4.7.2 yk78n107w0yzp5n0bfbf9axwwpvqgyww-openjpeg-2.5.4
+Deriver: qx5xw3gbqrrllnhgz61rdxzskk6vqlfw-openjpeg-2.5.4.drv
+Sig: cache.nixos.org-1:Zo3z2sWQESHl2dZmdSZjcK/F0u4FiPUu9z+xOLoBkV6wrI61DMueL1x+dZi2auyRHUz8nd8yR3LNQAl0APwxBA==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/dknrm8yzqy9dgs9wlbr16gn5pmbl9gc1-iptables-1.8.13
+URL: https://cache.nixos.org/nar/17gph8mjncwfmpxqkd0094fc2d114q37ixpxw21lc6gr0w2z1n0s.nar.zst
+Compression: zstd
+FileHash: sha256:0zmxq3d01vbazj50jbqphms3gs41wmw3q4w7r45jlcv4i94mikhi
+FileSize: 168147
+NarHash: sha256:17gph8mjncwfmpxqkd0094fc2d114q37ixpxw21lc6gr0w2z1n0s
+NarSize: 496784
+References: 6cgp5953rqhnayrvs884w1552nj2j3qr-libpcap-1.10.7-lib 6mv62g9454aqs0bbzi1kk81k55am6mhv-libnftnl-1.3.2 aq0bs4p0h1c1ddg9xq143l3bi690ylxc-libnetfilter_conntrack-1.1.1 g2wsychz7p803l22jyvwa0pai6b6k162-iptables-1.8.13-lib jrv8c12l249m8xacb6vbgsbjzjk1z79h-libmnl-1.0.5 lfm00fnq66xfgbn099vqckabyl5jllz6-bash-interactive-5.3p20 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 r9ydhjg7bzlk5niq8mxmskz17x4kw7dv-libnfnetlink-1.0.2
+Deriver: bsk9wmz6p5znlilma90kq7fcg1pd7i2n-iptables-1.8.13.drv
+Sig: cache.nixos.org-1:NVyk60PFUoLoQoxpxA7GYvqA2dg0/gx3ST+VP8J8ouOIjQRfNi2sliiKcHe6xzs4RzstA2t+tEAt1MLb+u1WCQ==

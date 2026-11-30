@@ -1,0 +1,10 @@
+StorePath: /nix/store/n39k1jp443h2xwphf0j0310w3xi1fry9-libjxl-0.12.0
+URL: https://cache.nixos.org/nar/0bqx9ikrlpzr1w0x2kkisycxrgqk23q9lgl64aqyxlkssm954xjj.nar.zst
+Compression: zstd
+FileHash: sha256:1dbwl0frg6mgjy60c2vgj90gga4jjcw4mpsj1mhs46w6wpilzni1
+FileSize: 2367168
+NarHash: sha256:0bqx9ikrlpzr1w0x2kkisycxrgqk23q9lgl64aqyxlkssm954xjj
+NarSize: 7399768
+References: 28z11yz990sjcd8hh73r66mfk3mc4gab-lcms2-2.19.1 bgrrk1crwbmc7phgzkipmrzc9x257i88-gdk-pixbuf-2.44.8 gnf7cyzg8qyblzxr941zinqgm9c6bqn6-libhwy-1.4.0 hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20 myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib n39k1jp443h2xwphf0j0310w3xi1fry9-libjxl-0.12.0 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0 sx0fyd6228r3m84d5bccs6d5kz81lh9n-brotli-1.2.1-lib
+Deriver: ywqx119k7l6nw7c7a5ilxqmszb55v4gv-libjxl-0.12.0.drv
+Sig: cache.nixos.org-1:zYa6aPxHe88kgvxrpGXB/S8YtFttJYRGgY4zegC94iw8F/dHfQA4AKESdmzctSzvE//9bUUAK0N3HwB1vOOMDQ==

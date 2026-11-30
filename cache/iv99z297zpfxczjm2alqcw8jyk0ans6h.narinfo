@@ -1,0 +1,10 @@
+StorePath: /nix/store/iv99z297zpfxczjm2alqcw8jyk0ans6h-libva-minimal-2.24.1
+URL: https://cache.nixos.org/nar/1k6rgksrc0mc6g8i45j4c8i42q2ax8dgw8spkzmryjsirs3bm2ma.nar.zst
+Compression: zstd
+FileHash: sha256:1x34ilx8ny72qdx1f7vmnj71ix7h1mlaa4142gjzygrcvbfn9z3p
+FileSize: 96073
+NarHash: sha256:1k6rgksrc0mc6g8i45j4c8i42q2ax8dgw8spkzmryjsirs3bm2ma
+NarSize: 268920
+References: iv99z297zpfxczjm2alqcw8jyk0ans6h-libva-minimal-2.24.1 nm4nadhjw0m873b1g7b63jlv9qwhphqg-libdrm-2.4.134 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: s2ld2mfiwgm178qdkw390pp1247825hj-libva-minimal-2.24.1.drv
+Sig: cache.nixos.org-1:sI+FfOHPylhZruepQ2KjqLxzOT0lxuHwCFOttQTfM8aKbw70eux/P6OFZvzdreoLp/nGiCPY+8AqOiZ4qfljAw==

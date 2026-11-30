@@ -1,0 +1,10 @@
+StorePath: /nix/store/a77ljyswsx9qbxkiggn8da0brizxjaah-annotated-types-0.7.0
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/0mjl8rx506l7xj7v5rrnk0f115sp4db8pdcah96xr40l9mjp7ym5.nar.zst
+Compression: zstd
+FileHash: sha256:0mjl8rx506l7xj7v5rrnk0f115sp4db8pdcah96xr40l9mjp7ym5
+FileSize: 23516
+NarHash: sha256:0ycvsfh5d9bl6sar8c5fd0x5dykai3d9a8lndsn3jsaq4fynzija
+NarSize: 76768
+References: a77ljyswsx9qbxkiggn8da0brizxjaah-annotated-types-0.7.0
+Deriver: 93f0b1ycva9a3zz4yv7ahafvwqcjpm48-annotated-types-0.7.0.drv
+Sig: Frysuni-nix-repo-1:2gxkly5A73VNEZv0Ph3/1V0LWLcQXHKLzzFDuPWxAbpmYgUCGQzCfxRmbo13RUSN8gU7R/lz/omjXlTSegmmCw==

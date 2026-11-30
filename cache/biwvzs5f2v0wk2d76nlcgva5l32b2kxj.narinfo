@@ -1,0 +1,10 @@
+StorePath: /nix/store/biwvzs5f2v0wk2d76nlcgva5l32b2kxj-libsm-1.2.6
+URL: https://cache.nixos.org/nar/0pg7kgxnfh18bhq815qzyjvm58i8acyc91hj5xblnxpwrvq5zshk.nar.zst
+Compression: zstd
+FileHash: sha256:1qgls9qflz1nh6qsynxawp2126bd152vfnx3a45zw6p3pf86r6jb
+FileSize: 18494
+NarHash: sha256:0pg7kgxnfh18bhq815qzyjvm58i8acyc91hj5xblnxpwrvq5zshk
+NarSize: 49752
+References: 459kh2fvd4n7ayy4jbmsafq64pm4yyhj-util-linux-minimal-2.42.4-lib biwvzs5f2v0wk2d76nlcgva5l32b2kxj-libsm-1.2.6 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 z3f3cmv6kn1f85cha46z8c6fcwvx5p5k-libice-1.1.2
+Deriver: 64qdjaib5gg5m7i1ad7q1safpbz6s2h1-libsm-1.2.6.drv
+Sig: cache.nixos.org-1:OfLmYK8ksSML++S3fQsLpfzCRDa6UmvttELcj00vb+N2Ef2bZvmyDNBVnIa+2s78cGXXjUcg4UrHekouq8BOAQ==

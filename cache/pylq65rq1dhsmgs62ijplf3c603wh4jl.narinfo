@@ -1,0 +1,10 @@
+StorePath: /nix/store/pylq65rq1dhsmgs62ijplf3c603wh4jl-cdparanoia-iii-10.2
+URL: https://cache.nixos.org/nar/1fhgxv1y9k4g3ld95alf6q4libh25ckdyxwscsjyf8s7s4cn2clb.nar.zst
+Compression: zstd
+FileHash: sha256:0pq6l3ivscin5ww62dsj582rsv0nivm52pl4rr3dmx5l7lj813pv
+FileSize: 112360
+NarHash: sha256:1fhgxv1y9k4g3ld95alf6q4libh25ckdyxwscsjyf8s7s4cn2clb
+NarSize: 385384
+References: pylq65rq1dhsmgs62ijplf3c603wh4jl-cdparanoia-iii-10.2 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: q5misxmq1n38qqvasva0byhx58hic0a9-cdparanoia-iii-10.2.drv
+Sig: cache.nixos.org-1:x6kztXAdxYql/PnypHxdhzZwL1faZskYFAhDFrwm9PxpvI5pHFxN4dphuoHX43SLhFuPcG3hi4iXZ91fEC7sDA==

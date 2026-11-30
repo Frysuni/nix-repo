@@ -1,0 +1,10 @@
+StorePath: /nix/store/8vppjpwv6pvad3y3nl16vn1399rf1rm6-nftables-1.1.7
+URL: https://cache.nixos.org/nar/0kira7myinr6harvbhgmvzlvyd61qxp4q6nyb14k54x3hf4ipgs2.nar.zst
+Compression: zstd
+FileHash: sha256:0zswr48ps3j8z47z7jdwvhzvkhrsfkr2pk206iv9cpy6ikm3xabj
+FileSize: 549436
+NarHash: sha256:0kira7myinr6harvbhgmvzlvyd61qxp4q6nyb14k54x3hf4ipgs2
+NarSize: 1314736
+References: 4dyfcf97ajakj4v9kkbg551025d88z5f-libedit-20260508-3.1 6mv62g9454aqs0bbzi1kk81k55am6mhv-libnftnl-1.3.2 8vppjpwv6pvad3y3nl16vn1399rf1rm6-nftables-1.1.7 bmjz9qdcncaxqr7vvl4x6dxqk4ckdxi0-jansson-2.15.1 f10r84amd0qjc5dp5k4abrmp8f4wx584-gmp-with-cxx-6.3.0 g2wsychz7p803l22jyvwa0pai6b6k162-iptables-1.8.13-lib jrv8c12l249m8xacb6vbgsbjzjk1z79h-libmnl-1.0.5 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: gfdpcvaha4yy20nvhbb6ajj7lgm8y313-nftables-1.1.7.drv
+Sig: cache.nixos.org-1:K1fv7fNCmjqkd9Hr7fRi4ttQL2qSafXZfu/ye+D/dh1bMONL8krcex0V/DJR7AvAhMwD0nVOsdNu8K5CWuDbAw==

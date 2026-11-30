@@ -1,0 +1,10 @@
+StorePath: /nix/store/g0rjbg0ai3mw2ipy22cwfb2r5ng69lhr-sse-starlette-3.3.3
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/0kszh1s70vkil230r27nbwafgc2dyg60x014bz3zhd865kj123vl.nar.zst
+Compression: zstd
+FileHash: sha256:0kszh1s70vkil230r27nbwafgc2dyg60x014bz3zhd865kj123vl
+FileSize: 24620
+NarHash: sha256:0dyksnnzhga8d0h7g27dilgrcdd1mvlk5pm7ajkw3g9zgfgzb4zq
+NarSize: 69128
+References: g0rjbg0ai3mw2ipy22cwfb2r5ng69lhr-sse-starlette-3.3.3
+Deriver: 1vi8k3bjrz63hhd5av6dd11bbvbywqvk-sse-starlette-3.3.3.drv
+Sig: Frysuni-nix-repo-1:teWg/AeJWkuQTFZE/G0I9sydbSdyp7z1zVgqGMrZkXjLwdb695TNgWTqQPY/KKFQINJlcgNougTnk9rItD1VDQ==

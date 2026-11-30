@@ -1,0 +1,10 @@
+StorePath: /nix/store/dhppprms3vs7srjgx3y3br2x2k33m5xl-libssh2-1.11.1
+URL: https://cache.nixos.org/nar/1xmj8x4cznqp04wz72nifq09jbq4lzn850l6wkp2b1pcsmla6yxr.nar.zst
+Compression: zstd
+FileHash: sha256:1kfrn41dg2ix4cmblfm7b7ra5p5bwbsr7q1001v2g9i62xyi366x
+FileSize: 168521
+NarHash: sha256:1xmj8x4cznqp04wz72nifq09jbq4lzn850l6wkp2b1pcsmla6yxr
+NarSize: 374080
+References: 3nhl96asmphfb8j2fzjk6fl1irvv8lga-zlib-1.3.2 dhppprms3vs7srjgx3y3br2x2k33m5xl-libssh2-1.11.1 hd6qrzgv3g0079rb7xgkc58q17hxjygd-glibc-2.44-57 qz9m62hc5y70vndfh16a4yg7lpr68k6a-openssl-3.5.9
+Deriver: 019mzhcj5d6bbjxd06il1rw5gsf5j1bq-libssh2-1.11.1.drv
+Sig: cache.nixos.org-1:PWbH1jo25fT1usiPIQCFcRKlKubqXSpCwvU3ZRIUBw4zWVcFOEr1GTIcr5c1mTJ85wIE+5tEuGu7Aj8lzxIYBg==

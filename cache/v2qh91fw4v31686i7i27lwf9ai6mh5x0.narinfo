@@ -1,0 +1,9 @@
+StorePath: /nix/store/v2qh91fw4v31686i7i27lwf9ai6mh5x0-pciutils-3.15.0-man
+URL: https://cache.nixos.org/nar/1f3df96s52i1hsahqyf0z5jj9z2hvii837acdd9q6l8ca3hb8n09.nar.zst
+Compression: zstd
+FileHash: sha256:1m2azv8z53vlhpans5ibzz687bd16pxnqwj7j3y24waxxpvlai8l
+FileSize: 17252
+NarHash: sha256:1f3df96s52i1hsahqyf0z5jj9z2hvii837acdd9q6l8ca3hb8n09
+NarSize: 18880
+Deriver: 2ajr239iigc45k5a4krv2jbrxcwapfj9-pciutils-3.15.0.drv
+Sig: cache.nixos.org-1:I2N26Say100vBGQhM4iEdaAfH+c4S/a9Ut5tlllOlkKEfojgstYHWxzgjHEOVVdmaZLXkwONPaOswRicbaDUCA==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/19m5qzcwm8k68lpnv359x3m887crn7qd-networkmanager-1.58.1
+URL: https://cache.nixos.org/nar/04w1fgq098m9r29jvl4krwj6hy8r3zk212sw392ziifb2yd4hcki.nar.zst
+Compression: zstd
+FileHash: sha256:09d7dq8gzfcgb6vznr4ib64zkcy4i4g79wwm8aqimkpcdg0g4f25
+FileSize: 6423596
+NarHash: sha256:04w1fgq098m9r29jvl4krwj6hy8r3zk212sw392ziifb2yd4hcki
+NarSize: 22804848
+References: 19m5qzcwm8k68lpnv359x3m887crn7qd-networkmanager-1.58.1 32q1lkhl77wzjwry2gpgpl0k53p92iw9-dnsmasq-2.93 5x4dw31lwa6ijxkk4q2fq8zv19r5dljb-libndp-1.9 6z7mrpadigh3wk6ysy07277xw1vbsc30-dhcpcd-10.3.2 8vppjpwv6pvad3y3nl16vn1399rf1rm6-nftables-1.1.7 9v2lngyzb9c9iwmqamwxxk5lgr6nvlbs-libbpf-1.8.0 b5ayw5l29fk24gq6fbbc21n83vcq45n0-modemmanager-1.24.2 bmjz9qdcncaxqr7vvl4x6dxqk4ckdxi0-jansson-2.15.1 dknrm8yzqy9dgs9wlbr16gn5pmbl9gc1-iptables-1.8.13 dz16xzvid8lrl2gcnz89i098cn2d3xq2-mobile-broadband-provider-info-20240407 g2mv35zfh3v8n69lz9yz9l0kvvc74r71-ppp-2.5.2 ga33b6wdnwl7lzkizgxfs9fraramsajy-readline-8.3p3 gb9nj5z6y8f8kaaa5yzqiyjdykil1r4x-newt-0.52.24 hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20 i2sk9cq46n61gkmi7k31canz302q1n0y-slang-2.3.3 i3fb4p14jn3xmj5kyvzxsaksd6i5dw8v-libpsl-0.23.3 ig6jj8rp18mdzzjy0z1yjrnx881r5sqv-gnutls-3.8.13 l61b7akyg90i6fnw96spap7s44cv4k12-kmod-31 nrc5wpf1khis5w3fvcvddqq67f7ys6ad-openresolv-3.17.4 pi780wawqhdq6ynm5jxw92q087igq8c2-ethtool-7.2 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 r7gc1i2zv83m9pryidpdk1wdav72sg5s-audit-4.2.1-lib rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0 v8ik1izlcgga2r33gh1ws9wgxsvf84bl-libselinux-3.11 x275j18p7dx6kv7vfj45saapbhbljia4-gnused-4.10 xj7bg66n0xqgk79jy1z5vnjscinf680j-systemd-minimal-262 ykyk7ajsw31ybw4yq72pa4a6xp7jl3zs-curl-8.23.0
+Deriver: 6ffjxjcgxg7f9aqzhw9n1xgw013nxpr6-networkmanager-1.58.1.drv
+Sig: cache.nixos.org-1:cTtzDuW5Uj6WN7tjTtVJ0IFNPrubBahBrDog+M/grN6R/1PRNpYhmYPjG3rJBKtT8IssruK6DfIYrprtMsCBBw==

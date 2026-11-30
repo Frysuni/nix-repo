@@ -1,0 +1,10 @@
+StorePath: /nix/store/hahfjbqh30520v6amzgiz9ab7cclswqd-twolame-2017-09-27
+URL: https://cache.nixos.org/nar/18ywrhvbb23a8hz51f2z8kyn62df8ijysa5z5j51y8d37bhdl1ja.nar.zst
+Compression: zstd
+FileHash: sha256:0wyahg4h3wlip2r20yyihc48wda2dg9m6h78adi63xvxd1znkcvf
+FileSize: 87353
+NarHash: sha256:18ywrhvbb23a8hz51f2z8kyn62df8ijysa5z5j51y8d37bhdl1ja
+NarSize: 243088
+References: hahfjbqh30520v6amzgiz9ab7cclswqd-twolame-2017-09-27 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 sqrv5n1sfwp1amsy9mg0swd82kv16ryq-libsndfile-1.2.2
+Deriver: 2q7sj1xdpx1npq4wqxh8js3xzpqs8kix-twolame-2017-09-27.drv
+Sig: cache.nixos.org-1:p+XsZ+YhfWyljAP3pr9vaDvr/OiVAeQVqDb+6cP72rW++aAfpiX1IBbScz8hHt2ph5h/b0ptzENYoLCQ94AJAw==

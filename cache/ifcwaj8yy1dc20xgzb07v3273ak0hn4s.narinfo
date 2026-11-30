@@ -1,0 +1,10 @@
+StorePath: /nix/store/ifcwaj8yy1dc20xgzb07v3273ak0hn4s-v4l-utils-1.32.0
+URL: https://cache.nixos.org/nar/094mlf9hj8427x6qyh69ga0zdv14176fl46p4zbvanjj496rzr3n.nar.zst
+Compression: zstd
+FileHash: sha256:01jrhb9b6napvvxbm8x57xcbxq4vmny2zvsb4y1v1b7mf9d3nlvh
+FileSize: 281997
+NarHash: sha256:094mlf9hj8427x6qyh69ga0zdv14176fl46p4zbvanjj496rzr3n
+NarSize: 821272
+References: 254b1mxrkhfykqrrw4fhzf4ks9scgm1q-libjpeg-turbo-3.2.0 5j2w6s0j5jnjdb07qcgka29lblnrszrf-systemd-minimal-libs-262 ifcwaj8yy1dc20xgzb07v3273ak0hn4s-v4l-utils-1.32.0 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 5jw8gvwwbwrqa0wvq1pfx6brhbh4cqxq-v4l-utils-1.32.0.drv
+Sig: cache.nixos.org-1:OykN0GmiH8NJAA9BMGV/z2AFPFDKPtSHlikzTK9eaompn+UT8Oi8hzA0pNfoPJFC/MZ0LkfUIPdQxBt1KJeyDg==

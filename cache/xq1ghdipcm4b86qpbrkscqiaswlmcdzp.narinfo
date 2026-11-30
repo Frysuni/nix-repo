@@ -1,0 +1,10 @@
+StorePath: /nix/store/xq1ghdipcm4b86qpbrkscqiaswlmcdzp-libxft-2.3.9
+URL: https://cache.nixos.org/nar/143zbqw49rh4a4a4fxz053pjdfiv6jwv54iiian27hi0p93cb33g.nar.zst
+Compression: zstd
+FileHash: sha256:03w0hapqwqwlisfhacay6d5fb5dr7k2rx1lllg93ky3094jkf8zq
+FileSize: 70136
+NarHash: sha256:143zbqw49rh4a4a4fxz053pjdfiv6jwv54iiian27hi0p93cb33g
+NarSize: 162880
+References: 92ymwd3gpjn4gf4gs9rhddmy3wi4zsb4-freetype-2.14.3 nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rbppbs3qnv7as8wnz7mn5h4wx0wjq4yn-fontconfig-2.18.3-lib rqq907s6kn0d7b2n737c5v6qqgbp5p8x-libxrender-0.9.13 xq1ghdipcm4b86qpbrkscqiaswlmcdzp-libxft-2.3.9
+Deriver: lkg63vd4wxac6i6r0pnn3dhqsqcp0fs4-libxft-2.3.9.drv
+Sig: cache.nixos.org-1:aW/8l+nePnckNzFti/SP4EfEtz5fnfR9amBq4e5f8y4lT1qvs561ABHTgayQBCxLxk+bY7Q5R7GbZQPRBCbcAQ==

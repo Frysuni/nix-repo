@@ -1,0 +1,10 @@
+StorePath: /nix/store/ygprxqimdp07x5fgrs2ki9244cdzwsj6-libmad-0.16.5
+URL: https://cache.nixos.org/nar/1vjsh349bqz1gcxr1b25p0svnd9760hddlip8glcngv4gdb3xls9.nar.zst
+Compression: zstd
+FileHash: sha256:1mrdhc6pfb2czxrgb6a902hf6s7gilv08f2x77rkf3hhijz7zcya
+FileSize: 78276
+NarHash: sha256:1vjsh349bqz1gcxr1b25p0svnd9760hddlip8glcngv4gdb3xls9
+NarSize: 317760
+References: r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 6wnqc1l099blxlxhw8b2sdy6n326dsj0-libmad-0.16.5.drv
+Sig: cache.nixos.org-1:+tLdWjQv3sE+LQg2F/mbRmJ5ERu5LZVkainom0jfVpLXpjnUug4GiOMLbhOTzAhjzwg3s/SFD/ZgviKYngl9BA==

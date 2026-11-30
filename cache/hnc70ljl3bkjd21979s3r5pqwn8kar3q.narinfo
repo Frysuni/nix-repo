@@ -1,0 +1,10 @@
+StorePath: /nix/store/hnc70ljl3bkjd21979s3r5pqwn8kar3q-libxxf86vm-1.1.7
+URL: https://cache.nixos.org/nar/0m16f3889l08jvxckihv2h92rv7xrsl44kk8wahiixafw7w32ap1.nar.zst
+Compression: zstd
+FileHash: sha256:12ignpjfg9n5xj9bblzkv5jkh981ijfj1nils7w34c15lyaw0lxy
+FileSize: 14172
+NarHash: sha256:0m16f3889l08jvxckihv2h92rv7xrsl44kk8wahiixafw7w32ap1
+NarSize: 41592
+References: hnc70ljl3bkjd21979s3r5pqwn8kar3q-libxxf86vm-1.1.7 ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7 nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 3wr0hrq8sy37hrlivldkgmfh16y6555a-libxxf86vm-1.1.7.drv
+Sig: cache.nixos.org-1:pbQ3m0RON5Dl0MxYyPLuwmZjcBn+QJEgfavf79yQmbErHSYivnrP7TmXL1bC2uPmko8UMLxZdbGFEllSCl4QDQ==

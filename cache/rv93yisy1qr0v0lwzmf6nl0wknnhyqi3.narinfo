@@ -1,0 +1,10 @@
+StorePath: /nix/store/rv93yisy1qr0v0lwzmf6nl0wknnhyqi3-libtheora-1.2.0
+URL: https://cache.nixos.org/nar/10pda35vqjm6ld38pvr06hrw07pj9f8mfcwgc8f3yb7q8n2cwr1y.nar.zst
+Compression: zstd
+FileHash: sha256:06zxvswh6qwkxm28jcb5i0plzvbbz2kbqn0h9yr69sccj7b86pgm
+FileSize: 185651
+NarHash: sha256:10pda35vqjm6ld38pvr06hrw07pj9f8mfcwgc8f3yb7q8n2cwr1y
+NarSize: 703904
+References: 8c5lw9fmbdl774v6242qmkcis10jdkl6-libogg-1.3.6 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rv93yisy1qr0v0lwzmf6nl0wknnhyqi3-libtheora-1.2.0
+Deriver: jg725l6avkpwl5nggnjwpya4f6x3xgj2-libtheora-1.2.0.drv
+Sig: cache.nixos.org-1:2rqux5+AojVgGfJdGyy9wgOuxSVjYqJ+YpJRvBUu6uXTInbEh/VzfL+4jTrmH/nQULJuTdV/qgl8ifuIApqtDw==

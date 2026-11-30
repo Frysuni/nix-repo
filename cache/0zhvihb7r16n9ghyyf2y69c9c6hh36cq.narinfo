@@ -1,0 +1,9 @@
+StorePath: /nix/store/0zhvihb7r16n9ghyyf2y69c9c6hh36cq-dejavu-fonts-minimal-2.37
+URL: https://cache.nixos.org/nar/1fkxijysp5k0q49bai9b4wrmg85w4iix76cgq1kf7ph22qdjic5y.nar.zst
+Compression: zstd
+FileHash: sha256:0m4mdivqhphq6bh8z75skghjzsyjnvk03gnbw95ngvl3hlmx9293
+FileSize: 383156
+NarHash: sha256:1fkxijysp5k0q49bai9b4wrmg85w4iix76cgq1kf7ph22qdjic5y
+NarSize: 760472
+Deriver: 7r3qjybb5bvahjhr10n0jqyrybllfsa2-dejavu-fonts-minimal-2.37.drv
+Sig: cache.nixos.org-1:hgv1Wzqs8FEUJLCkj6MbkEb9vbwEt1Dc0F2L9hxRPS4pwrQK4ZPEPeokw8VpUFoniAmfCmtGkA7UC1z6CvdRCg==

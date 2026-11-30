@@ -1,0 +1,10 @@
+StorePath: /nix/store/jh14cgmzlfa39vvs9jm3k9sgv5r99mfb-libdbusmenu-gtk3-16.04.0
+URL: https://cache.nixos.org/nar/18kqfcz3gcbsy7milwdkz4dkypz3h876drqqp9k2mqza6p1kav4i.nar.zst
+Compression: zstd
+FileHash: sha256:17d2s5zwiqv0r5w93xw207ci3zqd7ka1gkn76x1c75xa62q3dfmi
+FileSize: 143719
+NarHash: sha256:18kqfcz3gcbsy7milwdkz4dkypz3h876drqqp9k2mqza6p1kav4i
+NarSize: 647688
+References: 65582sxlfkllmxwp1l4dwbsfzymzyxry-pango-1.57.1 9mlc8y3ykj14p4nwadw93g4s8zgw4skn-gdk-pixbuf-2.44.7 a3hr0l5skscvbkcr7kz3nhi4linz1p71-glib-2.88.3 bn8sa8p2ss2y03iwsyy5w6nlzmfd9avg-harfbuzz-13.2.1 fl089m700c7zxqwgly18jyx0fs4lgbbj-gtk+3-3.24.52 gsap6lzjycd5a86ix7jnm5l6c84xf846-json-glib-1.10.8 imkw2kilahmpk5c2n0img67wq8ij717v-cairo-1.18.4 iw5kcyxqr3c4w4m2d2yaqxkkis07awr3-at-spi2-core-2.60.6 jh14cgmzlfa39vvs9jm3k9sgv5r99mfb-libdbusmenu-gtk3-16.04.0 n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84
+Deriver: p92751pw798dy53zybxijsksd56rm5hx-libdbusmenu-gtk3-16.04.0.drv
+Sig: cache.nixos.org-1:H95RoTQ4+4ckBkIlUX3gGIVA5zj5EsC95PzN775J7iIZDwi3vzOaiPR2hRszwtaH6R/sSivqeiGbapbGXMvxBg==

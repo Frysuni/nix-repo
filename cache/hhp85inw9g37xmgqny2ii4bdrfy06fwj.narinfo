@@ -1,0 +1,10 @@
+StorePath: /nix/store/hhp85inw9g37xmgqny2ii4bdrfy06fwj-libxfixes-6.0.2
+URL: https://cache.nixos.org/nar/0dv3ds52r99apkw6wl66cf5g4q7nkds2x0grsjy34f6zfr0ky40f.nar.zst
+Compression: zstd
+FileHash: sha256:1dfb3hqy3dyq6j5z53cmzxsinmdfdn3w1y8wp10bb3v3d0dr8275
+FileSize: 12385
+NarHash: sha256:0dv3ds52r99apkw6wl66cf5g4q7nkds2x0grsjy34f6zfr0ky40f
+NarSize: 34736
+References: hhp85inw9g37xmgqny2ii4bdrfy06fwj-libxfixes-6.0.2 nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: pdlvqc5s0aasdz7jdaaxspakyxja783j-libxfixes-6.0.2.drv
+Sig: cache.nixos.org-1:8BBLs1rlaTbAZFGS4IvhRz93f+RANvbYGAsKevEubH+dHwvAxwET7qcwnMiBK+XJ3wfbq/QsX1lqyvKkss5QBA==

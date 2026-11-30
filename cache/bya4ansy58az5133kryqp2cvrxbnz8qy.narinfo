@@ -1,0 +1,10 @@
+StorePath: /nix/store/bya4ansy58az5133kryqp2cvrxbnz8qy-python3-3.14.10
+URL: https://cache.nixos.org/nar/19zs3xw833hslvwfd9fmlbz079vxi18mlrwm3aalf9yymyxwq9vj.nar.zst
+Compression: zstd
+FileHash: sha256:1klvgblhs6ia7hnsgfs1v9jjav2wzsxvi47zlfq1cll86sbwii72
+FileSize: 61765788
+NarHash: sha256:19zs3xw833hslvwfd9fmlbz079vxi18mlrwm3aalf9yymyxwq9vj
+NarSize: 144203824
+References: 2a69456iqj6rzzc2ys7l2yypsv1w6l5m-zstd-1.5.7 3h4ifcg10i9j0kj5c0cmas23v15pc7cl-openssl-3.5.9 40ixrl4ppcv6xa7r17pqxrllb9wj3b6s-expat-2.9.0 459kh2fvd4n7ayy4jbmsafq64pm4yyhj-util-linux-minimal-2.42.4-lib 5n1qsd423q10dlscj3k4np04imfv4nm2-xz-5.8.4 930sd5x7lp8xnwvzk2fpzg5ffwbjgbcz-bzip2-1.0.8 adz753psjvfr4j597fprrh4p0cvjylx9-ncurses-6.6 bya4ansy58az5133kryqp2cvrxbnz8qy-python3-3.14.10 da0jhl7dj82flrp9wld11jp3pvs9raxa-sqlite-3.54.0 ga33b6wdnwl7lzkizgxfs9fraramsajy-readline-8.3p3 h13i4ll3mjswm4sswhrqai6crkn886jp-mailcap-2.1.54 hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20 kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 s92hlmg73b3zlw38dfgm13v9cah2bm80-tzdata-2026f saajq6cqys61zwg8lrcmfz0v2vx6ivnp-gdbm-1.26-lib ymmqql116m1913hq53piscjy6k2qm8rs-mpdecimal-4.0.1 zy879gpqy4w1yyzf1q0cbfkpa9fvs7xf-libffi-3.8.0
+Deriver: w06dxc2ih55kflqr6mh85vwx124d18m8-python3-3.14.10.drv
+Sig: cache.nixos.org-1:Ir9oSG1rbPtOFPVQzDQURboD11cBYwlW+evgsOeDeZLZrc2BhxXC+kDy+d61EHi/d1ubAB+9gSAijGbX0MUEAw==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/aj08b694apkc1jay2akywym9ghlailf5-procps-4.0.7
+URL: https://cache.nixos.org/nar/042ya45vbk2fw1hci2gsm8w4v02r57kipnrvsgkj6mhi5yrlq067.nar.zst
+Compression: zstd
+FileHash: sha256:07bfja0pk417cggy43byl7zxxfy3sdxang670h5mfv44byg9rsn7
+FileSize: 596597
+NarHash: sha256:042ya45vbk2fw1hci2gsm8w4v02r57kipnrvsgkj6mhi5yrlq067
+NarSize: 2436104
+References: 5j2w6s0j5jnjdb07qcgka29lblnrszrf-systemd-minimal-libs-262 adz753psjvfr4j597fprrh4p0cvjylx9-ncurses-6.6 aj08b694apkc1jay2akywym9ghlailf5-procps-4.0.7 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 2v3105si7z7985rvkzdnp0cjb9la129n-procps-4.0.7.drv
+Sig: cache.nixos.org-1:VcECBzGCYi6eqdV7TqAkSuCDc9bc+cCleefM4Tnw4gKRkTW8rUZNdm6b75ehbQKcMk0sYNSye+4aKM1kRQoOCg==

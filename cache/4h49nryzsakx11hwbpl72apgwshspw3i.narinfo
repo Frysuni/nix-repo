@@ -1,0 +1,10 @@
+StorePath: /nix/store/4h49nryzsakx11hwbpl72apgwshspw3i-libmpeg2-0.5.1
+URL: https://cache.nixos.org/nar/1fd6lbjrrkyvpxdvzwsg9146zf7bw9yqr9r6akp82kwx2xiq122i.nar.zst
+Compression: zstd
+FileHash: sha256:1qbvcxg8mfbfpzbbnr5rdbmjzi2x58bl5f678l84255fyikg993m
+FileSize: 101209
+NarHash: sha256:1fd6lbjrrkyvpxdvzwsg9146zf7bw9yqr9r6akp82kwx2xiq122i
+NarSize: 275032
+References: 4h49nryzsakx11hwbpl72apgwshspw3i-libmpeg2-0.5.1 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 5hkvn8n53jkxrd5948vc98jp867wbvkv-libmpeg2-0.5.1.drv
+Sig: cache.nixos.org-1:DDUINY5W0MBy+P4EYNl/YUo4c3Xbt6SDOR6Sh79HyZ4r2wFHvygCqSdVWqLWLuxSTd+897QQQZI2LD7VgWMDCA==

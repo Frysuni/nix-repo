@@ -1,0 +1,10 @@
+StorePath: /nix/store/fgr93ck31walc7kf7wx4ysaii8jvawk0-anthropic-0.117.0
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/093314y01sh24a5g4ym46m4kqga83r3kdl52rcllnlsq7v9l3alv.nar.zst
+Compression: zstd
+FileHash: sha256:093314y01sh24a5g4ym46m4kqga83r3kdl52rcllnlsq7v9l3alv
+FileSize: 1081567
+NarHash: sha256:1hnrsm0ib34hfnwm98m0x7z6wlbv5ginns0dvcs2r0sjb8kqf3w4
+NarSize: 7022016
+References: fgr93ck31walc7kf7wx4ysaii8jvawk0-anthropic-0.117.0
+Deriver: p7h1cngmndia9hbq0nqy8rpnc14wgmvb-anthropic-0.117.0.drv
+Sig: Frysuni-nix-repo-1:Os1FEC2ucWjw03zgRZ4ZX7+8AFpsEXflJzLhny/Msk0oXIyOoLdauHYQ7So8rhOMLKNKi6eEDeE2Me/d+3WyCw==

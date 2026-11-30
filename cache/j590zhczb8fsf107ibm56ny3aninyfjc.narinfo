@@ -1,0 +1,10 @@
+StorePath: /nix/store/j590zhczb8fsf107ibm56ny3aninyfjc-networkmanager-1.58.1
+URL: https://cache.nixos.org/nar/1l0a3z2vdgbzxscfpaajq6qj333nr1pv4l9yrnhcp9645ksr11q7.nar.zst
+Compression: zstd
+FileHash: sha256:1sp38jpira7669f5py6alvc9vhr39i5fxf4a50h2s0jp5iaczamg
+FileSize: 6698363
+NarHash: sha256:1l0a3z2vdgbzxscfpaajq6qj333nr1pv4l9yrnhcp9645ksr11q7
+NarSize: 23397840
+References: 24ic3razgfjs9rrjv635iwagijvc81pg-jansson-2.15.1 2fldai4dxskn3fcmq7d68x7jwf0g4yyn-modemmanager-1.24.2 3wk86bjw7l135h2wwprv8bg4al7dc88k-audit-4.2.1-lib 4ka9jcdknpbn0n2cbjwq7j0hzqfgz59f-gnused-4.10 7mywrj249qlgrrx2vwwy4dv1cmdrms9g-glib-2.90.0 81wgwp62xacj9ia7k631fr19jq4q5wrz-iptables-1.8.13 8ms2azviq09bkr0dfpkhykp4c1r8j79r-slang-2.3.3 a7m0zphzarpv65zgak5as11zafcaklf0-kmod-31 a952vans7wgjw4iw56isl3p8x9yggd8j-libbpf-1.8.0 awkgb0nicw6ymxllpmlilxrnaas5hp3w-systemd-minimal-262 fxcla5x9xs5zzp3n3z2wmafjq73w6ffd-mobile-broadband-provider-info-20240407 fzc16p7k4c18pybdjw8jbb0s6skdgmfj-readline-8.3p3 g775pbvs0yij4vp3zs7hsn37ykz4k43y-gnutls-3.8.13 gmd3ifkx7zzgrmv4mkhyf85y1lrn544d-ethtool-7.2 h7s2nblqhmqk4slx3nkq82v7qzh14a5i-bash-5.3p20 hd6qrzgv3g0079rb7xgkc58q17hxjygd-glibc-2.44-57 hsbfllk0fbjyy5bnv0ifkpjvblb58wfv-dnsmasq-2.93 j590zhczb8fsf107ibm56ny3aninyfjc-networkmanager-1.58.1 lgv5ll6n9ih0djd87ab4kdn5d2489h8r-nftables-1.1.7 nb8rd773g4nbcnh6x15ffhqz2c0gsnc4-curl-8.23.0 p8pvch2fpj8y1sfvjnkbcgwwmn54ksf8-newt-0.52.24 snrwfl3fmg858aid5qfsj703bvvsw5pa-openresolv-3.17.4 sr1xdn8ldb6djgslrj4w24lrn9b69dip-libpsl-0.23.3 vffx0max1azranrhfpvf4p9h9ihvhiav-dhcpcd-10.3.2 wsj652w4l5m54f2fscarva8gv0s17ncj-ppp-2.5.2 y5aka0p3nzb7csm4a6r5pdz366p9giz2-libndp-1.9 z7sg863bysq86pj147siifs0pjcqyxqw-libselinux-3.11
+Deriver: pzvfsrbilybxi8m943224vlvwz7m4az5-networkmanager-1.58.1.drv
+Sig: cache.nixos.org-1:s3/q4jWuzDWFiYrQZ8GKBA9v+vZvma/P+DeNu8Kpx6gvc48iSNtDqnZvOhnPO+hDJQYseDz1+iho3YmEFviRCQ==

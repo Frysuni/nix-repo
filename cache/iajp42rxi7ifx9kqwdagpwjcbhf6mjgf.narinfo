@@ -1,0 +1,10 @@
+StorePath: /nix/store/iajp42rxi7ifx9kqwdagpwjcbhf6mjgf-fontconfig-2.18.3-bin
+URL: https://cache.nixos.org/nar/04ddaanwra1gc5zjc6p3nz3ldsib63hic9wics5fvxgmbks1lwfy.nar.zst
+Compression: zstd
+FileHash: sha256:0dpf6a7fnfc65jv770j9zxzv3ngm3yr8k94gh2da8h08mf9iwzkk
+FileSize: 46704
+NarHash: sha256:04ddaanwra1gc5zjc6p3nz3ldsib63hic9wics5fvxgmbks1lwfy
+NarSize: 211216
+References: 40ixrl4ppcv6xa7r17pqxrllb9wj3b6s-expat-2.9.0 92ymwd3gpjn4gf4gs9rhddmy3wi4zsb4-freetype-2.14.3 930sd5x7lp8xnwvzk2fpzg5ffwbjgbcz-bzip2-1.0.8 d7pn11xv3qyfdfx33fgwvcqlnxhlnhpj-libpng-apng-1.6.59 kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rbppbs3qnv7as8wnz7mn5h4wx0wjq4yn-fontconfig-2.18.3-lib sx0fyd6228r3m84d5bccs6d5kz81lh9n-brotli-1.2.1-lib
+Deriver: c7mx0ann1bc9rb1m2ghj91a4z0gqv2qf-fontconfig-2.18.3.drv
+Sig: cache.nixos.org-1:hBpTX72JoFTysWfczVqWL4k/oyl1S/+otVefZRknZYdJ0MLJzPnQcPEjm7NaB+w23bM+F/fiSTEA9dRd/4vKDg==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/vgzsyq4nhmbgfzfxfjqvc3vg61sn4px3-tinysparql-3.11.1
+URL: https://cache.nixos.org/nar/1iq553l2wavjhdrpws90zhby7238zfanwqwsqn8w0cdfivsk4vvy.nar.zst
+Compression: zstd
+FileHash: sha256:1s8543pdryiv30s0670a4xap91nlrrmaj7bhhd92bwkl3l8i5kz7
+FileSize: 1689258
+NarHash: sha256:1iq553l2wavjhdrpws90zhby7238zfanwqwsqn8w0cdfivsk4vvy
+NarSize: 4930472
+References: 53ng7y271wbwnlidcd3qs15frfx0kmz9-gobject-introspection-1.86.0 8jq7b6qvy8a4wpdq9w3gm021b1bsvwvm-avahi-0.8 9g3536ribbggd4swm4bwk8sknsddfl3j-libxml2-2.15.3 a3hr0l5skscvbkcr7kz3nhi4linz1p71-glib-2.88.3 d1paxi4liflbk1k3wxk3671if6sdjcv2-dconf-0.49.0-lib gsap6lzjycd5a86ix7jnm5l6c84xf846-json-glib-1.10.8 ia8ycxcfs23xblv3s18i4xgqxm5sbkri-icu4c-78.3 l9mf9scx79cnqg6xf9r8yjily48hfd64-libsoup-3.6.6 n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84 vgzsyq4nhmbgfzfxfjqvc3vg61sn4px3-tinysparql-3.11.1 xcv2rrfly0za0kdhzvmc0j2a6074zkib-sqlite-3.53.3
+Deriver: 5y6bcvwvxh1x8zndrknwv7hj9nda14bn-tinysparql-3.11.1.drv
+Sig: cache.nixos.org-1:Gq/LL0KwtfHGXToLm6JFVXBXehgV5XucpeETtDk3GhTQe0gu3i/A+v/xF27NBokwQg7muO4C9NthCwlhkQoeCg==

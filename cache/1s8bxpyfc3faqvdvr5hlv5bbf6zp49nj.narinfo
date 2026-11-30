@@ -1,0 +1,10 @@
+StorePath: /nix/store/1s8bxpyfc3faqvdvr5hlv5bbf6zp49nj-krb5-1.22.2-lib
+URL: https://cache.nixos.org/nar/0kpp2bw568gv4if2bjc6iqgpi4fr1ybyhh51h1wci6xavai50kll.nar.zst
+Compression: zstd
+FileHash: sha256:16nmjh6x5v6kdp4l7zpcniy7dfacrymkiz59jhs1g0rq2ss1d2y7
+FileSize: 1156685
+NarHash: sha256:0kpp2bw568gv4if2bjc6iqgpi4fr1ybyhh51h1wci6xavai50kll
+NarSize: 2937440
+References: 1s8bxpyfc3faqvdvr5hlv5bbf6zp49nj-krb5-1.22.2-lib 25svpf3rdkvkc43f0zp59j5g1wjlmfp5-keyutils-1.6.3-lib 3h4ifcg10i9j0kj5c0cmas23v15pc7cl-openssl-3.5.9 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: sh3148siq0b8iyizhwvjkh3115hv879q-krb5-1.22.2.drv
+Sig: cache.nixos.org-1:wDd4KJVdv0N+t6TMV3EvyGgiozn8eCJFMy4+Sqatj6dW0mXJx4HRY14o7uOcMXLHL4O4WvBm0+upII1P9s/uAg==

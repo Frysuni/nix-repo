@@ -1,0 +1,10 @@
+StorePath: /nix/store/ppckqmxv3i71z8p4jz4f2r99rrh4g637-pygls-2.1.1
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/1s8mgbrljdhic42kmv6xgpxbxk177mcisgl2l1m0qihaqy4swrhd.nar.zst
+Compression: zstd
+FileHash: sha256:1s8mgbrljdhic42kmv6xgpxbxk177mcisgl2l1m0qihaqy4swrhd
+FileSize: 157472
+NarHash: sha256:16sw5q7zgvkr2vc33spp397gkxdqaql2bxm1r8iwzcil1ckcrmj4
+NarSize: 869536
+References: ppckqmxv3i71z8p4jz4f2r99rrh4g637-pygls-2.1.1
+Deriver: pqc6rixhhc3bqx1rclmhkzv830yvagpm-pygls-2.1.1.drv
+Sig: Frysuni-nix-repo-1:wduHa028OWTwXyZ6PjbzORy6U9czkjeZ2ZUbu88zeFTtKnGf2AJKMBqRPV0brBHrEzQq7TR6AJEH3ZrAkmmuAA==

@@ -1,0 +1,9 @@
+StorePath: /nix/store/18jady12x8j4qrfw0kbkasd4mkqdq658-publicsuffix-list-0-unstable-2026-09-02
+URL: https://cache.nixos.org/nar/008v3d21lq0lrgcm8cv7r8fy65mv7m456x2np68xwds3yspdb9b0.nar.zst
+Compression: zstd
+FileHash: sha256:00mhafbmndjar32c6rh5dikqmxx4h5cnxiapg02isx6f7cydb2h4
+FileSize: 94496
+NarHash: sha256:008v3d21lq0lrgcm8cv7r8fy65mv7m456x2np68xwds3yspdb9b0
+NarSize: 338304
+Deriver: arb5ijgwg3gprvpcs7br9rya7g8x8fj1-publicsuffix-list-0-unstable-2026-09-02.drv
+Sig: cache.nixos.org-1:eu7acwe3Eco9d/5FqVgicSgADoSCJJIB6e6Do8CM6ufFaGrlgLfi1xuizQbnQJOrbyoZIM7mnDA3vxED8w60Dw==

@@ -1,0 +1,9 @@
+StorePath: /nix/store/y0vx5v1mig6bxmlnn9fvicqx90k6saxl-libxcb-1.17.0-man
+URL: https://cache.nixos.org/nar/0fdbish01gdilvxp8gazb65vpa599qvlkcw7kpkhmn8fcpv76chi.nar.zst
+Compression: zstd
+FileHash: sha256:0wfysvsjp3wb2ksl58f6gcg9s3mdigxmsjn2g40ahfb1qanfi5am
+FileSize: 601921
+NarHash: sha256:0fdbish01gdilvxp8gazb65vpa599qvlkcw7kpkhmn8fcpv76chi
+NarSize: 1176992
+Deriver: x6w0p7psw7ynvjqxvk88ad7fj6r7ljcx-libxcb-1.17.0.drv
+Sig: cache.nixos.org-1:rzM1lb4hsVAqm5fRBNcAlcUVZlKdxvQbxK3pWlsC2Jmcc/O/mBUG6Av0HuRSTGQwBWDY+eTlnMeaLa21fCzxDw==

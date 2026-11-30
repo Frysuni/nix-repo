@@ -1,0 +1,10 @@
+StorePath: /nix/store/p5d0pzdpbxj4gvbmpl2c658l4mpxwacq-libxcb-keysyms-0.4.1
+URL: https://cache.nixos.org/nar/1cjlmpl1salcs29fbyjrg44i19nljriamvlnkviypnvff51i178p.nar.zst
+Compression: zstd
+FileHash: sha256:0xr1zmfajmbw8l55j68nxap5im4ykkksbi8f119v6vsblrsffm0a
+FileSize: 5480
+NarHash: sha256:1cjlmpl1salcs29fbyjrg44i19nljriamvlnkviypnvff51i178p
+NarSize: 18392
+References: hnprfn6a77gb9lk42h0ib1dhqd944rvp-libxcb-1.17.0 p5d0pzdpbxj4gvbmpl2c658l4mpxwacq-libxcb-keysyms-0.4.1 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: bq2njxjmxbvbcq5ix58has8vxz6p34ch-libxcb-keysyms-0.4.1.drv
+Sig: cache.nixos.org-1:U0pxQ59GIWvBNJC6H2/uMU+WFEG+uNd8FOCL2OYrmMg0RR7V4qIpSgpei7HWXhPAE4IaN0mzSCdFOOrMEa5rCg==

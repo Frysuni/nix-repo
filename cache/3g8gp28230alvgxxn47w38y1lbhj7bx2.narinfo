@@ -1,0 +1,10 @@
+StorePath: /nix/store/3g8gp28230alvgxxn47w38y1lbhj7bx2-sox-14.4.2-unstable-2021-05-09-lib
+URL: https://cache.nixos.org/nar/1kgi97rcsib33qkg3k4a57k9gm8l8h00676g7rjk4dz681m6cq5c.nar.zst
+Compression: zstd
+FileHash: sha256:02v8hsxxvcvzcxq52s2j7p75pmvr1i99s1z1s66h8cnwdnng3b8h
+FileSize: 335545
+NarHash: sha256:1kgi97rcsib33qkg3k4a57k9gm8l8h00676g7rjk4dz681m6cq5c
+NarSize: 730896
+References: 3g8gp28230alvgxxn47w38y1lbhj7bx2-sox-14.4.2-unstable-2021-05-09-lib 4anfh4wyg0bckkj4h29lda6n5v7kq6hh-alsa-lib-1.2.16.1 8c5lw9fmbdl774v6242qmkcis10jdkl6-libogg-1.3.6 adx0bv0ifaa3sqv6ldn0bgf712sxc7pf-flac-1.5.0 d7pn11xv3qyfdfx33fgwvcqlnxhlnhpj-libpng-apng-1.6.59 dqvkqw3ziywkafbvffr5l1kimg4vxd01-wavpack-5.9.0 fwl3lwrldy9m3cdsych8jsm86njpvd31-libvorbis-1.3.7 kfsjrlmpvyxha1xfpkl9w38zykkz194a-file-5.48 kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib p460c4cb861xsvvbwymhpbkj3iivqzi3-libtool-2.6.2-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 r645g67lgfmnzxkx46dllaw526r4a72v-libpulseaudio-17.0 rk2i2ipfvfcxnzafsccnk5z82d80n3zh-libao-1.2.2 sqrv5n1sfwp1amsy9mg0swd82kv16ryq-libsndfile-1.2.2 yazr7nm3v3difmna9950hxy6ws3179fq-opusfile-0.12 ygprxqimdp07x5fgrs2ki9244cdzwsj6-libmad-0.16.5
+Deriver: 11kwbqazrc5m6z1h9jq33l0yqh5fhym0-sox-14.4.2-unstable-2021-05-09.drv
+Sig: cache.nixos.org-1:NZuL04yt+5o57HEhfe/oAESui/1FUxc6oCMTt95c5kjJk9jUP3wiXZk/An72Q4/kAQnqNuMu1KKRjdlNvBioAg==

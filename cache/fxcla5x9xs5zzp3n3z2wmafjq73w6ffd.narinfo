@@ -1,0 +1,10 @@
+StorePath: /nix/store/fxcla5x9xs5zzp3n3z2wmafjq73w6ffd-mobile-broadband-provider-info-20240407
+URL: https://cache.nixos.org/nar/1k29gzmiz34p92kl17zy1996fkr1hj471r58i8rl8cp09qlmhz6k.nar.zst
+Compression: zstd
+FileHash: sha256:1vjhsfsni639sgjm3nypc948ix1jrm3n2d136pwpyx9rcl0lp7ia
+FileSize: 79545
+NarHash: sha256:1k29gzmiz34p92kl17zy1996fkr1hj471r58i8rl8cp09qlmhz6k
+NarSize: 514248
+References: fxcla5x9xs5zzp3n3z2wmafjq73w6ffd-mobile-broadband-provider-info-20240407
+Deriver: vp7g51z708mkmv0av6vhmn66dcc8ll1z-mobile-broadband-provider-info-20240407.drv
+Sig: cache.nixos.org-1:BriRQnDoqTOZzqprjmDoyjAzOLK5bVDR2wX5+kEx/nH0OGriU9GPVDQZGyxYWCDE3R2BVHmZr6pR8bH+zpI3Bw==

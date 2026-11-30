@@ -1,0 +1,10 @@
+StorePath: /nix/store/yz24hfhirjp4mpm8mkain25h9cdr52pr-openfec-1.4.2.12
+URL: https://cache.nixos.org/nar/1lj09fra31bgdqnvin1x6ibd148hlpl2jc3c5bw5nhljyny2in5b.nar.zst
+Compression: zstd
+FileHash: sha256:0wnqn9ayj0s056y59hy5v8f6qjs4ngl2skkj78qx0zdc6cf5562a
+FileSize: 131328
+NarHash: sha256:1lj09fra31bgdqnvin1x6ibd148hlpl2jc3c5bw5nhljyny2in5b
+NarSize: 209368
+References: r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: nmiq8y4nfz3ncnka34hqpxljv4003jh1-openfec-1.4.2.12.drv
+Sig: cache.nixos.org-1:SQwafTPPVjJ9Q9WRnTAP+yjQPTWa5LaQIxx/g3gBdHivnnHQuVY9PSJeQMWlUaLhpkMrthaV5PyimEfSkvbGDQ==

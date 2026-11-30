@@ -1,0 +1,10 @@
+StorePath: /nix/store/wx9vbli6nmyk078n3i5r1i7x8zw86w4l-python3-3.14.10-env
+URL: https://github.com/Frysuni/nix-repo/releases/download/faf-client-bin-2026.11.2-f9bbeec1f3e68376fbfa/1d6c75zm0qxnqsc45gxv3fnz1vl0n15zgqr7n6hbnw1800iii3gd.nar.zst
+Compression: zstd
+FileHash: sha256:1d6c75zm0qxnqsc45gxv3fnz1vl0n15zgqr7n6hbnw1800iii3gd
+FileSize: 9229
+NarHash: sha256:18yxg73vjsb1hxpjn455zb3vf84rfk3gnmnmzcpmjv0g9vpns56i
+NarSize: 226432
+References: 30b6f486v384g16kajaxi0hysykwrmx3-python3.14-xdg-6.0.0 4dyd3a4vyaksvrmqn6isq94mga2fd0h3-python3.14-pastel-0.2.1 bya4ansy58az5133kryqp2cvrxbnz8qy-python3-3.14.10 myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib pd5w85arqwdibd6nzdqxv5g7qsy73vng-python3.14-vdf-3.4 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 wjzvkvicz9wj8q7grzx3x6d82y31sccp-python3.14-crashtest-0.4.1 wx9vbli6nmyk078n3i5r1i7x8zw86w4l-python3-3.14.10-env ydvplh5f4b3d2lcxilnp6a8x3srpirig-python3.14-clikit-0.6.2 ynmdd9wv4ymzx3mhfbrjci0z0djb83hd-python3.14-pylev-1.4.0
+Deriver: mhsjh07x1csb7ax5mj88kf4wjkkcdy88-python3-3.14.10-env.drv
+Sig: Frysuni-nix-repo-1:EMNiAlTEGOQrSXcBwNepnhzTdQkDFFHM01Pr60O5vC1cZ0bkBPGopaptlg1S9gtzlHsl9cZ+mWinXdmFcKSUCA==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/9dz2ajm9m4hbxkp35slgkiihbdzgh9ja-oniguruma-6.9.10-lib
+URL: https://cache.nixos.org/nar/0k1yxbbzpvkbzn5ysx8p0asxx22gy214v6yv4h5dcy5a91q8fzi0.nar.zst
+Compression: zstd
+FileHash: sha256:0mqg97ia06ypc9rbs45516d7wx47p0vv7ppgq0pshf3063mxms9x
+FileSize: 231363
+NarHash: sha256:0k1yxbbzpvkbzn5ysx8p0asxx22gy214v6yv4h5dcy5a91q8fzi0
+NarSize: 713592
+References: 9dz2ajm9m4hbxkp35slgkiihbdzgh9ja-oniguruma-6.9.10-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: wy01qx9ji4fxxjybpwnrjdl3wg79j9y8-oniguruma-6.9.10.drv
+Sig: cache.nixos.org-1:RhMCJOfb6atW46qHj0y2iMNQsdPNKhjR61OT7sPE8ERcbnLElzaMm+Z1qGbUE2VqyqzvmifbskPN9nIF3Uv6CQ==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/7rkdyxd3wzifm8nf18pfz1v0ri3ff86w-cryptography-50.0.0
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/0x1ba6fxj853kws7hiq3yq2zmfd9x153cbn74k4pzbcb9c0f4qx8.nar.zst
+Compression: zstd
+FileHash: sha256:0x1ba6fxj853kws7hiq3yq2zmfd9x153cbn74k4pzbcb9c0f4qx8
+FileSize: 4715106
+NarHash: sha256:1zfqx2i4xm7swdkps269sbhv5xy93g9r8fafcjiw7156kpqcgp6s
+NarSize: 15509656
+References: 7rkdyxd3wzifm8nf18pfz1v0ri3ff86w-cryptography-50.0.0 wi6kaycsa2479qrxv9xy6yg3q5ggfs6j-gcc-15.3.0-libgcc
+Deriver: xbz2qj3j02gp51jlw6kn6maz5bj5724m-cryptography-50.0.0.drv
+Sig: Frysuni-nix-repo-1:PJQO9bWQFE4uZR0ZDpsGjOIjwu/i5bRbCPBwRnDfXXvQx5KXuorXNW/E8Jb6lPfbeSDz1BMt13e5M4uVslC9CA==

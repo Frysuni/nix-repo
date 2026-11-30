@@ -1,0 +1,10 @@
+StorePath: /nix/store/m33dif0z738cpdps7a52z5ksi9nkfqca-jinja2-3.1.6
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/0cia0h5ylzikkj6cl4vrr49mr3llrh1ijz0a254pw8875djg9k7n.nar.zst
+Compression: zstd
+FileHash: sha256:0cia0h5ylzikkj6cl4vrr49mr3llrh1ijz0a254pw8875djg9k7n
+FileSize: 360302
+NarHash: sha256:1g2wjm4sgn5vm72i8r0ji0z7pl69x01kgmrr0mkl1an23yi3zsyr
+NarSize: 1227416
+References: m33dif0z738cpdps7a52z5ksi9nkfqca-jinja2-3.1.6
+Deriver: 9dx5xcv6im8207lqkhac0d6cvr1m7c4s-jinja2-3.1.6.drv
+Sig: Frysuni-nix-repo-1:41m1Q0UZUMgfCd+3qy/yTjsrWaCwIagx5/q2RFxuT2EznddDlYpYiDIlsYPE0FZDlE4LZ7ClMYE/66vhTyvPCA==

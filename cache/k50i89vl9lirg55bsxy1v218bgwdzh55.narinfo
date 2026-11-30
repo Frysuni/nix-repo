@@ -1,0 +1,10 @@
+StorePath: /nix/store/k50i89vl9lirg55bsxy1v218bgwdzh55-werkzeug-3.1.7
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/0xipgfmqy4dya3apmf3g62ysxidcqx6vqql9f6ssp1rlca9v30mw.nar.zst
+Compression: zstd
+FileHash: sha256:0xipgfmqy4dya3apmf3g62ysxidcqx6vqql9f6ssp1rlca9v30mw
+FileSize: 497749
+NarHash: sha256:1cb3yajjyqqj0c3aqg824ipaghi5r3cmjksd17wjb6snm7qyv0b1
+NarSize: 1788216
+References: k50i89vl9lirg55bsxy1v218bgwdzh55-werkzeug-3.1.7
+Deriver: lfc1n646xny5n6izc5ybd42g0vs86a7d-werkzeug-3.1.7.drv
+Sig: Frysuni-nix-repo-1:qLQCs+anDVD8elm7rV3FWYnme4bQPcYbBxZ1lRh4bt5uPDiRmCkaBGPSSg4w/k6hLn40iBdoJqHFjtBXeU0GAA==

@@ -1,0 +1,9 @@
+StorePath: /nix/store/axq32ngdq1ikrsqqxs64717nmsl25vaz-xdg-user-dirs-0.20-lib
+URL: https://cache.nixos.org/nar/0j4v2dp0a69ldpj9pwhm7r5180b9wassa9gwfxql0g7hs8wscpb4.nar.zst
+Compression: zstd
+FileHash: sha256:07iwrql2q1c4adkyj9wbx9mpg68y8vxxn37dizxmjyqxgdikm1b3
+FileSize: 25651
+NarHash: sha256:0j4v2dp0a69ldpj9pwhm7r5180b9wassa9gwfxql0g7hs8wscpb4
+NarSize: 177384
+Deriver: b9jma7rc6fwwcq6wsh1i4v0842ny6xwa-xdg-user-dirs-0.20.drv
+Sig: cache.nixos.org-1:8WloTHiV7ppZfKuMS4LTn9F9Ekf/iQJvkje29BKWZVC+o5abx5kPpOOugCfr2pQpFg3IvbTqZ0zDT5PNEtTbCA==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/zzi8y9j3r9cfv4jqnp8y2r82nbiagqky-libvpx-1.17.0-bin
+URL: https://cache.nixos.org/nar/12b0sbg6f4alpncy2bz05v87492h163r5v3gh00z643vahvd3b64.nar.zst
+Compression: zstd
+FileHash: sha256:0p7r70dq8rkqz9c1nfyj6lvgvq9cynai3apl5wx5j1m59vlw16g0
+FileSize: 386127
+NarHash: sha256:12b0sbg6f4alpncy2bz05v87492h163r5v3gh00z643vahvd3b64
+NarSize: 1473400
+References: myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 xlibasfm55mnngx3rxjr663kank2952w-libvpx-1.17.0
+Deriver: b7wiwm7gk51r3jsjzxh234sr0iylcm37-libvpx-1.17.0.drv
+Sig: cache.nixos.org-1:sxOLq9BENa1BldoSi0GEwEgO8LW4kAz0ySM12+eKFYG/FP6IQFZWaJUzOwOlcludfsq47OXpUrIp1VZzp6/gAg==

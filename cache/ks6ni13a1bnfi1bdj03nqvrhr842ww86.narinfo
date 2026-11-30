@@ -1,0 +1,10 @@
+StorePath: /nix/store/ks6ni13a1bnfi1bdj03nqvrhr842ww86-libpsl-0.21.5
+URL: https://cache.nixos.org/nar/1v3x4hcdmgvydlwl8nj3xcxylmx31x835966zdzfpjvvzjb2az3j.nar.zst
+Compression: zstd
+FileHash: sha256:0rdb9g4hbsh334df4zwi4s12w3mkci94vq5ppgzxwvwr8jzv9p8l
+FileSize: 70094
+NarHash: sha256:1v3x4hcdmgvydlwl8nj3xcxylmx31x835966zdzfpjvvzjb2az3j
+NarSize: 117608
+References: ks6ni13a1bnfi1bdj03nqvrhr842ww86-libpsl-0.21.5 n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84 nga9d6m9iplygw3iqghk2g840nz7b0gy-libidn2-2.3.8 r9agcp0d8ngzrrjf7pyampq0y0sipjxc-publicsuffix-list-0-unstable-2026-08-14 yh8rykx8wakl1ccn8rc351f6r2wbg4cn-libunistring-1.4.2
+Deriver: q31d103562r91fbyhvicnznn9fb64dh4-libpsl-0.21.5.drv
+Sig: cache.nixos.org-1:VipbaiAfjdE3FbVe8JF0jQPHwr6NtSd5cNhR7cdpCMwKC1uDzEOP2pG2qtLjjLyYbh+PLY37KEhqsz0/s4JSAg==

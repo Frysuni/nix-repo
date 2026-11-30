@@ -1,0 +1,10 @@
+StorePath: /nix/store/4ksc9ahnkc5919mwhhkindz50gf8avd1-appimage-exec.sh
+URL: https://cache.nixos.org/nar/02g2zc5zp0d4lk9a36nbgifr4nmqrjlwri3cc40j7zrfhwx3la99.nar.zst
+Compression: zstd
+FileHash: sha256:0xnsnrlbgjav10xlx8y5wqzq7mzvwbyxwrsip5ypg4knj9fi5za2
+FileSize: 2208
+NarHash: sha256:02g2zc5zp0d4lk9a36nbgifr4nmqrjlwri3cc40j7zrfhwx3la99
+NarSize: 4752
+References: 45qppvrgigcmyjina7a6p82f2pf5kzmr-binutils-2.46 6jw5614njszmn5v325j9lq1fwp4p6lyx-gawk-5.4.1 a50ml7za6h61m4mv4cdbvkl33c6sx5yn-coreutils-9.12 cgj65l0kswbz928pq40ybf4jb34yndbi-squashfs-tools-4.7.5 hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20 ia4zi68byn2r6nfv0cyl35whvvzkpvzl-pv-1.12.7 lfm00fnq66xfgbn099vqckabyl5jllz6-bash-interactive-5.3p20 wrcfrsfs5j745iz8z4k1639w1srbmpy7-libarchive-3.8.10
+Deriver: p3d3jmalj7bnr0wmvahklvawvq8vrdb6-appimage-exec.sh.drv
+Sig: cache.nixos.org-1:ior1ydsUy/q1E7LuNT5rHb7ynTM9uObogg+K8tLhWq6YmRvahYYUIZ+5G4HGCACxMs+yUoB1CGvp9pyBr5KiDA==

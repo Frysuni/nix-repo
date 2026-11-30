@@ -1,0 +1,10 @@
+StorePath: /nix/store/qbv74lpzb7i6zkv1kd3wzm7i758vmn1v-dbus-1.16.2-lib
+URL: https://cache.nixos.org/nar/0i5w3nmr86anni92d2nbm5s0lf09i8baril5bhv9m948y41p72gw.nar.zst
+Compression: zstd
+FileHash: sha256:04vi77zm5ns9vd6srvf244gwgx1rw1qp6rs19g72gh2miafsplvf
+FileSize: 206531
+NarHash: sha256:0i5w3nmr86anni92d2nbm5s0lf09i8baril5bhv9m948y41p72gw
+NarSize: 485152
+References: nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14 qbv74lpzb7i6zkv1kd3wzm7i758vmn1v-dbus-1.16.2-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 xj7bg66n0xqgk79jy1z5vnjscinf680j-systemd-minimal-262
+Deriver: gljp9lixgv9qzl56rqv001d41xk6qcd2-dbus-1.16.2.drv
+Sig: cache.nixos.org-1:yOvKWI41IyOawKgLKqBfQQm/laaQLuFMw+KsEXNL6M5JQG8q1MqQZmLwi/HQ68624cIh+4ivkbW4w3SKVgWnBA==

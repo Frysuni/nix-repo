@@ -1,0 +1,10 @@
+StorePath: /nix/store/cy50qnx0sxxcxljw7ya24ssizjxf203d-libopenmpt-0.8.9
+URL: https://cache.nixos.org/nar/12701pap3ib9mnh5jdm7v53c6jv5r7p208xvmh5p95fi371zxp5x.nar.zst
+Compression: zstd
+FileHash: sha256:0fd7h01v2ihjy8qsj8wzkxbv4dp0fjjhgsx1axi5csi995ll71kj
+FileSize: 1485320
+NarHash: sha256:12701pap3ib9mnh5jdm7v53c6jv5r7p208xvmh5p95fi371zxp5x
+NarSize: 3514712
+References: 8c5lw9fmbdl774v6242qmkcis10jdkl6-libogg-1.3.6 cy50qnx0sxxcxljw7ya24ssizjxf203d-libopenmpt-0.8.9 fwl3lwrldy9m3cdsych8jsm86njpvd31-libvorbis-1.3.7 kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rflg90289ingvyh9ia9j3izlxifpdzis-mpg123-1.33.7
+Deriver: 0i0l0iymvx4dryrs5m8rrj3iindr1xn4-libopenmpt-0.8.9.drv
+Sig: cache.nixos.org-1:vyfzuRLNM903hmMKiIh8bRP8/tC4RzheDX7lLxi5K3ojZx+t3mG1b5N+wSv4tG2zT4USPtQ2jg1+tX8RdJvxAA==

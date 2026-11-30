@@ -1,0 +1,9 @@
+StorePath: /nix/store/p1mjqb118zzqghm6w9xmism7caxgsyhz-e2fsprogs-1.47.4-man
+URL: https://cache.nixos.org/nar/0l1ghifg6i6njzfpqnpd57grir6igl01i35cdsylyp4hsprij7dd.nar.zst
+Compression: zstd
+FileHash: sha256:1x62gbx8ffig1h0wl26sdzp5rsa9dcvm2iyz05lkbkrcyzdj8scj
+FileSize: 84899
+NarHash: sha256:0l1ghifg6i6njzfpqnpd57grir6igl01i35cdsylyp4hsprij7dd
+NarSize: 92360
+Deriver: gsq8g4qrdypn4adhxmv9l8f7jpdixqcc-e2fsprogs-1.47.4.drv
+Sig: cache.nixos.org-1:JbTxP8V5J23v2d0Oi0LvbHwDJcDzu9+MAuHsXlkP6d0CsKxEgr2t9yGTouqQgcnigWfU/Nk39EJT6kbLJn/RBQ==

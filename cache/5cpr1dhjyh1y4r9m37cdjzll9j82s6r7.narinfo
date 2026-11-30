@@ -1,0 +1,9 @@
+StorePath: /nix/store/5cpr1dhjyh1y4r9m37cdjzll9j82s6r7-ffmpeg-9.0.2-data
+URL: https://cache.nixos.org/nar/020r8f3hbm8ic5k4yn0qgz20a1zwxy7z6s2r5c3hz4xyqz92zvhm.nar.zst
+Compression: zstd
+FileHash: sha256:0j54dzxfwgrlcb5flg4v1hskan38klg5mlyr1yjksc95k5bhrm5z
+FileSize: 51839
+NarHash: sha256:020r8f3hbm8ic5k4yn0qgz20a1zwxy7z6s2r5c3hz4xyqz92zvhm
+NarSize: 282360
+Deriver: 5n83jqr2zmmnwbn1x7rlwmi5isi5pwdg-ffmpeg-9.0.2.drv
+Sig: cache.nixos.org-1:IpoJybnkPWuWbbmLBLHKomGUp0pZh0UbkdPGVjY7ZmnWMwIDrbpd3OHTPZ3hDJdogJ4gmXTiowmJNih3bX/bBQ==

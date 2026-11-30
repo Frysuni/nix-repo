@@ -1,0 +1,10 @@
+StorePath: /nix/store/4dyd3a4vyaksvrmqn6isq94mga2fd0h3-python3.14-pastel-0.2.1
+URL: https://cache.nixos.org/nar/04ksq3bhvw81gvhg0z703wy489hrmx1xiww48dsah75vhwp7wnr5.nar.zst
+Compression: zstd
+FileHash: sha256:1w73grksq6yhg8r6ihdk1mwbh0akd6h99mxmkkg6vhz8dxsa7yv2
+FileSize: 13477
+NarHash: sha256:04ksq3bhvw81gvhg0z703wy489hrmx1xiww48dsah75vhwp7wnr5
+NarSize: 54664
+References: 4dyd3a4vyaksvrmqn6isq94mga2fd0h3-python3.14-pastel-0.2.1 bya4ansy58az5133kryqp2cvrxbnz8qy-python3-3.14.10
+Deriver: 9mzqigrrblq1dmap28jyb0wcggp3a6cc-python3.14-pastel-0.2.1.drv
+Sig: cache.nixos.org-1:rVwIppRfW9sgKCVyZAO4mcOXL5AK+IWeL6mLC/0Ms+5UQyaIN4kegNCaFwUI8gpUiDCTHFFcAnZeixD7yBQmDA==

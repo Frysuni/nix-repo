@@ -1,0 +1,10 @@
+StorePath: /nix/store/5h0hmm63b935sgiq9c6x736swwm770fd-imlib2-1.12.7
+URL: https://cache.nixos.org/nar/0g1ha8h966l66clyxsqxalkxvpnh77fj361kxgsrw5l4ix9509yw.nar.zst
+Compression: zstd
+FileHash: sha256:0nkw6s43ghvpjdd5vv6xh6h7pqvli2c21jibjw49jnkbbl2169x7
+FileSize: 604645
+NarHash: sha256:0g1ha8h966l66clyxsqxalkxvpnh77fj361kxgsrw5l4ix9509yw
+NarSize: 1344512
+References: 254b1mxrkhfykqrrw4fhzf4ks9scgm1q-libjpeg-turbo-3.2.0 5h0hmm63b935sgiq9c6x736swwm770fd-imlib2-1.12.7 5n1qsd423q10dlscj3k4np04imfv4nm2-xz-5.8.4 92ymwd3gpjn4gf4gs9rhddmy3wi4zsb4-freetype-2.14.3 930sd5x7lp8xnwvzk2fpzg5ffwbjgbcz-bzip2-1.0.8 b0gpq7815bq5bssdv0fkk8kpxrnjhcbm-libwebp-1.6.0 d7pn11xv3qyfdfx33fgwvcqlnxhlnhpj-libpng-apng-1.6.59 ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7 kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rmq2rf9vbckbfra3al0wqhi9i5abpqqg-libid3tag-0.16.4 sx0fyd6228r3m84d5bccs6d5kz81lh9n-brotli-1.2.1-lib v154wvscivq3j7cizhnfccyi8b1ws0kl-libtiff-4.7.2 w4cjyk294i1h68z75z46dgws7hmma7m6-giflib-6.1.3
+Deriver: psnqi6namf1mi2c6bfpn736ik8zy0xgc-imlib2-1.12.7.drv
+Sig: cache.nixos.org-1:V3vPlbShBQzilQfp6ZXG89td2E7hcdaKOnL74/r/RYhEp/epOwF1ReoaMSS0bf1eNwi4W1Z9/dySBG6um40rBw==

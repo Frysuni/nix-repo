@@ -1,0 +1,10 @@
+StorePath: /nix/store/n11hi8n4bsfabppcvbx6bddl2s7bnknd-mesa-libgbm-26.1.3
+URL: https://cache.nixos.org/nar/1v1hmy9pfgla2zclrb589xx30cc003mxf5qqzsi7z24h86dlvhv3.nar.zst
+Compression: zstd
+FileHash: sha256:1vgznr177nwwvns387dxbgbv90a3v9hc4nqk2k2k9m57pb26755w
+FileSize: 15573
+NarHash: sha256:1v1hmy9pfgla2zclrb589xx30cc003mxf5qqzsi7z24h86dlvhv3
+NarSize: 59648
+References: b8jyi5k3bi2hh12wfchbjgb2hpk9yj8m-libdrm-2.4.134-dev myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib n11hi8n4bsfabppcvbx6bddl2s7bnknd-mesa-libgbm-26.1.3 nm4nadhjw0m873b1g7b63jlv9qwhphqg-libdrm-2.4.134 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: byyvm8pwjski1ih1l6xibhhyy76w85ss-mesa-libgbm-26.1.3.drv
+Sig: cache.nixos.org-1:vjfaDh1tC8srOMmLL9FlAc85oWZPGxE9TklNZyqZ+MbB5GNrB89V7j1S6crz61Xv8DTw4R0uZkC3N1spBSBKDA==

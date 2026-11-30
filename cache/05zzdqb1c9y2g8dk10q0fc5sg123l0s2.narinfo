@@ -1,0 +1,9 @@
+StorePath: /nix/store/05zzdqb1c9y2g8dk10q0fc5sg123l0s2-util-linux-minimal-2.42.4
+URL: https://cache.nixos.org/nar/0gijr1r1qzgw287rcd75ykdccss8p9hdyphy0aabw67aarz3rnn4.nar.zst
+Compression: zstd
+FileHash: sha256:050cl7rc7v53l8jigbykslqispdhwfp4cqrjcv6h8rwmlqz3s9k3
+FileSize: 25581
+NarHash: sha256:0gijr1r1qzgw287rcd75ykdccss8p9hdyphy0aabw67aarz3rnn4
+NarSize: 143232
+Deriver: bvyx1dgrmcprg2r0nry95gd2k6gx961q-util-linux-minimal-2.42.4.drv
+Sig: cache.nixos.org-1:EC071YQ2nEFEfJH6tzw15SORIeduTPwRKd89gRmDq5YxWvpgOqug68kCU3IZ7u44yvVYGY8YMRM3ACtie4PlCA==

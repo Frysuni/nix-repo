@@ -1,0 +1,10 @@
+StorePath: /nix/store/ll4m9mcyl8jy31jfbm5ma91hvdhci266-zenity-4.2.2
+URL: https://cache.nixos.org/nar/1k5xxygg150xrw2i63z91683yv8g2svjjxbwvvykh5vjcpdhnpzg.nar.zst
+Compression: zstd
+FileHash: sha256:0knjxh8z13lvy04cvfbf9b95w5cl0lfip3wa3w2nd5mcqb5i997g
+FileSize: 3304692
+NarHash: sha256:1k5xxygg150xrw2i63z91683yv8g2svjjxbwvvykh5vjcpdhnpzg
+NarSize: 9309640
+References: 6pjjrqlhqii4j4cpnz67zpgf74dkd1jn-gtk4-4.24.0 hbr878lpbvawd9f1gy5jbz6la1rnlhr1-librsvg-2.63.0 ij6n2q31ljiasp4p6jvf1xb33iql2qyw-libadwaita-1.10.0 k93nhk2b8g7ivwm66zma4d86fafabg3f-gsettings-desktop-schemas-51.0 ll4m9mcyl8jy31jfbm5ma91hvdhci266-zenity-4.2.2 qz6h0r7f1jwa8dv10jz6n7wjwk9s4v9k-pango-1.58.2 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0 v1jy8ggciqlyv5j297jhr9ybsv5fj5k9-dconf-51.0-lib
+Deriver: kx7g67705qdqzagdbmn8fz0jl6qlwb2v-zenity-4.2.2.drv
+Sig: cache.nixos.org-1:/QlxNy79T/C9H9a+vavIopgrynHinWGi96wfJBlfPStsMUfBNstn/J6MzY3vLPnfllt8fLsrx2iO9vLPgs+XCw==

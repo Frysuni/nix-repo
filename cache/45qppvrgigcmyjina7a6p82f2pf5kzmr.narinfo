@@ -1,0 +1,10 @@
+StorePath: /nix/store/45qppvrgigcmyjina7a6p82f2pf5kzmr-binutils-2.46
+URL: https://cache.nixos.org/nar/0ib9d3frbflc1qz4rqnla1rarsi1955nvlm2i7i82z4cyl2jgags.nar.zst
+Compression: zstd
+FileHash: sha256:0d3vz4ghqmm716v02flkvm53pg1y192wl9ziw69z5pd09l27j7qy
+FileSize: 9348352
+NarHash: sha256:0ib9d3frbflc1qz4rqnla1rarsi1955nvlm2i7i82z4cyl2jgags
+NarSize: 34834384
+References: 45qppvrgigcmyjina7a6p82f2pf5kzmr-binutils-2.46 kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 syx2hsmmsjh9ihpc66n6rxs87n6664dn-binutils-2.46-lib
+Deriver: gv0xn47l1vsavz08adwpdi63k9na57cs-binutils-2.46.drv
+Sig: cache.nixos.org-1:/JRLqW/nTsbt6OTfeh3pedwtblfLStL4Aobms85D6JrK6bu0k/X1HTUSx5NLUA53p9vJ9e7dmFh5xiPaQwMPDQ==

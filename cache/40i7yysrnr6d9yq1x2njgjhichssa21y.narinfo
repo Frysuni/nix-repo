@@ -1,0 +1,10 @@
+StorePath: /nix/store/40i7yysrnr6d9yq1x2njgjhichssa21y-itsdangerous-2.2.0
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/1xwqi14jk3rgrcr4d0yfc24jixcf2qlphn6l6rxpigyfg0fvrmld.nar.zst
+Compression: zstd
+FileHash: sha256:1xwqi14jk3rgrcr4d0yfc24jixcf2qlphn6l6rxpigyfg0fvrmld
+FileSize: 31277
+NarHash: sha256:1zn2s7xikcx8ji8x3vd6vgc75pa26039jxp0g98ngfqmm3ghp6a1
+NarSize: 106200
+References: 40i7yysrnr6d9yq1x2njgjhichssa21y-itsdangerous-2.2.0
+Deriver: 9g027j4ndkfgcz9r2zj8acmjhnrprx6x-itsdangerous-2.2.0.drv
+Sig: Frysuni-nix-repo-1:Ym1qNEQeINq4qiiux/6Kr1gw7cayzroxM+ciFe7KF7N0xjhja7eW1m219YtCOn1n373C8GXfHiH8juhuj29xCg==

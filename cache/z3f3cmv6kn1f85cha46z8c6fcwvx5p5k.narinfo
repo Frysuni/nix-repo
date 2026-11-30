@@ -1,0 +1,10 @@
+StorePath: /nix/store/z3f3cmv6kn1f85cha46z8c6fcwvx5p5k-libice-1.1.2
+URL: https://cache.nixos.org/nar/18fbhwm4hbcr10v0j7i5zccsvx2rv1gdhx7x077nhqxlyfxlv0yf.nar.zst
+Compression: zstd
+FileHash: sha256:1xja68lwp9plya89ckibjj1pbdpaj6ryw0glz1ydhrhwj1aps2ab
+FileSize: 55972
+NarHash: sha256:18fbhwm4hbcr10v0j7i5zccsvx2rv1gdhx7x077nhqxlyfxlv0yf
+NarSize: 128992
+References: r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 z3f3cmv6kn1f85cha46z8c6fcwvx5p5k-libice-1.1.2
+Deriver: aln7rlj4xpr9yxfh1axfz524h3h0393j-libice-1.1.2.drv
+Sig: cache.nixos.org-1:vPD+W9cIP2LaECE/c2UQBtRDZ3A/eIGFO8gkcufTPjLSzSfIi/GR+Q9Nhq3hDJNgscF7rfeUhpj5LSRRXQ0IAg==

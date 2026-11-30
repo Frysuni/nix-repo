@@ -1,0 +1,10 @@
+StorePath: /nix/store/ppyrcwzvsvvp281b563d3xrh2i23qrcz-perl5.42.3-Compress-Raw-Bzip2-2.218
+URL: https://cache.nixos.org/nar/0kdhs82mw9vidgfym987plp4j1lfbb0bx80y7ghhk7qzmnkbv7l6.nar.zst
+Compression: zstd
+FileHash: sha256:1z1g0cyw6h97ygzw5kcn18xwfg7s5jadi3s837pmnc8vvv8vsb28
+FileSize: 17373
+NarHash: sha256:0kdhs82mw9vidgfym987plp4j1lfbb0bx80y7ghhk7qzmnkbv7l6
+NarSize: 58048
+References: 930sd5x7lp8xnwvzk2fpzg5ffwbjgbcz-bzip2-1.0.8 ppyrcwzvsvvp281b563d3xrh2i23qrcz-perl5.42.3-Compress-Raw-Bzip2-2.218 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: z8w74d1cnhm1m33dd8vz7lsqjm3ywh4x-perl5.42.3-Compress-Raw-Bzip2-2.218.drv
+Sig: cache.nixos.org-1:NkP0bo81Yyh4VdJd85VRe6L6rmZlYOuCkTg9bkCPR6oodPAhgS9/ucyTVGzOArEnRzBer/Rgp6e530b8JVZOBA==

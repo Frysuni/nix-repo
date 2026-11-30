@@ -1,0 +1,10 @@
+StorePath: /nix/store/bgrrk1crwbmc7phgzkipmrzc9x257i88-gdk-pixbuf-2.44.8
+URL: https://cache.nixos.org/nar/04qwcq2i3xi6cxyzz1v4c500jc5c41xibx3ri9maa58fb85f3h67.nar.zst
+Compression: zstd
+FileHash: sha256:15kybn9rn971syxws353rc2x4zkk82iy5az9ihr1474gzflp31cq
+FileSize: 623477
+NarHash: sha256:04qwcq2i3xi6cxyzz1v4c500jc5c41xibx3ri9maa58fb85f3h67
+NarSize: 3008152
+References: 254b1mxrkhfykqrrw4fhzf4ks9scgm1q-libjpeg-turbo-3.2.0 bgrrk1crwbmc7phgzkipmrzc9x257i88-gdk-pixbuf-2.44.8 d7pn11xv3qyfdfx33fgwvcqlnxhlnhpj-libpng-apng-1.6.59 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0 v154wvscivq3j7cizhnfccyi8b1ws0kl-libtiff-4.7.2
+Deriver: cakg565l10yssbqsi84yawbrq3v03nqp-gdk-pixbuf-2.44.8.drv
+Sig: cache.nixos.org-1:MA3zJuxTzzpWBNec/8ymQD+nyLCZUlfnsNL/5kJl26yReFx6WdGqBE+wxgMdcMQakTU4yhpDmXGuPu8BnSTUAw==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/gkb9jhxirg79jv66m4yc2pkvn5za9glm-libxdmcp-1.1.5
+URL: https://cache.nixos.org/nar/1w3dj8p9k55jylf7r060vpljhnrc47hhsn5f1d0n66g04dws5qw3.nar.zst
+Compression: zstd
+FileHash: sha256:03gdkvvvwlpn8zzihczzk88fwgncp5ljrz61ihmmcr8gk1xml8dl
+FileSize: 11023
+NarHash: sha256:1w3dj8p9k55jylf7r060vpljhnrc47hhsn5f1d0n66g04dws5qw3
+NarSize: 31912
+References: gkb9jhxirg79jv66m4yc2pkvn5za9glm-libxdmcp-1.1.5 n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84
+Deriver: ihfwzqbl8yq0jc6hh96skr7iwfdl6j1x-libxdmcp-1.1.5.drv
+Sig: cache.nixos.org-1:Ge4gNAz9fG7aM+AnGSwdduoiwX18m8ZPtuwEgo1aD1XpY+1oQ9bjRCsy4LbbJ0VkWVuM+1UT67GcV6GPDFZ8Bw==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/hnp3lapw13m6bsirdb8pkvawbzx87npg-perl5.42.3-File-MimeInfo-0.33
+URL: https://cache.nixos.org/nar/112400jb97x0sx70596d1i54xb3y8walcgvjlxj7hykhm1yfvb57.nar.zst
+Compression: zstd
+FileHash: sha256:1n510m7lfw8lx4hz0azy56ydhfds2d70c9vfd3x172gdp79jk013
+FileSize: 27116
+NarHash: sha256:112400jb97x0sx70596d1i54xb3y8walcgvjlxj7hykhm1yfvb57
+NarSize: 80856
+References: 6j38sc5gx11psa1sr39zgsma0mqka1gl-perl5.42.3-File-BaseDir-0.09 99ndv21v75pfxp8d0gsysl742vs6ldh0-perl5.42.3-File-DesktopEntry-0.22 dk23kv1h58r3ls64j9ril1kd1nahj54r-perl5.42.3-URI-5.36 hnp3lapw13m6bsirdb8pkvawbzx87npg-perl5.42.3-File-MimeInfo-0.33 niqsa6mxqsyax9lzbm261a2ml6m71vb6-perl-5.42.3 spwryqzk42mwsb5l7p9xr845gzkwjaxs-perl5.42.3-MIME-Base32-1.303 xjc0lll58x60kjv144r4wsqdqs9kxpbf-perl5.42.3-Encode-Locale-1.05 zxyv3616y4kpfq8ybm5r7za606z1r09s-perl5.42.3-IPC-System-Simple-1.30
+Deriver: h160mnn565ms78jyw4hzx6s3xxk30pxr-perl5.42.3-File-MimeInfo-0.33.drv
+Sig: cache.nixos.org-1:fyj6YMlnqsc6f01UGh6CNSxDsQcAE21SUfRrtHR3UNZI/WfjxmdfPYqZxieezNV2Yeiz6IsLjo3Rzxt5XIC0Aw==

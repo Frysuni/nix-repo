@@ -1,0 +1,10 @@
+StorePath: /nix/store/8bam5mvsk1pxd5hpdz51siwx8zxsd25x-libmbim-1.34.0
+URL: https://cache.nixos.org/nar/13pgcwmcq1q4jbk0z3486w2zqf26s5c1pp1iyljkbixczx8ipy8z.nar.zst
+Compression: zstd
+FileHash: sha256:1jdwj77s0simhx1lbh00yl5zm3crr5rghnz59k0711fcwms6bqss
+FileSize: 451234
+NarHash: sha256:13pgcwmcq1q4jbk0z3486w2zqf26s5c1pp1iyljkbixczx8ipy8z
+NarSize: 1651992
+References: 7mywrj249qlgrrx2vwwy4dv1cmdrms9g-glib-2.90.0 8bam5mvsk1pxd5hpdz51siwx8zxsd25x-libmbim-1.34.0 hd6qrzgv3g0079rb7xgkc58q17hxjygd-glibc-2.44-57 spbwbl7wkj8x8mpj3l4pq98n3sjfwb8b-bash-interactive-5.3p20
+Deriver: cwypvlq2m8k4znsxp32q9vnyvkbq9zjr-libmbim-1.34.0.drv
+Sig: cache.nixos.org-1:8whZrPO3uEsRd4Vc+t2I8xNU8CVcr1oaQEBYMLAtsmhq3kGt1m/QVAk7gss8wFUJboGtkshB3RyhpFn0IKSTCw==

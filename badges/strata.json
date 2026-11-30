@@ -1,6 +1,6 @@
 {
-  "color": "blue",
-  "label": "building",
+  "color": "lightgrey",
+  "label": "verifying",
   "message": "\u2014 \u00b7 pending",
   "schemaVersion": 1
 }

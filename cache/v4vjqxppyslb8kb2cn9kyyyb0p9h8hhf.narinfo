@@ -1,0 +1,10 @@
+StorePath: /nix/store/v4vjqxppyslb8kb2cn9kyyyb0p9h8hhf-libunistring-1.4.2
+URL: https://cache.nixos.org/nar/19vzq3h4nbmfw14imjk5bw1f289n2l4x748z63vxjly4ngc8fxxv.nar.zst
+Compression: zstd
+FileHash: sha256:0m14lll0vzx7k5bfqc9hxqqw4amx5y1926l3158kvw2zm2sh5xgr
+FileSize: 801644
+NarHash: sha256:19vzq3h4nbmfw14imjk5bw1f289n2l4x748z63vxjly4ngc8fxxv
+NarSize: 2054448
+References: v4vjqxppyslb8kb2cn9kyyyb0p9h8hhf-libunistring-1.4.2
+Deriver: 252sm4vb49bciqydw4fc6j6248qdwhfh-libunistring-1.4.2.drv
+Sig: cache.nixos.org-1:w7+IEZytFRJGh3Od9S/Uo0Y7Cu7i2VPZxOAY3lT223SYowcNYDwalDV/7Xi4uR+HpV1Dso9GPa/856t6JkKhBw==

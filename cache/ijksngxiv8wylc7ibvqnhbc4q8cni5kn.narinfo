@@ -1,0 +1,9 @@
+StorePath: /nix/store/ijksngxiv8wylc7ibvqnhbc4q8cni5kn-which-2.25-man
+URL: https://cache.nixos.org/nar/12cyg4v97429wrywcd3a2m99r5pjfw521d8d5q9l8vwd0avjd6hi.nar.zst
+Compression: zstd
+FileHash: sha256:1xkgdzj97364l7rvl0cf2igvg4mbj5sag5zlcsmvn6bsc9vfa3ky
+FileSize: 1695
+NarHash: sha256:12cyg4v97429wrywcd3a2m99r5pjfw521d8d5q9l8vwd0avjd6hi
+NarSize: 2320
+Deriver: jn3avmsrqn6v19nai04a3j5fiiwg9d44-which-2.25.drv
+Sig: cache.nixos.org-1:K4GdzjjQsGb0sUYu43/JRCiYFHXmgxTpZOvZuQDOOQHRYVEo67jo3fEfe9mWuKSwgjwcBQ1Ia+nWdR9yiskHCQ==

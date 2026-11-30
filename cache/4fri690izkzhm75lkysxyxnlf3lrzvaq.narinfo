@@ -1,0 +1,10 @@
+StorePath: /nix/store/4fri690izkzhm75lkysxyxnlf3lrzvaq-proton-cachyos-cachyos-11.0-20261015-slr-steamcompattool
+URL: https://github.com/Frysuni/nix-repo/releases/download/proton-cachyos-cachyos-11.0-20261015-slr-1fac3da09e55bd68be80/1v4bipha4p69m4m7w7dy9k3pqr4pd2nq5b0570506i6xyd4g7yc4.nar.zst
+Compression: zstd
+FileHash: sha256:1v4bipha4p69m4m7w7dy9k3pqr4pd2nq5b0570506i6xyd4g7yc4
+FileSize: 546216708
+NarHash: sha256:014wrhm45qg9x3z40zbdvm2caw1k5p5kq0bhmwqrh8hb6jy41gam
+NarSize: 1693588896
+References: 
+Deriver: icxdj66n9j3295i43qg72wp6jq4ihv14-proton-cachyos-cachyos-11.0-20261015-slr.drv
+Sig: Frysuni-nix-repo-1:EOqvEh5UMqwbUYueoj7pWeJYNAgChY5rmRmUibDvJ16JSViMJIpZitsKgwF/BM4y5g5l8D8a7fLByFWz2WqZDQ==

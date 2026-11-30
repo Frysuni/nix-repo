@@ -1,0 +1,10 @@
+StorePath: /nix/store/gg5b91g46ygd5vhw88413skmcspz21nh-giflib-6.1.3
+URL: https://cache.nixos.org/nar/0ji53jr28114j35k8463fv57wsl4nyvi9xii090bdlcmnhig8njr.nar.zst
+Compression: zstd
+FileHash: sha256:1b8xvnwnb2xf8qpykwxpg83qjxrg4n9xmw39j5wbs0wmy2kxxx1k
+FileSize: 110981
+NarHash: sha256:0ji53jr28114j35k8463fv57wsl4nyvi9xii090bdlcmnhig8njr
+NarSize: 487320
+References: n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84
+Deriver: g67fm5z9901i8ysv7bk53x1srdlrmngi-giflib-6.1.3.drv
+Sig: cache.nixos.org-1:kcEJ0o/Uusqo8ZQdaWmoGSEY1eudxs8U3Oj9S11d9uPVnUzvPpcf+RgLpavouMMw9IwMPTqL7fkfeA3Pg2aiCw==

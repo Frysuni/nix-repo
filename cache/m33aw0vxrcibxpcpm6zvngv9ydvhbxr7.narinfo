@@ -1,0 +1,9 @@
+StorePath: /nix/store/m33aw0vxrcibxpcpm6zvngv9ydvhbxr7-pipewire-1.6.11-man
+URL: https://cache.nixos.org/nar/1csmm5yg22dkgxk6902cr4r6javha9d7dn6hi6cph2b6rjgszl39.nar.zst
+Compression: zstd
+FileHash: sha256:1p87jzi82mqzry1m1yjy1sb7dnr7snnzkjy8pxh3bmxwm0ndpnkr
+FileSize: 133810
+NarHash: sha256:1csmm5yg22dkgxk6902cr4r6javha9d7dn6hi6cph2b6rjgszl39
+NarSize: 157528
+Deriver: 862f1mrssjmj4jh17kbsp4rh2g4hl2dv-pipewire-1.6.11.drv
+Sig: cache.nixos.org-1:EtdcAzYZSUoKrtXfsb29/VLi/DLCgbgOSP3DPpUNL5QEIbM+fUvEokEKxAj0r/1Yt+Gd+rv1CXuXpfTXDh0BCg==

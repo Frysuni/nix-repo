@@ -1,0 +1,9 @@
+StorePath: /nix/store/8a1dk4n91dvn7wxkmcav58bpsqchh3c4-libxcrypt-4.5.2-man
+URL: https://cache.nixos.org/nar/0d357ads7av7p8bir27acjn4xz5r9d2plkzvh7ibv2ni73hc1xpz.nar.zst
+Compression: zstd
+FileHash: sha256:0z3qwgb3wlqiy5l0sln0n9cq1321n7ii1hs1n1scz3lji49px5cw
+FileSize: 14409
+NarHash: sha256:0d357ads7av7p8bir27acjn4xz5r9d2plkzvh7ibv2ni73hc1xpz
+NarSize: 16952
+Deriver: z6kyb366m1ngd7vx1hk1cfgqc7q69cqp-libxcrypt-4.5.2.drv
+Sig: cache.nixos.org-1:Flo2p1BswJh1/IrXsaDstIe4jjY2r7aMKJTcjry+dZG3XyDDPp1aS0o2vX1kqQ5umymiOMLR1p0VAXHU9WptCQ==

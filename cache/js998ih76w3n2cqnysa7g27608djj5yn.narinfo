@@ -1,0 +1,10 @@
+StorePath: /nix/store/js998ih76w3n2cqnysa7g27608djj5yn-gdbm-1.26-lib
+URL: https://cache.nixos.org/nar/1nimmplk0pfip9pis88xvvnwvy8afy6mbj7d4bklfk35ykx16y0r.nar.zst
+Compression: zstd
+FileHash: sha256:00013s5br3172nnpca8w30s5wqxiqgg4c8w3bfgxcjj0b53y7b3v
+FileSize: 127875
+NarHash: sha256:1nimmplk0pfip9pis88xvvnwvy8afy6mbj7d4bklfk35ykx16y0r
+NarSize: 459336
+References: js998ih76w3n2cqnysa7g27608djj5yn-gdbm-1.26-lib n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84
+Deriver: j0mgfm9rb455yzrsqjhdrsnj8xda290w-gdbm-1.26.drv
+Sig: cache.nixos.org-1:fpNZgp/VG34DxPucfncdf7SAWmY6mw4eTAB/7pVIBgDw3z0K5VGSD2WCOrP5Wj7p91hODjSUkEvVzO5i+T5VCQ==

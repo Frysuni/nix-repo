@@ -1,0 +1,10 @@
+StorePath: /nix/store/2lm82b2dsna4vjfvg5vg1hfx4fiy69x9-gobject-introspection-1.86.0
+URL: https://cache.nixos.org/nar/1s5h1x88qkxp3273q7r7888anklf8i27szbd6k7zfb9ws0yad2xy.nar.zst
+Compression: zstd
+FileHash: sha256:1dqnmg2mks1b1iwip151q14iq41vp4qymmgkn3y5ia7b7mnvl7lh
+FileSize: 340229
+NarHash: sha256:1s5h1x88qkxp3273q7r7888anklf8i27szbd6k7zfb9ws0yad2xy
+NarSize: 1248296
+References: 2lm82b2dsna4vjfvg5vg1hfx4fiy69x9-gobject-introspection-1.86.0 r020s04y8608q03ayybg2kssia1jc9z2-cairo-1.18.6 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0 zy879gpqy4w1yyzf1q0cbfkpa9fvs7xf-libffi-3.8.0
+Deriver: lqjrh81g0iaykmappgxl41r31v8y2hff-gobject-introspection-1.86.0.drv
+Sig: cache.nixos.org-1:0WPUfKFX6wDOUY8AqCFK57JSosrTvc6EtEu0RNtVFucdV/HgjZKszu76qazQ56RdMhIZpsK+aAacQQLCzApVAQ==

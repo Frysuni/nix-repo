@@ -1,0 +1,10 @@
+StorePath: /nix/store/ahk9mmm7pwvg8v28j8k80inrv9qgk6c6-librist-0.2.11
+URL: https://cache.nixos.org/nar/1vnvg0hsxdwkzvdqi087s39wbmflwfxvc3pbvln6qk49zgfqhz7r.nar.zst
+Compression: zstd
+FileHash: sha256:1f2fsg09a2cw78yh63cymy7mzdkq47cjknybgg8jcsjminazh57v
+FileSize: 145747
+NarHash: sha256:1vnvg0hsxdwkzvdqi087s39wbmflwfxvc3pbvln6qk49zgfqhz7r
+NarSize: 441424
+References: ahk9mmm7pwvg8v28j8k80inrv9qgk6c6-librist-0.2.11 db8gz9m30n8lwszr1zahm6jx56vja3g2-cjson-1.7.19 fbf2drh0ghga6dd2fwq6y26p7dqc0sj9-mbedtls-3.6.7 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: zizxlrfs2pk7bw5s5z8sy6rg1vn3y2dh-librist-0.2.11.drv
+Sig: cache.nixos.org-1:XxVnKHIfuyFE4VfmnrpQ8oapjwp5M0NfGDZ8TECWKMVeZCoSfdNbmd90eZorXrHBRLEwEH12EY6s+09nNBojDA==

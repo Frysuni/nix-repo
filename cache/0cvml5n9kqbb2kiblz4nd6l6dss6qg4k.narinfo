@@ -1,0 +1,10 @@
+StorePath: /nix/store/0cvml5n9kqbb2kiblz4nd6l6dss6qg4k-flite-2.2-lib
+URL: https://cache.nixos.org/nar/0zw9d3jqjnrhcdlcfn8cf1qll7q0did6jb7fq81lipb507d20cgl.nar.zst
+Compression: zstd
+FileHash: sha256:0nlssd5gw52japq6n6n7hi4yvgqdh22cb85lclk7ib533ypybpr2
+FileSize: 28522236
+NarHash: sha256:0zw9d3jqjnrhcdlcfn8cf1qll7q0did6jb7fq81lipb507d20cgl
+NarSize: 63390232
+References: 0cvml5n9kqbb2kiblz4nd6l6dss6qg4k-flite-2.2-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 r645g67lgfmnzxkx46dllaw526r4a72v-libpulseaudio-17.0
+Deriver: 6hjwzi2p8cgirnv0z18afx0gwfmizra5-flite-2.2.drv
+Sig: cache.nixos.org-1:BQaYq9oHwUIXtDvZcpfnUJ8OldMsDG36hl7p10BR/Gi/r5IJTVWEvFkmriCKqJ6AlNXCgurkl8Lx97iU+ISADQ==

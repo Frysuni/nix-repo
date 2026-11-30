@@ -1,0 +1,10 @@
+StorePath: /nix/store/99ndv21v75pfxp8d0gsysl742vs6ldh0-perl5.42.3-File-DesktopEntry-0.22
+URL: https://cache.nixos.org/nar/1djscpvl2nfh72aclf6irwcwcds9j8fp28w7g417b91wdxv4fbzg.nar.zst
+Compression: zstd
+FileHash: sha256:0k6vxxvxhf55y8n7qim7zd065hn0jv2zb2vlqjj2pyj8fswcflk0
+FileSize: 10191
+NarHash: sha256:1djscpvl2nfh72aclf6irwcwcds9j8fp28w7g417b91wdxv4fbzg
+NarSize: 27848
+References: 6j38sc5gx11psa1sr39zgsma0mqka1gl-perl5.42.3-File-BaseDir-0.09 99ndv21v75pfxp8d0gsysl742vs6ldh0-perl5.42.3-File-DesktopEntry-0.22 dk23kv1h58r3ls64j9ril1kd1nahj54r-perl5.42.3-URI-5.36
+Deriver: 2l9g4xhwg8m324z6rf2apvjd6p2fz65n-perl5.42.3-File-DesktopEntry-0.22.drv
+Sig: cache.nixos.org-1:vl/XOHorR5OmNtKecN9oCM8/eDW3f0wTLC32DKe33xbtkDJPYfkc/tsS1NHP8onAHvQjZ3JdlCHdrUmyTAM1Dw==

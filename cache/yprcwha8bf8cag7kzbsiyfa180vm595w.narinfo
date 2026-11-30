@@ -1,0 +1,10 @@
+StorePath: /nix/store/yprcwha8bf8cag7kzbsiyfa180vm595w-python3-3.11.16
+URL: https://cache.nixos.org/nar/1s8vqp3ixmyb40ik3kxks5c4lwqj31ipg0im0vzp22w51wqlsd3f.nar.zst
+Compression: zstd
+FileHash: sha256:0pb6yk6q3mw24ir3dw92f9ppymdslix8paa6l1zvni13z2brfljd
+FileSize: 48598223
+NarHash: sha256:1s8vqp3ixmyb40ik3kxks5c4lwqj31ipg0im0vzp22w51wqlsd3f
+NarSize: 133042360
+References: 0vqb1mcas5j8dv6bhbrshinlgsg6bvgi-gcc-15.3.0-lib 17xmg38m60inc59az3frp540ccrwn2r8-util-linux-minimal-2.42.2-lib 217wr6zsyp3hkrvsrl5h4d7yphdm4wir-mpdecimal-4.0.1 2gkqj0v0msfcagwf5ix199rf1lnwf2a1-expat-2.8.3 9ipfvwnqp1q8ijnmi5sxvlx9r8w34lw3-bash-5.3p15 bdwsskqikgdlq94xqh5dvyd8263w995g-xz-5.8.3 c6mgy63s5y1353152dp2s2jaig026j3h-readline-8.3p3 h6q94p1jw42irzqybm1049fmxakh8701-mailcap-2.1.54 hg41dqig0qxm7shyi0a0xkw29a14i3js-openssl-3.6.3 js998ih76w3n2cqnysa7g27608djj5yn-gdbm-1.26-lib l3p6y554mkxi4vipnnp8809kxj0g1lyv-zlib-1.3.2 n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84 p0ff33dca0fbkskqwrl3spvxcn5974h0-tzdata-2026c pfww4nv3wkgpyk1jvqqpz6ymxgj7cbbh-libxcrypt-4.5.2 wb232z007b8qynidq89lli8lb2c4q0r4-libffi-3.8.0 xcv2rrfly0za0kdhzvmc0j2a6074zkib-sqlite-3.53.3 xz5xsq0nihfs15fbknz5w0yblg04760q-bzip2-1.0.8 yprcwha8bf8cag7kzbsiyfa180vm595w-python3-3.11.16 zz125vwahb637g5ckl046ll8fcqmc8pk-ncurses-6.6
+Deriver: bwmi1n7h7l76gmrvsqwy8993prckr4sj-python3-3.11.16.drv
+Sig: cache.nixos.org-1:1qPMSM/y7cUtbM/zbOlm0gJsPjQQnwrDGrA53LyXohBBpmCxfJ8QBXe6ERk4HIZKNBEtz+9vI8T8U3LE5zo+BA==

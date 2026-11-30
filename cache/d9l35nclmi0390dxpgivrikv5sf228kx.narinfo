@@ -1,0 +1,10 @@
+StorePath: /nix/store/d9l35nclmi0390dxpgivrikv5sf228kx-gnutls-3.8.13
+URL: https://cache.nixos.org/nar/0s17ywq6jhgvypil4ig4gdnr5rl281vnsv4q8ssxaa0hjy3k0rqa.nar.zst
+Compression: zstd
+FileHash: sha256:1wycfcn5zgnvjl6dsrxmqrdjy73k3x6rp5li9m8g7nlwglzhb3y4
+FileSize: 1386000
+NarHash: sha256:0s17ywq6jhgvypil4ig4gdnr5rl281vnsv4q8ssxaa0hjy3k0rqa
+NarSize: 3732704
+References: 0vqb1mcas5j8dv6bhbrshinlgsg6bvgi-gcc-15.3.0-lib 26m93d2bs16y6s3aby48w3iyi4wrs9gw-dns-root-data-2025-04-14 4xxc7cldibnlw5496qg5d45i0nmxyz11-nettle-3.10.2 d9l35nclmi0390dxpgivrikv5sf228kx-gnutls-3.8.13 hz954b4dkbxmwl3vbisipn0ww9hqlyf4-libtasn1-4.21.0 jwyskbj2mc7izs67ib2msydsh0vbnwl9-gmp-with-cxx-6.3.0 n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84 nga9d6m9iplygw3iqghk2g840nz7b0gy-libidn2-2.3.8 qvh3wmxf35f8cb8sgb99cysrqikijzvj-unbound-1.26.0-lib s03pwvivxwjqbk3iflyhqyv4ryhfj374-p11-kit-0.26.2 yh8rykx8wakl1ccn8rc351f6r2wbg4cn-libunistring-1.4.2
+Deriver: 0sdjgha2icxicq08v9xac2cdb03ddiyp-gnutls-3.8.13.drv
+Sig: cache.nixos.org-1:cdrkfqtvL0e488HxKioOJXkhhekbmdruy4yThLpjr0EPFdpusSSG+wmOwIKYzmErhjfZoz2P3w+LpOPV2ZfPCQ==

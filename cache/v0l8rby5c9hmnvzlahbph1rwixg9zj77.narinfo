@@ -1,0 +1,9 @@
+StorePath: /nix/store/v0l8rby5c9hmnvzlahbph1rwixg9zj77-libmpg123-1.33.7-man
+URL: https://cache.nixos.org/nar/1ycfmy7dihflvipn9zwg2b6436198j82jawa09vdcf204gbw8jfp.nar.zst
+Compression: zstd
+FileHash: sha256:17a1p1r0fgw54548wrrm412nx0xjnp3qb0gs0npgzjd9ig7dc79p
+FileSize: 17041
+NarHash: sha256:1ycfmy7dihflvipn9zwg2b6436198j82jawa09vdcf204gbw8jfp
+NarSize: 17752
+Deriver: skxn47skn3cxbb2s2mprnh067jnyzy8i-libmpg123-1.33.7.drv
+Sig: cache.nixos.org-1:qqGA2iiUa7OvNJl/ypAENTQ7wkUAcoTBmZ8CArr5Sv8BIsTWCa6xiZotn49xcGrRUZg0B8EMf0YAD6BKvQBHAw==

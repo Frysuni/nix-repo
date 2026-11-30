@@ -1,0 +1,10 @@
+StorePath: /nix/store/b18xmfv4zvbf4pk11mw4if0i4905smxd-steam-run-1.0.0.87
+URL: https://github.com/Frysuni/nix-repo/releases/download/onlinefix-linux-launcher-2.7.1-52413b92fe4f37d5e283/0ypn335dpk91hsr13hf3cyab9ckmab8psfm9l9dq8x45nxpnwnwf.nar.zst
+Compression: zstd
+FileHash: sha256:0ypn335dpk91hsr13hf3cyab9ckmab8psfm9l9dq8x45nxpnwnwf
+FileSize: 209
+NarHash: sha256:1v847ybh80x8msxv5abh140y3hd14mifrm27mgwrjdhnfl6w6j07
+NarSize: 528
+References: liwzpwmsi4l4qaf9b3m8p8kf10p6dv1p-steam-run-1.0.0.87-bwrap
+Deriver: shx1sanzmx4hpgq0xi1msz1957fry5w9-steam-run-1.0.0.87.drv
+Sig: Frysuni-nix-repo-1:2yhOV1M1mfY7tQfCGzsqIr0mT9fdVjQhMTg77WcbVIsZVmj8AVe2rzVTg7jjyW6PEIR03dBNbVKL4uO8iy05CQ==

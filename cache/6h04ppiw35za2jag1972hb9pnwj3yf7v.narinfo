@@ -1,0 +1,10 @@
+StorePath: /nix/store/6h04ppiw35za2jag1972hb9pnwj3yf7v-zint-2.16.0-lib
+URL: https://cache.nixos.org/nar/0rv6z2qh8yc51jk4p41j7c8nym2rlkmm4hip3w09qfqbi1falm44.nar.zst
+Compression: zstd
+FileHash: sha256:16rgiq2hb2i6r8nadns7v2zqx9km8w5flaxm2c1wq67j79afcqgr
+FileSize: 609433
+NarHash: sha256:0rv6z2qh8yc51jk4p41j7c8nym2rlkmm4hip3w09qfqbi1falm44
+NarSize: 1042760
+References: d7pn11xv3qyfdfx33fgwvcqlnxhlnhpj-libpng-apng-1.6.59 kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: iw9rc13xby48j1q1vhkzijnzhd9p9mvz-zint-2.16.0.drv
+Sig: cache.nixos.org-1:ZaZxdPPVs/Y6Q4cKrSw6wJLFZtdRj+S9pn43P0qtGtlAeo3Ma5eLtUZzQUWbGo6s46iX3CvyPw1+crDlPAqPDQ==

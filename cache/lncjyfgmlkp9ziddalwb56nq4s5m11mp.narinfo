@@ -1,0 +1,10 @@
+StorePath: /nix/store/lncjyfgmlkp9ziddalwb56nq4s5m11mp-libgpg-error-1.61
+URL: https://cache.nixos.org/nar/18wvkbg8gxg110mpav2w444dypyrvzfqhmfkhaw297z6pl80r5ik.nar.zst
+Compression: zstd
+FileHash: sha256:1rwaaz0pqc0dd1h3441dzyi21qp8mx7y5sgasv74bh6r72fnndcs
+FileSize: 256763
+NarHash: sha256:18wvkbg8gxg110mpav2w444dypyrvzfqhmfkhaw297z6pl80r5ik
+NarSize: 907968
+References: lncjyfgmlkp9ziddalwb56nq4s5m11mp-libgpg-error-1.61 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: ga46y7sm6cxqazf75pbg3w2hla7wjv6d-libgpg-error-1.61.drv
+Sig: cache.nixos.org-1:+yskj4qCqT1QivlqKHieK4wZdPSrYaDfPazQk1zOaSMpMzExZp4k6bV3D1eKnAjOH+sX1hfRcYrCQEcoz6keBQ==

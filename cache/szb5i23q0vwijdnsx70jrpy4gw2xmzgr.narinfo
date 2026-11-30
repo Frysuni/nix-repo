@@ -1,0 +1,10 @@
+StorePath: /nix/store/szb5i23q0vwijdnsx70jrpy4gw2xmzgr-polkit-127
+URL: https://cache.nixos.org/nar/1qclpavwlhrl1ycd811ssgknnc2xl3msrzxdakmam6v8bn24rx15.nar.zst
+Compression: zstd
+FileHash: sha256:1fra0g2gxckj7ijcyk32lml17w3bw1qqfhbx7f7ryz12w7q2vvbr
+FileSize: 192520
+NarHash: sha256:1qclpavwlhrl1ycd811ssgknnc2xl3msrzxdakmam6v8bn24rx15
+NarSize: 640120
+References: 3qyhgb1c4m53rxbs8liirqpbrcq5wz4x-duktape-2.7.0 7mywrj249qlgrrx2vwwy4dv1cmdrms9g-glib-2.90.0 g1k95gdh8j7i66igvmdg5mqkmwig7mmz-linux-pam-1.7.2 hd6qrzgv3g0079rb7xgkc58q17hxjygd-glibc-2.44-57 sx6h236vy782fw6kmp8p2j6mrlyba1zf-expat-2.9.0 szb5i23q0vwijdnsx70jrpy4gw2xmzgr-polkit-127 yim0wif8g7wm2aqhgq491sa9wj7i2nab-systemd-minimal-libs-262
+Deriver: f7bqvgfkqwfqxcxpirsh8lh6s771v8j5-polkit-127.drv
+Sig: cache.nixos.org-1:wkiJt026GW//Q4MgfWr5v8PwM6cz0mgwaHPDKAP+dq8VCXlGmPbBvouMti0MidgDliQTFgD0Ixfssx3bzpewBA==

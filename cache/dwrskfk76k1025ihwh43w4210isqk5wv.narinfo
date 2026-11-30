@@ -1,0 +1,10 @@
+StorePath: /nix/store/dwrskfk76k1025ihwh43w4210isqk5wv-gssdp-1.6.6
+URL: https://cache.nixos.org/nar/0x6z2pqzrpkvhkxampz879mwqip69zydlm1b3pvqyzvzm6825v7c.nar.zst
+Compression: zstd
+FileHash: sha256:0xsl46ks9xsv41399r5kichjd3l6s7vczvsfam2jn37xdvxnxff9
+FileSize: 45131
+NarHash: sha256:0x6z2pqzrpkvhkxampz879mwqip69zydlm1b3pvqyzvzm6825v7c
+NarSize: 122896
+References: dwrskfk76k1025ihwh43w4210isqk5wv-gssdp-1.6.6 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0 srd6l83hc8dr35kbnll2cpwhpr44sbcn-libsoup-3.8.0
+Deriver: wgxr8fw2qh5lvjh0vxp0gm45jyagxmgz-gssdp-1.6.6.drv
+Sig: cache.nixos.org-1:D3ts2eIW/RyHO8YwcB260X/R5pZop4/2lSxG8MD1W/UeP9FZCe5RWYhc/75RJxLRQK8cunk3IhseFKCq9d4+Dg==

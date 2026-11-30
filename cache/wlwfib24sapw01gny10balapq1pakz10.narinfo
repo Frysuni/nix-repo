@@ -1,0 +1,10 @@
+StorePath: /nix/store/wlwfib24sapw01gny10balapq1pakz10-libcap-ng-0.9.6
+URL: https://cache.nixos.org/nar/0n8sfviyms8fqs67d4nbm0h2xvxywgsa0im789z8d791zipfbf32.nar.zst
+Compression: zstd
+FileHash: sha256:1g78c1ac3awp51zrhqpv2663knvc9pdybcc6fsfg4vb8l45i6i7m
+FileSize: 58330
+NarHash: sha256:0n8sfviyms8fqs67d4nbm0h2xvxywgsa0im789z8d791zipfbf32
+NarSize: 181640
+References: r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 wlwfib24sapw01gny10balapq1pakz10-libcap-ng-0.9.6
+Deriver: 31b8m13vqjhrb2k67yq7bzxvydjixl2k-libcap-ng-0.9.6.drv
+Sig: cache.nixos.org-1:5sbkyivON4hixVAYHEhkqVcQhUfK2jKm2By87SrB2H65sEv9j/vhkgnv6clPJ9kpwPzLiJr1KnQykP2AKqzKCA==

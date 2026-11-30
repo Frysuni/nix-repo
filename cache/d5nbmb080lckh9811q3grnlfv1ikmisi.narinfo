@@ -1,0 +1,9 @@
+StorePath: /nix/store/d5nbmb080lckh9811q3grnlfv1ikmisi-alsa-topology-conf-1.2.5.1
+URL: https://cache.nixos.org/nar/0pjnlwgic5c8lgi67kc8fh6i5y101v5nkxfp66izymy8dwin8vry.nar.zst
+Compression: zstd
+FileHash: sha256:1sgb63jfhs7k3iaj8vd6bpc2n650aagpf2w4zxisxzjiq3qyyyhj
+FileSize: 14570
+NarHash: sha256:0pjnlwgic5c8lgi67kc8fh6i5y101v5nkxfp66izymy8dwin8vry
+NarSize: 344168
+Deriver: z0cl5m7l7j4kik7kdcd55w6z9g0zn5k0-alsa-topology-conf-1.2.5.1.drv
+Sig: cache.nixos.org-1:UN7snQslPvkHm7fl0O913mRkHZk1LM67Hy8W60M1uS3E1Ub3eRStAlkigLjmKad+Eqy5yF/9wMHlUNtcIsVeAQ==

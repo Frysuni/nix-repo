@@ -1,0 +1,10 @@
+StorePath: /nix/store/5vxk243jq4xmjwsga9fv9h7gyi6nrqyr-rpds-py-0.30.0
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/1lphpbnv0drvqfdgkjjvd77krsy880li5ngln4c72pkbjchip84d.nar.zst
+Compression: zstd
+FileHash: sha256:1lphpbnv0drvqfdgkjjvd77krsy880li5ngln4c72pkbjchip84d
+FileSize: 381977
+NarHash: sha256:1g4jpg7y2nsc6lxnkd2b69iap0wdhgk0zziwjl8m9y2l03q51cij
+NarSize: 1076192
+References: 5vxk243jq4xmjwsga9fv9h7gyi6nrqyr-rpds-py-0.30.0 wi6kaycsa2479qrxv9xy6yg3q5ggfs6j-gcc-15.3.0-libgcc
+Deriver: qfp066j21z1j6kmq46xqaw3vdiq7g4w7-rpds-py-0.30.0.drv
+Sig: Frysuni-nix-repo-1:UwjjhXO1+6HdwwhErFX+iqA7Cxw+3xftVo4F1Q7wE6F0HazNGaPHMVB9HFHKQV5nX9vj0gyLYOYyUcHcCiSeBw==

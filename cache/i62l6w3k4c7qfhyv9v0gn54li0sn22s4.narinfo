@@ -1,0 +1,10 @@
+StorePath: /nix/store/i62l6w3k4c7qfhyv9v0gn54li0sn22s4-python3.11-pygobject-3.56.3
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/1igsjcamvbdm0qv87n0i82wd4jhmz4d7ynm1ca8vnzyk2z3da5rh.nar.zst
+Compression: zstd
+FileHash: sha256:1igsjcamvbdm0qv87n0i82wd4jhmz4d7ynm1ca8vnzyk2z3da5rh
+FileSize: 383645
+NarHash: sha256:05rckbjaap1912q5rvmxh2s12z1s5b66hzs4vzxsfvcvlfz0vxfg
+NarSize: 1240936
+References: a3hr0l5skscvbkcr7kz3nhi4linz1p71-glib-2.88.3 i62l6w3k4c7qfhyv9v0gn54li0sn22s4-python3.11-pygobject-3.56.3 imkw2kilahmpk5c2n0img67wq8ij717v-cairo-1.18.4 n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84 wb232z007b8qynidq89lli8lb2c4q0r4-libffi-3.8.0
+Deriver: szg8ai4x189723p9kiizslw84sq5bd5j-python3.11-pygobject-3.56.3.drv
+Sig: Frysuni-nix-repo-1:jZbddwhCf82oGmsUDTw6AuCFIX1yKRa5zubI131O11zfNTOC4AkXtvFzaemWQpxkvVoQx0Bry0FnTnl/d7hNCA==

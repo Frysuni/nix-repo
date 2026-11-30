@@ -1,0 +1,10 @@
+StorePath: /nix/store/fvjava8j30snn73swinnx10x8c6s8sy7-libxinerama-1.1.6
+URL: https://cache.nixos.org/nar/1ssj032dvnbppzapl87fg65wskpsng8lwshq4dd6pg6b2rp8c9h2.nar.zst
+Compression: zstd
+FileHash: sha256:1wm0imvx3nfbfvn7d685l68y674jx83dymsq1xf1qfn7lpv4klsb
+FileSize: 7208
+NarHash: sha256:1ssj032dvnbppzapl87fg65wskpsng8lwshq4dd6pg6b2rp8c9h2
+NarSize: 22240
+References: 3vlnkr6z7hh86rrn087df45s4cfjxy65-libx11-1.8.13 fvjava8j30snn73swinnx10x8c6s8sy7-libxinerama-1.1.6 m51xyp95w4gnhcbncz6xi0x5519m293i-libxext-1.3.7 n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84
+Deriver: nwjf0gv04in3nwllmsvnx8k2iq1mr6hw-libxinerama-1.1.6.drv
+Sig: cache.nixos.org-1:Mp8Xi8dxdwEGPD7N+V/vE2Vug4YfW3nFbykaVf7SSY7ZVUogA9IetyxGLw+lm/D5iU38k0o/Sg+5pfkhb+TfAA==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/16myzdy36dg2cyn58gxyl5hw9zlf0nkn-cattrs-26.1.0
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/16p7vnh3sv26q7y5ss2x28zix24wc4crl90jl1wa1mxvja7dxkqy.nar.zst
+Compression: zstd
+FileHash: sha256:16p7vnh3sv26q7y5ss2x28zix24wc4crl90jl1wa1mxvja7dxkqy
+FileSize: 158632
+NarHash: sha256:0in50f6pisqjhgca5lmsarsy62p556l7yby5ag51a69ihbqwi089
+NarSize: 612432
+References: 16myzdy36dg2cyn58gxyl5hw9zlf0nkn-cattrs-26.1.0
+Deriver: iv2w0myp77i9r90p9mri5jpb07s4x7rd-cattrs-26.1.0.drv
+Sig: Frysuni-nix-repo-1:pJkfmsb375iosqItah4gqKT4Q4CVL/9LRLf2bo5GCgE8lKq4+A9M589BBmOyKDOtk3+GOD9py8vdtbPG3x6rAA==

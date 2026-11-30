@@ -1,0 +1,10 @@
+StorePath: /nix/store/8x4c8zah3fbnyckaic4sskjbw7d2y98n-util-linux-2.42.4-bin
+URL: https://cache.nixos.org/nar/1b7l4lpq40wdga1mml8haz7vsk4ilj4iya2f4hkfyhmc62lzxip0.nar.zst
+Compression: zstd
+FileHash: sha256:0w36f2fw95ixi6dc3j23axbl43d1f9dbsqlcnkw056fz8xf7sdqw
+FileSize: 2156105
+NarHash: sha256:1b7l4lpq40wdga1mml8haz7vsk4ilj4iya2f4hkfyhmc62lzxip0
+NarSize: 10358664
+References: 047ad90i3pczp4jzczpxqi5gv1wiqi3h-util-linux-2.42.4-lib 3wx2qb4gji3qbl9pn542z6wlb8mc2rmg-util-linux-2.42.4-swap 5j2w6s0j5jnjdb07qcgka29lblnrszrf-systemd-minimal-libs-262 7jik7skaxj1m75kjryzzybk7s9g23g5h-shadow-4.20.3 8x4c8zah3fbnyckaic4sskjbw7d2y98n-util-linux-2.42.4-bin adz753psjvfr4j597fprrh4p0cvjylx9-ncurses-6.6 ajn83h1fdvxjv69fg1fpi6wcmhbkmzh3-linux-pam-1.7.2 da0jhl7dj82flrp9wld11jp3pvs9raxa-sqlite-3.54.0 gmg6s9xnh3sz85ncf0kskf6fxzmqm169-util-linux-2.42.4-mount kl035dj7i7175xyh89m99khlc14qn4hr-util-linux-2.42.4-login kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 sdpnslbxnnk478naxv14zi3qs9p71ira-util-linux-2.42.4-lastlog wlwfib24sapw01gny10balapq1pakz10-libcap-ng-0.9.6
+Deriver: 8024mc4f4lvlmfvrmf4r0y0rd4nh356c-util-linux-2.42.4.drv
+Sig: cache.nixos.org-1:N6yT2x/ik5M7w4f7RzH6Jd4JypSUXIsR57Pz1sUP2Po6E4EFjLmRXGc3JrEiOvvC+4zAPr7DE3kS9s81WPLDDw==

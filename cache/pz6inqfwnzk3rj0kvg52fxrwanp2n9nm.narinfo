@@ -1,0 +1,10 @@
+StorePath: /nix/store/pz6inqfwnzk3rj0kvg52fxrwanp2n9nm-fontconfig-2.18.3
+URL: https://cache.nixos.org/nar/0cijgn2dv0p72g3hdwjmvyy05m91kc6a0832w974a68lgg3dvggv.nar.zst
+Compression: zstd
+FileHash: sha256:1wdr0kdq5mflhasrhqsb7i88js4zlvqw6m2cjrp15kzigv8n0qnh
+FileSize: 461694
+NarHash: sha256:0cijgn2dv0p72g3hdwjmvyy05m91kc6a0832w974a68lgg3dvggv
+NarSize: 1218200
+References: 0zhvihb7r16n9ghyyf2y69c9c6hh36cq-dejavu-fonts-minimal-2.37 pz6inqfwnzk3rj0kvg52fxrwanp2n9nm-fontconfig-2.18.3
+Deriver: c7mx0ann1bc9rb1m2ghj91a4z0gqv2qf-fontconfig-2.18.3.drv
+Sig: cache.nixos.org-1:gl4ngo23kZF4wuWXKryVLIJ8UV8MpbKFd4GqYeRxfSgBdqnz5a+1P6mnCgtUchVOcU3PLmRC3iIj902XgnTXAg==

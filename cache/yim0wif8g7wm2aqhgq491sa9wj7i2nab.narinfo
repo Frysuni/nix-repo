@@ -1,0 +1,10 @@
+StorePath: /nix/store/yim0wif8g7wm2aqhgq491sa9wj7i2nab-systemd-minimal-libs-262
+URL: https://cache.nixos.org/nar/01zs87qiwqgaxgq88irakjvwyf3f3shqw260bw41k165lsapi66y.nar.zst
+Compression: zstd
+FileHash: sha256:0lq8yqnm518bh6m84afrmi43gla8ikhapx4v6h3z29jj43k2k5rg
+FileSize: 946728
+NarHash: sha256:01zs87qiwqgaxgq88irakjvwyf3f3shqw260bw41k165lsapi66y
+NarSize: 2519736
+References: bvjdinaj5fwx7l5y11sm5kbglgvkwwj6-xz-5.8.4 gaw7hmmjnayygccqi84civ7z6m1ac5sl-zstd-1.5.7 hd6qrzgv3g0079rb7xgkc58q17hxjygd-glibc-2.44-57 wgx3k60g8na3mva33k630p3mmmfhgcxi-lz4-1.10.0-lib yim0wif8g7wm2aqhgq491sa9wj7i2nab-systemd-minimal-libs-262
+Deriver: ysqshv0vfdhri9da1abmallmx9fj22q3-systemd-minimal-libs-262.drv
+Sig: cache.nixos.org-1:ADXxFLARRruA0N2UM2VNGBUWgpoq+bbyZjoTWlx900HYdPC9l8pBj0KZC4IsiKtBbhBsfFWL9WccpFKJ2DZiCA==

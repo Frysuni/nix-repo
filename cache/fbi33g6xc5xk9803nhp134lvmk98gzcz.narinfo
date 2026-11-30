@@ -1,0 +1,10 @@
+StorePath: /nix/store/fbi33g6xc5xk9803nhp134lvmk98gzcz-sbc-2.2
+URL: https://cache.nixos.org/nar/0024aga0f3db4dsywf1m660chk28dwc8kjzsz9p7a25z2z8905p7.nar.zst
+Compression: zstd
+FileHash: sha256:1vvd9dn7aya67fybgsg37kj48vyyyrx64kr8kkav6yrb99bhmkry
+FileSize: 57961
+NarHash: sha256:0024aga0f3db4dsywf1m660chk28dwc8kjzsz9p7a25z2z8905p7
+NarSize: 283696
+References: fbi33g6xc5xk9803nhp134lvmk98gzcz-sbc-2.2 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: sa39z46rrgi8q3n5ypanchdlk38rqyp7-sbc-2.2.drv
+Sig: cache.nixos.org-1:kzfQcRQeXlGESTAZj2AACRwNU2bvvkwx7aYMbG3jnl7G5Jpbj7dn+xZmdF/R/mFtDGEe9BSBiCLs2qbUPa15CQ==

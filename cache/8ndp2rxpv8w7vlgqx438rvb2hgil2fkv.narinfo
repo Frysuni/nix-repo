@@ -1,0 +1,11 @@
+StorePath: /nix/store/8ndp2rxpv8w7vlgqx438rvb2hgil2fkv-OFMELauncher.jar
+URL: https://github.com/Frysuni/nix-repo/releases/download/onlinefix-linux-launcher-2.7.1-52413b92fe4f37d5e283/1hrx26cy67islqblbdh5qa1h374h66429d7nv4y8a1jhsl334sff.nar.zst
+Compression: zstd
+FileHash: sha256:1hrx26cy67islqblbdh5qa1h374h66429d7nv4y8a1jhsl334sff
+FileSize: 10911956
+NarHash: sha256:0zlqc7y4mjymgxb0vk1kf5z3swyylkl3z6fh1cy9kgkqdna8q15w
+NarSize: 11515016
+References: 
+Deriver: j81iyr2j761scdaxr90j4ra87ypavmfb-OFMELauncher.jar.drv
+Sig: Frysuni-nix-repo-1:gEn7ZVutDzCR4ttqVxpiEGU0c8KHUJhb4vzyGHDOENIRIyt28bsvFvTgNRYWwYbmp3OpJBD0kn9Z1TD/l/yPBA==
+CA: fixed:sha256:1ld5vhp4shi86wfddhf9jf1nzydc4lfjs43p2hdfqsb6q0n4zblw

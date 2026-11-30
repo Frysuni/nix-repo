@@ -1,0 +1,10 @@
+StorePath: /nix/store/pk7pncp5p3ryh3iapxizf4r2qvb0ass0-ruamel-yaml-0.18.14
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/1k68c6s6d9hxqsblbxmyq7vx45r5b24hyyncg3m7a9c4yhjiypnc.nar.zst
+Compression: zstd
+FileHash: sha256:1k68c6s6d9hxqsblbxmyq7vx45r5b24hyyncg3m7a9c4yhjiypnc
+FileSize: 325438
+NarHash: sha256:0sdszby9rsd11ra1fgvwhjzll2nkfkcgf2yg1k7v0ksryrw9aiyv
+NarSize: 1252840
+References: pk7pncp5p3ryh3iapxizf4r2qvb0ass0-ruamel-yaml-0.18.14
+Deriver: 2hfnd4g269jqqhhfhnalw390xrywr6s0-ruamel-yaml-0.18.14.drv
+Sig: Frysuni-nix-repo-1:b/EbAqih/CS80OFQm7T+3O8p+V/w69OlE67ja0lEkgCeaDZ1LPBa7rcrQKXU+Eu3KG0ziZcGaUQlh/Wqbh6bCw==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/5rhc3kkdynjg20ahqx4iljaskaxf8wa7-libnfnetlink-1.0.2
+URL: https://cache.nixos.org/nar/1wpga68nj78wrbhx49sjr5p7780azfyz4c853z5lgvf0ppfw9r0i.nar.zst
+Compression: zstd
+FileHash: sha256:1qrfzaniiz666s1xncwpsk5lfg8d4z5kf1943vas46k6fm9vd3kn
+FileSize: 22958
+NarHash: sha256:1wpga68nj78wrbhx49sjr5p7780azfyz4c853z5lgvf0ppfw9r0i
+NarSize: 60648
+References: 5rhc3kkdynjg20ahqx4iljaskaxf8wa7-libnfnetlink-1.0.2 hd6qrzgv3g0079rb7xgkc58q17hxjygd-glibc-2.44-57
+Deriver: kngfplrv327j6xpldhgf94zv45vqyn4i-libnfnetlink-1.0.2.drv
+Sig: cache.nixos.org-1:ZYh41KsvgeexkPRc2HecPk8chaRpfEsEt/GDdKTVkinOF3b6CWHlo7SSkxdgPQcI/FR5qfG6HWBB/g86A0EZCw==

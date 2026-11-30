@@ -1,0 +1,9 @@
+StorePath: /nix/store/qnnasp2004w0brsr95lc91wjwgf59ab3-flac-1.5.0-man
+URL: https://cache.nixos.org/nar/0yq3xyp7zjy9aclv3919jnngf61h1vkc6g8klrv9wxiq62vgaa4f.nar.zst
+Compression: zstd
+FileHash: sha256:0g4nvgjhm8byas96x02mrvb1j1lr7jdk3166v4wmvkn0ym36y3h1
+FileSize: 18790
+NarHash: sha256:0yq3xyp7zjy9aclv3919jnngf61h1vkc6g8klrv9wxiq62vgaa4f
+NarSize: 19512
+Deriver: gfa70w2ix6nsn6ygiiinfncpgb26acxv-flac-1.5.0.drv
+Sig: cache.nixos.org-1:WtpHfGOUXlLGtaw/po1Fb9TGpAu3OMiwDmcz2tu1AkeugE/m+z2QDAnclVLg6V4dJPYiR73X1bgCcFWy4zgaBg==

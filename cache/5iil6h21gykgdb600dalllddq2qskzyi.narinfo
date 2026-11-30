@@ -1,0 +1,10 @@
+StorePath: /nix/store/5iil6h21gykgdb600dalllddq2qskzyi-proton-cachyos-proton-11.0-1-nightly
+URL: https://github.com/Frysuni/nix-repo/releases/download/proton-cachyos-nightly-proton-11.0-1-nightly-b31643e80b72c858afc4/0xxasjm58i440qaxbafmqx373my6qinsd52xnb11xgv4k0j1z31l.nar.zst
+Compression: zstd
+FileHash: sha256:0xxasjm58i440qaxbafmqx373my6qinsd52xnb11xgv4k0j1z31l
+FileSize: 206
+NarHash: sha256:0g5dd2xvdnxcjxzmxz13sfs41xncg3gdryf9s79b6nai54hyfkkl
+NarSize: 384
+References: ckd6z37g1kch5bx3xvv2f75mickg3vml-proton-cachyos-proton-11.0-1-nightly-steamcompattool
+Deriver: p6hp8acwcgclc6kq716k9279npqmzqak-proton-cachyos-proton-11.0-1-nightly.drv
+Sig: Frysuni-nix-repo-1:+5nYJVH6dwoIWiKvbNu9TehLak/5Rc7j949p9iQN2zDgzw8Izg4UWy44vKVcVL9Ss9uLU2PVS9qDHBlqJb6ECQ==

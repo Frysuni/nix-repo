@@ -1,0 +1,10 @@
+StorePath: /nix/store/mrspzxk99ji0x11g3nji509yrcdj7y5y-beautifulsoup4-4.14.2
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/1dx0j2fbd1dwd2i222grpw0s1aqlnszw578wwh7vakiq0q89a9dm.nar.zst
+Compression: zstd
+FileHash: sha256:1dx0j2fbd1dwd2i222grpw0s1aqlnszw578wwh7vakiq0q89a9dm
+FileSize: 219877
+NarHash: sha256:0xirfs5c2gf9l59rqgfpgs6imbnf9y8aij8pfhfcks35zbq3xiss
+NarSize: 795048
+References: mrspzxk99ji0x11g3nji509yrcdj7y5y-beautifulsoup4-4.14.2
+Deriver: c1sci8idq05l0iq274c1lzm3x8plh9nw-beautifulsoup4-4.14.2.drv
+Sig: Frysuni-nix-repo-1:o8fWklHQGBg4tgUu9SsYrBbXsVV/13YlDs7iJTVdc22lE/Db5qCNWOLpkjwxyfdxPLVznq7C16Nt4CszWMDIBg==

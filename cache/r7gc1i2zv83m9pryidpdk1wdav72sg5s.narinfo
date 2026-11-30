@@ -1,0 +1,10 @@
+StorePath: /nix/store/r7gc1i2zv83m9pryidpdk1wdav72sg5s-audit-4.2.1-lib
+URL: https://cache.nixos.org/nar/08gfjw4nqa9ralf2zfha1xmpz4bjs22p5098pambfd35fqijrngc.nar.zst
+Compression: zstd
+FileHash: sha256:0yb1drx9nc6qnlb41q8rnyqwj2a20jy599cndm5dnjysv7k5g94y
+FileSize: 161015
+NarHash: sha256:08gfjw4nqa9ralf2zfha1xmpz4bjs22p5098pambfd35fqijrngc
+NarSize: 438576
+References: r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 r7gc1i2zv83m9pryidpdk1wdav72sg5s-audit-4.2.1-lib wlwfib24sapw01gny10balapq1pakz10-libcap-ng-0.9.6
+Deriver: 2llq9vhks0hnfi3ix44yfh5b9jnrynxy-audit-4.2.1.drv
+Sig: cache.nixos.org-1:Yg3dDppu6SYESQPlp5cLuPupMVuwS59CbT5Y6ufPw2Q4lLHgfbfdRmiMQicrQpbU+/x9aParBsAexaOsts7CCQ==

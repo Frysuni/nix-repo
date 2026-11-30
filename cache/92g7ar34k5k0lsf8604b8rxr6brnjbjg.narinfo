@@ -1,0 +1,10 @@
+StorePath: /nix/store/92g7ar34k5k0lsf8604b8rxr6brnjbjg-poppler-glib-26.11.0
+URL: https://cache.nixos.org/nar/0p71aq050wig7gai31q6aa69y29h9k9x175lnp1lz8p38xl3asgq.nar.zst
+Compression: zstd
+FileHash: sha256:1hqdsfgwlggjxb8n27r9qvkvgwc9yv84xlm9i0ajifdndf6kyw9n
+FileSize: 1709151
+NarHash: sha256:0p71aq050wig7gai31q6aa69y29h9k9x175lnp1lz8p38xl3asgq
+NarSize: 6232024
+References: 254b1mxrkhfykqrrw4fhzf4ks9scgm1q-libjpeg-turbo-3.2.0 28z11yz990sjcd8hh73r66mfk3mc4gab-lcms2-2.19.1 48kaamcl63bdzwh6g29dm30ir0b0646p-poppler-data-0.4.12 4hsyji0klgg9782jybwg7w4kh65yr9n7-nss-3.125 92g7ar34k5k0lsf8604b8rxr6brnjbjg-poppler-glib-26.11.0 92ymwd3gpjn4gf4gs9rhddmy3wi4zsb4-freetype-2.14.3 d7pn11xv3qyfdfx33fgwvcqlnxhlnhpj-libpng-apng-1.6.59 kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 l4cxxsx2zpmwm275wck1pmcl4g98dsy2-harfbuzz-14.5.1 myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib pnxvd50raf8l2j8qx4cdpk6g5hp2fp7x-nspr-4.40 r020s04y8608q03ayybg2kssia1jc9z2-cairo-1.18.6 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rbppbs3qnv7as8wnz7mn5h4wx0wjq4yn-fontconfig-2.18.3-lib rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0 sx0fyd6228r3m84d5bccs6d5kz81lh9n-brotli-1.2.1-lib v154wvscivq3j7cizhnfccyi8b1ws0kl-libtiff-4.7.2 yk78n107w0yzp5n0bfbf9axwwpvqgyww-openjpeg-2.5.4 ykyk7ajsw31ybw4yq72pa4a6xp7jl3zs-curl-8.23.0
+Deriver: ih4jk7d3yz81pbz4m60amjybf7rl6241-poppler-glib-26.11.0.drv
+Sig: cache.nixos.org-1:Bqr8x4885ZHl1sbQAdGXFr1irRcUqAPe6oElWSu8devQEIEzVBiBS/aEOImMVlDT+O44btWgWXtbtGLyDlupAQ==

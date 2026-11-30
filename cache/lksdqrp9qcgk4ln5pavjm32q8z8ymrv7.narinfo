@@ -1,0 +1,10 @@
+StorePath: /nix/store/lksdqrp9qcgk4ln5pavjm32q8z8ymrv7-libyuv-1908
+URL: https://cache.nixos.org/nar/0x7ylw0x4yw9y0axmym1d9yqgxzmcy5i7d69vppzbpzm9pwq89vh.nar.zst
+Compression: zstd
+FileHash: sha256:0vxhvspgzv9gs00ypar04bajzq7n5lwixxyny9vw557z24zymqwg
+FileSize: 867987
+NarHash: sha256:0x7ylw0x4yw9y0axmym1d9yqgxzmcy5i7d69vppzbpzm9pwq89vh
+NarSize: 4066720
+References: 254b1mxrkhfykqrrw4fhzf4ks9scgm1q-libjpeg-turbo-3.2.0 lksdqrp9qcgk4ln5pavjm32q8z8ymrv7-libyuv-1908 myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: pjjq464jiz8kyrs8kyamr65f6h34ir5k-libyuv-1908.drv
+Sig: cache.nixos.org-1:k4QTOYvxNb26/tvXok6A8lBCuZGAgPMtWlCGOZG1gWlDVdbTuoE2w4xd5pM5XHlGtA4CM3qrGwsvaW71QzyaBA==

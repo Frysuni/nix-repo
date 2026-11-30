@@ -1,0 +1,10 @@
+StorePath: /nix/store/wjwvwflfn09jks2gq6w470cf4qn6cbx1-at-spi2-core-2.62.0
+URL: https://cache.nixos.org/nar/0rqyx1p3bd0k8ci4xyadqzqxjfz3mg6ppqcxidf3wzgrq8fq8svz.nar.zst
+Compression: zstd
+FileHash: sha256:1qcgk94rkd3fv1awcrwkgkpycsyi6z18719gdl0s30wrhagjy3k3
+FileSize: 598666
+NarHash: sha256:0rqyx1p3bd0k8ci4xyadqzqxjfz3mg6ppqcxidf3wzgrq8fq8svz
+NarSize: 2403824
+References: 2nxx4nyf7i5a9gbcq7wm6qy9bhx5c6by-libxtst-1.2.6 5j2w6s0j5jnjdb07qcgka29lblnrszrf-systemd-minimal-libs-262 cyhr3klhvaggc0bcqqb67b25ly33bgfg-libxi-1.8.4 hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20 k93nhk2b8g7ivwm66zma4d86fafabg3f-gsettings-desktop-schemas-51.0 nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14 qbv74lpzb7i6zkv1kd3wzm7i758vmn1v-dbus-1.16.2-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0 v1jy8ggciqlyv5j297jhr9ybsv5fj5k9-dconf-51.0-lib wjwvwflfn09jks2gq6w470cf4qn6cbx1-at-spi2-core-2.62.0
+Deriver: 1fw39fiy3qk7vp48vkvap56nki4lyfz8-at-spi2-core-2.62.0.drv
+Sig: cache.nixos.org-1:1eysdhyQHusF3N1FLP24yC+kTCuiYf4RnRs7/Qp9f9MQzqmqyIJ2kBNXiuMYCztmPpOvZLdHlPFTj353dQNFCg==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/0pizli872p6agz2xcab0p87m153d15si-libxmu-1.3.1
+URL: https://cache.nixos.org/nar/1g2k2hw7ny7a2x7p2dwysn0p08zmddq1rambsk5jr25s1lzmmvwc.nar.zst
+Compression: zstd
+FileHash: sha256:0xk2lddr849hrj1i7ylm2yn5z61lxp59ss645gnvhbvqanc1z8b4
+FileSize: 65039
+NarHash: sha256:1g2k2hw7ny7a2x7p2dwysn0p08zmddq1rambsk5jr25s1lzmmvwc
+NarSize: 167960
+References: 0pizli872p6agz2xcab0p87m153d15si-libxmu-1.3.1 1hsacvz3lgj0wa5qkhxzyvwxa7hvcay5-libxt-1.3.1 ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7 nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: dvcazjhdvyq2ir1bam3r6mz3lx0bnhwk-libxmu-1.3.1.drv
+Sig: cache.nixos.org-1:iS2EkWnp2KqoJSVrf8mxu6WZ2qqQySaDAGajW2TmcQv7Icckflvl4Fyf2YPUwZRu8LaCTk0HBWrDMXek9hLBAA==

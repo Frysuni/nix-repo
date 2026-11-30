@@ -1,0 +1,10 @@
+StorePath: /nix/store/msi8n2x1pli9f1jdl1d8akkhy8kgga7r-openh264-2.6.0
+URL: https://cache.nixos.org/nar/0c3bak23djw5lmjgca9rfma2xwmn2hw84glrdm51mlj8ada9gjv8.nar.zst
+Compression: zstd
+FileHash: sha256:1zvcbnmnysg54g8ygr87iblkbimz2yi1i7rnwpjdzi8zjl6ii718
+FileSize: 552191
+NarHash: sha256:0c3bak23djw5lmjgca9rfma2xwmn2hw84glrdm51mlj8ada9gjv8
+NarSize: 1360096
+References: myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: lawf6179nkgqzll838gi0lpzxyi2j0qp-openh264-2.6.0.drv
+Sig: cache.nixos.org-1:bcm15P4KpL30MsArNIH4YtZXyhJna/mQTXQvpU4OOGhFaFMd5TaMjPIT/tnSPeSEF8pFL9axgUnuI/T+cLKSDA==

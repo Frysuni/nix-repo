@@ -1,0 +1,10 @@
+StorePath: /nix/store/30b6f486v384g16kajaxi0hysykwrmx3-python3.14-xdg-6.0.0
+URL: https://cache.nixos.org/nar/1mchrs7lqpi80xdvfcarp3dafxbd4xmr8b4v09317m83kmig9gxv.nar.zst
+Compression: zstd
+FileHash: sha256:1vxjwmsz6wkh1kyg1f5bbcny5476q8h0qdwc7nm8dph8cgz4hjk4
+FileSize: 5613
+NarHash: sha256:1mchrs7lqpi80xdvfcarp3dafxbd4xmr8b4v09317m83kmig9gxv
+NarSize: 26496
+References: 30b6f486v384g16kajaxi0hysykwrmx3-python3.14-xdg-6.0.0 bya4ansy58az5133kryqp2cvrxbnz8qy-python3-3.14.10 ydvplh5f4b3d2lcxilnp6a8x3srpirig-python3.14-clikit-0.6.2
+Deriver: 3yi3k6h2d1qqgwjp1vsgni1ynpivnrfw-python3.14-xdg-6.0.0.drv
+Sig: cache.nixos.org-1:3xwqXUyAXSoOTFG7b144vKsQVqMzs7wfWYzvfTEapmto1MIfftk4u+IbEjjCUVLpTR+DgoyTY78RByHX1/x8DA==

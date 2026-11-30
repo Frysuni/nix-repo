@@ -1,0 +1,10 @@
+StorePath: /nix/store/2p4fm5lwgb7nqblq8rgmw67l711dn32i-winetricks-20260125
+URL: https://cache.nixos.org/nar/01i762xq3rns4f9cim798r93vm20c9q6v7nq1f2mlv2phws17xr7.nar.zst
+Compression: zstd
+FileHash: sha256:1bva6irfyb3j8scmnhljrmkbmx7ndhdll3pagvjs8bg3m0zw36d9
+FileSize: 162255
+NarHash: sha256:01i762xq3rns4f9cim798r93vm20c9q6v7nq1f2mlv2phws17xr7
+NarSize: 903512
+References: 2p4fm5lwgb7nqblq8rgmw67l711dn32i-winetricks-20260125 5sgjjiqn90zmvlvlgadw7ss00nn3hpjb-gnugrep-3.12 6jw5614njszmn5v325j9lq1fwp4p6lyx-gawk-5.4.1 6wf45ca46526v5x5wkab5i7wsgn63gaz-unrar-free-0.4.0 80c50gsgpxymdhvs5c2vvnq4zfc44k2r-gnutar-1.35 a50ml7za6h61m4mv4cdbvkl33c6sx5yn-coreutils-9.12 fl6ffqm8pxv0cdmm4gx0d7vk3njd4dbc-unzip-6.0 hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20 jv5kdlkwx0l8a7jdpg21g934ff30s319-which-2.25 k07dnzmmn78daaqyhhmg67vcl98p35kf-p7zip-17.06 lfm00fnq66xfgbn099vqckabyl5jllz6-bash-interactive-5.3p20 ll4m9mcyl8jy31jfbm5ma91hvdhci266-zenity-4.2.2 niqsa6mxqsyax9lzbm261a2ml6m71vb6-perl-5.42.3 p5j6qjf5y164knqrk0yq852p3vagfyqv-cabextract-1.11 pd6kmgkpz1bmpck9sc2yr520hmvrzm1l-gzip-1.15 qmjllrv5znaiy0bfj63160rxc8qs8nxl-curl-8.23.0-bin x275j18p7dx6kv7vfj45saapbhbljia4-gnused-4.10
+Deriver: wc27dsl237i8cpip4lcsnlk1pdip0w96-winetricks-20260125.drv
+Sig: cache.nixos.org-1:f3sfl91gz4XVTYedFROe9ZvvEobHyrILa3OLF65xJTdUpLxzKaLg2q+jq/PKUUJ6OtO3nxIzzSy0qWpeXmE4Bw==

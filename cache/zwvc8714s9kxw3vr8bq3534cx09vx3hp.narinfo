@@ -1,0 +1,9 @@
+StorePath: /nix/store/zwvc8714s9kxw3vr8bq3534cx09vx3hp-libtiff-4.7.2-man
+URL: https://cache.nixos.org/nar/0j6f7ld521zkz8njni050mzxn12fjgcsj3gn9jaa80kbxsmh1y15.nar.zst
+Compression: zstd
+FileHash: sha256:16n309madvhk09sy2sdc7mj7p1sfqzmzsxa61vhwd0zrf87b7i5d
+FileSize: 136092
+NarHash: sha256:0j6f7ld521zkz8njni050mzxn12fjgcsj3gn9jaa80kbxsmh1y15
+NarSize: 152192
+Deriver: j1afsa8016qz3w41ms12ly0d3sk7fw32-libtiff-4.7.2.drv
+Sig: cache.nixos.org-1:hd/8Wc/haSVWNqNyG8k40coSA6mXaYhPbIkacrg5G6HJcv+o2gnxDVqxqRzoMxKfmOQ9mjKvOaPA85WELL4bBQ==

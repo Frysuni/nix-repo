@@ -1,0 +1,10 @@
+StorePath: /nix/store/vy28cpaz3p1cz1b22jva586m5p8nxgap-rtmpdump-2.6
+URL: https://cache.nixos.org/nar/1gxlhm0jn33pm53qqmi1gby7ljmv391qf3pnv95l2cx7rjbdsdl5.nar.zst
+Compression: zstd
+FileHash: sha256:160y0xd3fm6ch0qwg2cczqm59ardx183cgvc033a615wj220jp7k
+FileSize: 147138
+NarHash: sha256:1gxlhm0jn33pm53qqmi1gby7ljmv391qf3pnv95l2cx7rjbdsdl5
+NarSize: 507728
+References: 3h4ifcg10i9j0kj5c0cmas23v15pc7cl-openssl-3.5.9 kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 vy28cpaz3p1cz1b22jva586m5p8nxgap-rtmpdump-2.6
+Deriver: z91vxd21ms5qhmbsgmmng6scny0080xs-rtmpdump-2.6.drv
+Sig: cache.nixos.org-1:L1BokIzSNqgVu8//atWKIrABERvCtzi7VnbzOqKXyHKf3CFtan0dnLXWKR07kKWaZm2wnSo8GRUIwnsW/kewDQ==

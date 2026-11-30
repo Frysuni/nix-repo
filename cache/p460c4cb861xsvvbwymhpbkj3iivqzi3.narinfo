@@ -1,0 +1,10 @@
+StorePath: /nix/store/p460c4cb861xsvvbwymhpbkj3iivqzi3-libtool-2.6.2-lib
+URL: https://cache.nixos.org/nar/1jn9cbmp00k3s4s31zfzf6831jdbfj1ijnb9irqnlypygf5h6yyn.nar.zst
+Compression: zstd
+FileHash: sha256:0lwkf1qw68kjzcbmviphbvwjir5inx5d47wihdwgsyz5h0s1z1c8
+FileSize: 22836
+NarHash: sha256:1jn9cbmp00k3s4s31zfzf6831jdbfj1ijnb9irqnlypygf5h6yyn
+NarSize: 58360
+References: p460c4cb861xsvvbwymhpbkj3iivqzi3-libtool-2.6.2-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: rfsrpd4qfvp5xg71dhj4dd5grnp4rkdv-libtool-2.6.2.drv
+Sig: cache.nixos.org-1:CYX3TqdK7sNmrrwnkzUN1fsoFt7WZ6rJ/QZ5ASnmFzOZkvjUSiSU3Vl0ePry1V4ILQT4uj5S7tpNisUnxQWlDA==

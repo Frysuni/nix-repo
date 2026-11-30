@@ -1,0 +1,10 @@
+StorePath: /nix/store/6pjjrqlhqii4j4cpnz67zpgf74dkd1jn-gtk4-4.24.0
+URL: https://cache.nixos.org/nar/15q8d2n4jyw0dj58bswcipyarrc6qdk1xywjq0w97rz1d2dxw79d.nar.zst
+Compression: zstd
+FileHash: sha256:1xrx3pxkbi3ilc601xd125qqgajpfy5mcnz3r5fqcg2l9anbl2x1
+FileSize: 10017815
+NarHash: sha256:15q8d2n4jyw0dj58bswcipyarrc6qdk1xywjq0w97rz1d2dxw79d
+NarSize: 33428416
+References: 04b8i6dk9kfqca5ps4jcvp8vx9dx9kri-tinysparql-3.12.0 08a9clp2nbr02icjj50v81d7f5v5aam3-gst-plugins-base-1.28.8 1l0a4cq8ahhpgwx0byq2zcsi316mlzm1-vulkan-loader-1.4.363.0 254b1mxrkhfykqrrw4fhzf4ks9scgm1q-libjpeg-turbo-3.2.0 4irfnnwv8iq34pf2irccxz1ypxy3plg9-libxkbcommon-1.13.2 5v5157x6b5s80yin21mzbrr7iqc566sp-libxinerama-1.1.6 6pjjrqlhqii4j4cpnz67zpgf74dkd1jn-gtk4-4.24.0 6v9lkf7a07n9v3yva5mw6nhjzbv0d9k0-fribidi-1.0.18 bgrrk1crwbmc7phgzkipmrzc9x257i88-gdk-pixbuf-2.44.8 c0p36bscf8c22s8g122kkhdffn6z6ryf-gstreamer-1.28.8 cmgd662xssc0pza0hv05kwznn5h88ag4-libxdamage-1.1.7 cyhr3klhvaggc0bcqqb67b25ly33bgfg-libxi-1.8.4 d7pn11xv3qyfdfx33fgwvcqlnxhlnhpj-libpng-apng-1.6.59 dhagc9qa1h9yr6v370z0ypvz0qsqk23b-graphene-1.10.8 g7b4y9398szaq41llpyz0yq4vr4j881h-gst-plugins-bad-1.28.8 gdqmbpbjwb6ff8bcllblc4pv69v0qafs-iso-codes-4.20.1 hhp85inw9g37xmgqny2ii4bdrfy06fwj-libxfixes-6.0.2 ig03w1najff9c7rfi3fm7fsnr1azkfs7-libxext-1.3.7 l4cxxsx2zpmwm275wck1pmcl4g98dsy2-harfbuzz-14.5.1 md555jfqdvwxhzm93mv3yl1ki6a2yd3g-wayland-1.26.0 mwyp302dp3vc6r5dysnv3zb4m5py9gl5-cups-2.4.19-lib nz6yl26svfj0qap9qnpvd26yp2gxn3xl-libx11-1.8.14 pihv1d5p078ydv3ga2q63a4rbsdsh0f2-libepoxy-1.5.10 qz6h0r7f1jwa8dv10jz6n7wjwk9s4v9k-pango-1.58.2 r020s04y8608q03ayybg2kssia1jc9z2-cairo-1.18.6 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 r3j78xcnqf1jl46gj7jj3bdvijyk0nvv-libxcursor-1.2.3 rbppbs3qnv7as8wnz7mn5h4wx0wjq4yn-fontconfig-2.18.3-lib rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0 s50a95k9yig5a9y1v014yg47kj0cy638-libxrandr-1.5.5 v154wvscivq3j7cizhnfccyi8b1ws0kl-libtiff-4.7.2
+Deriver: 0xnpkrv346mgkz9s5gn1by6k4w1cld9m-gtk4-4.24.0.drv
+Sig: cache.nixos.org-1:i/Tz+J9SdcJ9A9X50xW3mwWNGUQ3uyaWjcO6tvhJCWZVmPU9FTSEx1xIsK6Co1M7nnSb6OPYU0ObPSTk3/EbCg==

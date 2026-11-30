@@ -1,0 +1,10 @@
+StorePath: /nix/store/48mby3a310a38chigwfxd1fxpcn465iw-libdatrie-2019-12-20-lib
+URL: https://cache.nixos.org/nar/1pmjlry0n9gplzam8slsj01v8mhz53sc28r33v26yc61v3i7g292.nar.zst
+Compression: zstd
+FileHash: sha256:0rd6r6fvpsmj4j79dypiy4nk3p91s6xc4x6p9yp4lc8mw4cxcfkb
+FileSize: 17296
+NarHash: sha256:1pmjlry0n9gplzam8slsj01v8mhz53sc28r33v26yc61v3i7g292
+NarSize: 43240
+References: 48mby3a310a38chigwfxd1fxpcn465iw-libdatrie-2019-12-20-lib n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84
+Deriver: pcz6nyv0zbbnbq46jq0f407hs6lmlk6m-libdatrie-2019-12-20.drv
+Sig: cache.nixos.org-1:Z+bNwVZ4f+O/v/ZrhSm6rCqPPRjGNU3O0awb03iUC5n2T/7TGseXKMG6fFt8tEvVe6IT3pUgsZT1bPVeRixQDA==

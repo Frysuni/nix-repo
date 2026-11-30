@@ -1,0 +1,10 @@
+StorePath: /nix/store/6fsfwac3rlb870xwwihbp8j3xfsi2h26-chromaprint-1.6.1
+URL: https://cache.nixos.org/nar/099hxnd1kr21acjh79nq24ggaqxdkv1qw9xx5cw75pb1bcbmlhn0.nar.zst
+Compression: zstd
+FileHash: sha256:0rq5rwfkgdmyjpvp9c0lhr4wdv6l4n7pbmjwz34xi6n0dhpllg0j
+FileSize: 72922
+NarHash: sha256:099hxnd1kr21acjh79nq24ggaqxdkv1qw9xx5cw75pb1bcbmlhn0
+NarSize: 185624
+References: 6fsfwac3rlb870xwwihbp8j3xfsi2h26-chromaprint-1.6.1 ljgm77kn0w7p2zlclsda9k3l6xmrx1r9-ffmpeg-headless-9.0.2-lib myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 0lw43pqvd83xkrbz9g4avnfqjwjwfib8-chromaprint-1.6.1.drv
+Sig: cache.nixos.org-1:9OwfmnPEGJ08VV71NJyIMGE5blzH4Ut47eN4fOO3gOefMKszNC7BJ9exyws1IxOxSDSlSvMdlkCicwUnLMG6Aw==

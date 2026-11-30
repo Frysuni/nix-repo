@@ -1,0 +1,10 @@
+StorePath: /nix/store/7117ac1x1v0kr8vrd0s91bjxbh8d2n7l-libimagequant-4.4.1
+URL: https://cache.nixos.org/nar/0chgphmwbxi3kj0hwihnamz8m16vkfny3yadvbyp0qizpq9qsypp.nar.zst
+Compression: zstd
+FileHash: sha256:0i0lf92znqq1h7vg2873mgrgyrsn05wpnny5wm1skyafx6w307h0
+FileSize: 3499269
+NarHash: sha256:0chgphmwbxi3kj0hwihnamz8m16vkfny3yadvbyp0qizpq9qsypp
+NarSize: 12323416
+References: 7117ac1x1v0kr8vrd0s91bjxbh8d2n7l-libimagequant-4.4.1 myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 1rqmhj9dhlqyl9gppxn8mzhidcgw00jw-libimagequant-4.4.1.drv
+Sig: cache.nixos.org-1:3eID+6zLPG6n8Omhxm9egBvX+hSULKV7jnTbuvG9f/30WNRVg5vioyQ9NHS0ODmv0AY1CbxyBkPGNJrGX9WmAg==

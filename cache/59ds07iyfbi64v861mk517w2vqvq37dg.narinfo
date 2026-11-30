@@ -1,0 +1,10 @@
+StorePath: /nix/store/59ds07iyfbi64v861mk517w2vqvq37dg-libcamera-0.7.2
+URL: https://cache.nixos.org/nar/19mmc1fvq60ph7p422jhl5y1z2zk9ldjyx9pd7lx0gyy87q88av4.nar.zst
+Compression: zstd
+FileHash: sha256:1xwjh1p111hlw2db479f0qfhjs9lg4rpnrr1gqj2sbq1hriyi0va
+FileSize: 2211919
+NarHash: sha256:19mmc1fvq60ph7p422jhl5y1z2zk9ldjyx9pd7lx0gyy87q88av4
+NarSize: 7629288
+References: 08a9clp2nbr02icjj50v81d7f5v5aam3-gst-plugins-base-1.28.8 3h4ifcg10i9j0kj5c0cmas23v15pc7cl-openssl-3.5.9 59ds07iyfbi64v861mk517w2vqvq37dg-libcamera-0.7.2 5j2w6s0j5jnjdb07qcgka29lblnrszrf-systemd-minimal-libs-262 ab0r3yf7x5f5x1qxnf9idd53wvrj4a1v-gtest-1.18.0 c0p36bscf8c22s8g122kkhdffn6z6ryf-gstreamer-1.28.8 hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20 j6crvk2m147s1wp0gs26iyqm26srchxz-libglvnd-1.7.0 lksdqrp9qcgk4ln5pavjm32q8z8ymrv7-libyuv-1908 myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib nm4nadhjw0m873b1g7b63jlv9qwhphqg-libdrm-2.4.134 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0 rlddw02a2zkm0qjrzxqn3542l5p0div5-libevent-2.1.13 x5i6rdwhirv3zhvsv1y6fb378j60a9d5-lttng-ust-2.15.1 z5sjm82y79pz83i2rrlhca98fqbwfmjz-libyaml-0.2.5
+Deriver: w7sb6hpmx4v8wjyj8adri2hll5xpg511-libcamera-0.7.2.drv
+Sig: cache.nixos.org-1:uC2qpvg1fJPZ/TTJ3ZtkHVOY0XGVwuiG11udEmUiHVhOj9rWpCPQPd9X4i76VoVvyaLsO7QKRvWn3nvi7vJaBQ==

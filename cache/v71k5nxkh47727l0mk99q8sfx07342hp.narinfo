@@ -1,0 +1,10 @@
+StorePath: /nix/store/v71k5nxkh47727l0mk99q8sfx07342hp-sratom-0.6.22
+URL: https://cache.nixos.org/nar/0kllrv7g4km3kqsxxqwr8nrqkij0g40appkn8nmwy9pln6jk3z45.nar.zst
+Compression: zstd
+FileHash: sha256:0bx82mmxn5mf4w0cyv9jjzn9qnr5vgzfciinlb4knjr7v0480szz
+FileSize: 20363
+NarHash: sha256:0kllrv7g4km3kqsxxqwr8nrqkij0g40appkn8nmwy9pln6jk3z45
+NarSize: 56592
+References: ix2vh6g3av8xvddig0dzbc5gi0ldx230-serd-0.32.10 kk96kvw344v58s9vsnrklqzaascn2s8w-sord-0.16.22 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: bb8rbrp4x77cn6j727pirzyk0bdn7wrq-sratom-0.6.22.drv
+Sig: cache.nixos.org-1:OQvWxf0rQU6hPtgV/DK//WW+TARLm3RaiM21860h45dWTha67Zh4woIpAtPfLAYyYORxko1O+gD9clzbu8qrDw==

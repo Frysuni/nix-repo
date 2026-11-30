@@ -1,0 +1,10 @@
+StorePath: /nix/store/wz6q2741p5sf459glc2y8yq8h075mh52-libdrm-2.4.134-bin
+URL: https://cache.nixos.org/nar/1xpw0gzrgx06i6a4c0b70yypiwflfm89ygzr9nifsb5a785yczs6.nar.zst
+Compression: zstd
+FileHash: sha256:1kkxql5kgrd0rvj4awf0iav1czjxplhr1agrjlk4qrx50afzvzc9
+FileSize: 125811
+NarHash: sha256:1xpw0gzrgx06i6a4c0b70yypiwflfm89ygzr9nifsb5a785yczs6
+NarSize: 487808
+References: 7qjcj8w5bqsj9hgffsixsvvx09p7qyrz-libdrm-2.4.134 hd6qrzgv3g0079rb7xgkc58q17hxjygd-glibc-2.44-57
+Deriver: wrsy9lly2b2p8kfki8qhh60bl9viwh13-libdrm-2.4.134.drv
+Sig: cache.nixos.org-1:LI/UmRgHdP6giiFDa7RJW6JdEW3Ng8DYMcw1AEEjEuxQ8Le9cbP0rMItZTeQDr/R0B7eFWczurjR2eSVkc9JBA==

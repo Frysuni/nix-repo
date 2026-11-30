@@ -1,0 +1,10 @@
+StorePath: /nix/store/xmrdfnzgwm2w7wgsi6vb7675gk810zd6-usbutils-019
+URL: https://cache.nixos.org/nar/1wsn8kn199kq3z4chc46zxidmq95gmlf0xri4q52ql4lab8q1xkp.nar.zst
+Compression: zstd
+FileHash: sha256:0ma0m1931wb8k86arnagz896yj6dlwxxfvyav9p3i3vdhpkk2rw3
+FileSize: 99875
+NarHash: sha256:1wsn8kn199kq3z4chc46zxidmq95gmlf0xri4q52ql4lab8q1xkp
+NarSize: 323736
+References: 5j2w6s0j5jnjdb07qcgka29lblnrszrf-systemd-minimal-libs-262 hasnvc0j36gg6qrdsfcx7yivx3c2bpqr-bash-5.3p20 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 w5cmsqrnjv6mjbji3nbwdcx860bqxzgy-libusb-1.0.30
+Deriver: 16nrj89w7aaswq0g2lq10x5wf264i4nn-usbutils-019.drv
+Sig: cache.nixos.org-1:OOiRc324QnfcIdZTlpEKW5gXrvoy95c5PTtKNeg3a9c3s7f7aNqL7y7J4uSAddSyiARCUuCIuJogVG2t1CEuDA==

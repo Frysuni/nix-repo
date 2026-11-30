@@ -1,0 +1,10 @@
+StorePath: /nix/store/gb9nj5z6y8f8kaaa5yzqiyjdykil1r4x-newt-0.52.24
+URL: https://cache.nixos.org/nar/1akf26nksg6zgmqhklbxz0mzz4i962hi37lv1k26kqm3h1wq2vc0.nar.zst
+Compression: zstd
+FileHash: sha256:17whshn8rbkznx3nzx51v2clsg0g6kfy2p9zl6lgv0y94ad5wi3w
+FileSize: 126479
+NarHash: sha256:1akf26nksg6zgmqhklbxz0mzz4i962hi37lv1k26kqm3h1wq2vc0
+NarSize: 496416
+References: adz753psjvfr4j597fprrh4p0cvjylx9-ncurses-6.6 gb9nj5z6y8f8kaaa5yzqiyjdykil1r4x-newt-0.52.24 gr73qzw1bdv8gwxmkc7swrcbkf2jwar1-popt-1.19 i2sk9cq46n61gkmi7k31canz302q1n0y-slang-2.3.3 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 4b10lrpcfr8qwxd8jx3y089jyxxchvi1-newt-0.52.24.drv
+Sig: cache.nixos.org-1:zyweNYerPGZ94qTNimZyyeN3/HSMQDFZWmtuUj218mw4QLdCWQYmLILY32WKIts2Na0LD+JIy4Jz/A7ClkTxCQ==

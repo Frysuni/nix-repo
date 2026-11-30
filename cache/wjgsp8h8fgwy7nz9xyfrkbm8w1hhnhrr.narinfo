@@ -1,0 +1,10 @@
+StorePath: /nix/store/wjgsp8h8fgwy7nz9xyfrkbm8w1hhnhrr-perl5.42.3-HTTP-Cookies-6.10
+URL: https://cache.nixos.org/nar/10wivs0sq03gxv3cwxkvwmrcdsq3qanc0wig4s8sz4ahqzlf7wdk.nar.zst
+Compression: zstd
+FileHash: sha256:0s4rbbymr30wfw7a9pl07ynxrgjqmhyy10r41il51rlr1w19i51v
+FileSize: 13270
+NarHash: sha256:10wivs0sq03gxv3cwxkvwmrcdsq3qanc0wig4s8sz4ahqzlf7wdk
+NarSize: 41368
+References: w36wvn85cba0a3iq4j6wvx6pd566ra24-perl5.42.3-HTTP-Message-7.02 wjgsp8h8fgwy7nz9xyfrkbm8w1hhnhrr-perl5.42.3-HTTP-Cookies-6.10
+Deriver: 1xnn2q4zdqw1kpgvjkdsl39ayrbykm8b-perl5.42.3-HTTP-Cookies-6.10.drv
+Sig: cache.nixos.org-1:R22nflM4tlKRDlz/0RzAeaUxd/63L3f/XO1n172OZW0WTANhA8oeEaPhQeVkMRfjN/n1lUqcPbiHzMseBnNrDg==

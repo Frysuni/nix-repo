@@ -1,0 +1,10 @@
+StorePath: /nix/store/bn8sa8p2ss2y03iwsyy5w6nlzmfd9avg-harfbuzz-13.2.1
+URL: https://cache.nixos.org/nar/0drippw9gjc845xvxnxhazxq460gm3cidkypykq675b0zw581lz6.nar.zst
+Compression: zstd
+FileHash: sha256:1gnqyslyg06a1npzp7d61kjhrqw78xz4j6cdrfijxi4hrl05q4a8
+FileSize: 1622558
+NarHash: sha256:0drippw9gjc845xvxnxhazxq460gm3cidkypykq675b0zw581lz6
+NarSize: 3896464
+References: a3hr0l5skscvbkcr7kz3nhi4linz1p71-glib-2.88.3 bn8sa8p2ss2y03iwsyy5w6nlzmfd9avg-harfbuzz-13.2.1 dczkv6755chri9gsvacxvqpz9nn2dwld-freetype-2.14.3 n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84 r3k50gmygh9r5jbdz2a402aszav2zd7d-graphite2-1.3.15
+Deriver: qw2jq7shg9fi473bjifylyibph9i4smj-harfbuzz-13.2.1.drv
+Sig: cache.nixos.org-1:TiWmWKpBsEEm8m21PXxe/T69H+BsrvzUuLzbVhP2/eToRO1p35o2/u8rXNNphqaLAVeTRdQtCZ3X+ppEEqiqDQ==

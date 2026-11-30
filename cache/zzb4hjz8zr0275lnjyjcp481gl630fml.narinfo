@@ -1,0 +1,10 @@
+StorePath: /nix/store/zzb4hjz8zr0275lnjyjcp481gl630fml-orc-0.4.44
+URL: https://cache.nixos.org/nar/1jssfw5s39xah3lln841zxhyknp1dkcsyf3im8jai2w5iw6kxb83.nar.zst
+Compression: zstd
+FileHash: sha256:0zamc3s2qkzd38cwprnl2zf5lk805p0gl4msfbyhsiqq7b63yc0m
+FileSize: 422992
+NarHash: sha256:1jssfw5s39xah3lln841zxhyknp1dkcsyf3im8jai2w5iw6kxb83
+NarSize: 1411200
+References: r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 zzb4hjz8zr0275lnjyjcp481gl630fml-orc-0.4.44
+Deriver: cmgkx1fzv3r159mm5i6kizn048q3i5qh-orc-0.4.44.drv
+Sig: cache.nixos.org-1:+4YAqwg5Xvyg2kdnQRJWJJKnA6Tx4ZEr5Gi9GtuezyFdKgCvCfU4CSHWZsxUF7I3V9FTioFhoWFDEpkRUYSFDQ==

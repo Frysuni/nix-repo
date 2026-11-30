@@ -1,0 +1,10 @@
+StorePath: /nix/store/0n7yh02qznhgxpg1amadjc67ny2cj3wg-nghttp2-1.70.0-lib
+URL: https://cache.nixos.org/nar/153amfiwkmk7kdhkw4dkjwk2j347zy67gfx6ixc6k29igd27dxqc.nar.zst
+Compression: zstd
+FileHash: sha256:1gfql8hn9y6jf7i030a68p4krq0kj08fn3aiq8ixj6c1d3ra1jl6
+FileSize: 112627
+NarHash: sha256:153amfiwkmk7kdhkw4dkjwk2j347zy67gfx6ixc6k29igd27dxqc
+NarSize: 242784
+References: 0n7yh02qznhgxpg1amadjc67ny2cj3wg-nghttp2-1.70.0-lib hd6qrzgv3g0079rb7xgkc58q17hxjygd-glibc-2.44-57
+Deriver: jikirjx06rd2kbdz9frhkv0cnfw2g03f-nghttp2-1.70.0.drv
+Sig: cache.nixos.org-1:FfMt/6XTtC2wBujvTlmhhO0t41VFffoykYdYCJt5BrTsBFyRFkbCDPQjBvg0jmkeS1pZCHxEQrXedAH5+WLXBA==

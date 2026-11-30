@@ -1,0 +1,10 @@
+StorePath: /nix/store/y2ggwyvsdlrwfz1jy7lq51bd5bfn2dp1-serena
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/1lckf2x0rg1filqhbykcj9znjlpbi4r6gqg7cq26h96hz9pqwqqz.nar.zst
+Compression: zstd
+FileHash: sha256:1lckf2x0rg1filqhbykcj9znjlpbi4r6gqg7cq26h96hz9pqwqqz
+FileSize: 4668
+NarHash: sha256:1bsy2061fn8z1wlgz6aq3pfwrbc2xc6gb9j3kl7siv1xsz7x56s6
+NarSize: 21152
+References: 53ng7y271wbwnlidcd3qs15frfx0kmz9-gobject-introspection-1.86.0 65582sxlfkllmxwp1l4dwbsfzymzyxry-pango-1.57.1 9mlc8y3ykj14p4nwadw93g4s8zgw4skn-gdk-pixbuf-2.44.7 a3hr0l5skscvbkcr7kz3nhi4linz1p71-glib-2.88.3 bn8sa8p2ss2y03iwsyy5w6nlzmfd9avg-harfbuzz-13.2.1 d1paxi4liflbk1k3wxk3671if6sdjcv2-dconf-0.49.0-lib fl089m700c7zxqwgly18jyx0fs4lgbbj-gtk+3-3.24.52 gkyxdqnk0iz1i98az5diy6m6szjn8cbc-serena-env idn8n1xxffi8c4vkd6cv8rw80d2wrjvy-libayatana-appindicator-0.5.92 iw5kcyxqr3c4w4m2d2yaqxkkis07awr3-at-spi2-core-2.60.6 jh14cgmzlfa39vvs9jm3k9sgv5r99mfb-libdbusmenu-gtk3-16.04.0 n51dhmdbik1kfrsm62j5knavmigwrl1a-glibc-2.42-84 qp1z27dq0rmz67cnsqbrlqbxqjl45w45-gobject-introspection-wrapped-1.86.0 w7z6y1f2gnm6qx8gpkxzvbnxsw3b3svl-gsettings-desktop-schemas-50.1 ynkfnhpgkwrql2mhdkggpxj1yhpdhwc9-librsvg-2.62.3
+Deriver: rb0ghlw6givqhdn3dgjr17gjl7b0q1lc-serena.drv
+Sig: Frysuni-nix-repo-1:ZeQZQNCSkzyxKXdOjhTotVeKkeUYaAggEFAuu2TS067F2aEg0axSHsu/vE5RoOzTRzJ51m28W1APwTjUz0I8Ag==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/wjzvkvicz9wj8q7grzx3x6d82y31sccp-python3.14-crashtest-0.4.1
+URL: https://cache.nixos.org/nar/097pmr0s5z9hfr0i1wvsln1ilnrjcy2pzgx969h472mkkdnb754g.nar.zst
+Compression: zstd
+FileHash: sha256:1vqn33xh9b9hr7dia0183cmyf0z6lldydwjvfn55sj30pmfdv5yq
+FileSize: 13422
+NarHash: sha256:097pmr0s5z9hfr0i1wvsln1ilnrjcy2pzgx969h472mkkdnb754g
+NarSize: 76440
+References: bya4ansy58az5133kryqp2cvrxbnz8qy-python3-3.14.10 wjzvkvicz9wj8q7grzx3x6d82y31sccp-python3.14-crashtest-0.4.1
+Deriver: 55y0n1wy7mqbkggq9qwn78wrvpw8s7p2-python3.14-crashtest-0.4.1.drv
+Sig: cache.nixos.org-1:LWvhSbpkHrvjE20Aetpv9BeJkyWJuxVH5BLUCPXB6ri4bgRcNuZXir+0hAg8xLKOLUIv5qtEkBaYQatvmzw9DA==

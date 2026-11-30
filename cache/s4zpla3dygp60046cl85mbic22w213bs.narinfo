@@ -1,0 +1,9 @@
+StorePath: /nix/store/s4zpla3dygp60046cl85mbic22w213bs-cups-2.4.19-man
+URL: https://cache.nixos.org/nar/12ddqad4bd13dg3153qscq3lfn2srm5vlz8dimdjymvmjpqikjbx.nar.zst
+Compression: zstd
+FileHash: sha256:1wzfl2ggm5b89nvcws2lxw5andwp19qicvrxvsp9p0jcq1vrmcsh
+FileSize: 84232
+NarHash: sha256:12ddqad4bd13dg3153qscq3lfn2srm5vlz8dimdjymvmjpqikjbx
+NarSize: 94792
+Deriver: nnfpld7zadhdglvfd4f6sjjm56lp3kfa-cups-2.4.19.drv
+Sig: cache.nixos.org-1:Cfa6tvxD4Pni+7oG+VqLexxn6ifQoaIRWhBXhB5AAk03L7UHax0HZBs14FnZ+MntinTYkTiA56Sip+PXaI5SDA==

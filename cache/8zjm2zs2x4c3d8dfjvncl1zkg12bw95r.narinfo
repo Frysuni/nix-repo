@@ -1,0 +1,9 @@
+StorePath: /nix/store/8zjm2zs2x4c3d8dfjvncl1zkg12bw95r-usbutils-019-man
+URL: https://cache.nixos.org/nar/0sp7r3cv64ximnw6p2sljhaqng7bh07igr8qiabkah2rrx14yv1z.nar.zst
+Compression: zstd
+FileHash: sha256:0xi8x34521iszjy38nrh43kc8nc8ri374g6vhlfp2f7y1dyqhqvg
+FileSize: 5202
+NarHash: sha256:0sp7r3cv64ximnw6p2sljhaqng7bh07igr8qiabkah2rrx14yv1z
+NarSize: 6680
+Deriver: 16nrj89w7aaswq0g2lq10x5wf264i4nn-usbutils-019.drv
+Sig: cache.nixos.org-1:LVsG+1tH/QivqxW3Fy4HGbNzI/h04AmA4D1VAexuGIKmtM4MMvOfIz1WLBIc6hlU+4iNWh1GBDcSpou5faksBQ==

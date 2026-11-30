@@ -1,0 +1,10 @@
+StorePath: /nix/store/fyv19lpxmz3im59fqr4bdmrggg0ghwq8-aria2-1.37.0
+URL: https://cache.nixos.org/nar/0l5nca2rxcp3h4yjcan18dg5zrk87salykq77lr0ccphz0w4s99l.nar.zst
+Compression: zstd
+FileHash: sha256:05kylrwbnn2ak1z1xrpdzfnx5cjnzfsyfixg4xhma1h928mkzgjb
+FileSize: 2040016
+NarHash: sha256:0l5nca2rxcp3h4yjcan18dg5zrk87salykq77lr0ccphz0w4s99l
+NarSize: 5947464
+References: 1q848v3z5vz95h20p560mdg6815c3f42-c-ares-1.34.9 da0jhl7dj82flrp9wld11jp3pvs9raxa-sqlite-3.54.0 f10r84amd0qjc5dp5k4abrmp8f4wx584-gmp-with-cxx-6.3.0 fyv19lpxmz3im59fqr4bdmrggg0ghwq8-aria2-1.37.0 ig6jj8rp18mdzzjy0z1yjrnx881r5sqv-gnutls-3.8.13 j2bgw36d5qjjq48bk48v692bd01dz2ff-libssh2-1.11.1 kp68n1q6r8lzpf5mxjmfasn3zq2pql4x-zlib-1.3.2 mpplvi6zqvnpmy93ydp1xgqdji9wfndv-nettle-3.10.2 myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 wa7a9r7b6asfir8r8wdp7wbzx3dj8qhm-libxml2-2.15.4
+Deriver: glrbj3k4z7rpyijfxa69mkbz0xvvwvlg-aria2-1.37.0.drv
+Sig: cache.nixos.org-1:NrybUvM11ybIs4LVK82dKVJJ3lrFJ+aEKxfspNWqJDXm1ttuBny9gsy6gw5QQA9CplFSvB54CHm2340r/szaBA==

@@ -1,0 +1,9 @@
+StorePath: /nix/store/brm5y4cqfvdb5sk6hhysbc7yrahg9zbc-libmikmod-3.3.16-man
+URL: https://cache.nixos.org/nar/0g2nbrf6716b0z5ld64lymqlbl7rm7c9jwbdfclxjrnpgsp6qlf0.nar.zst
+Compression: zstd
+FileHash: sha256:15s2bym8pncrcc7hkc316a9j46c0qm8lq709270p70h2swh7b91k
+FileSize: 1022
+NarHash: sha256:0g2nbrf6716b0z5ld64lymqlbl7rm7c9jwbdfclxjrnpgsp6qlf0
+NarSize: 1640
+Deriver: 18vjxnv46cqi9gwvnpscj82xh8cag6dx-libmikmod-3.3.16.drv
+Sig: cache.nixos.org-1:lHzFJ3+gGJU5m9Sbr14eOCvO0eeMSmoTsR0Ax7yl9AhlpBPcqJkMzNMfpB94h40+rtWHT1IxAb2rAUX55g6xDw==

@@ -1,0 +1,9 @@
+StorePath: /nix/store/x5nga2fvhx4vp533xqxvm4g4fwd7hip3-file-5.48-man
+URL: https://cache.nixos.org/nar/1p3lbi64h5k9hkp7jz0c3rg071gfv8six2wcwnph1ly10sl7qyb4.nar.zst
+Compression: zstd
+FileHash: sha256:1gpqwpzipgv9735nfxywc65x1lcrf249jpzlc79g9vvkd6w7qfdd
+FileSize: 21927
+NarHash: sha256:1p3lbi64h5k9hkp7jz0c3rg071gfv8six2wcwnph1ly10sl7qyb4
+NarSize: 23360
+Deriver: qdw7az1r488mnnrrlzp33a7fnbsn0ic9-file-5.48.drv
+Sig: cache.nixos.org-1:b31p2Kdh8lERxALnFj0vlck2va6tWrx1Yk3R7Qko6OPkDi7QdlaKPfYWgUUOB+HpHpZ+O5I5frRmHfUP0E8pCQ==

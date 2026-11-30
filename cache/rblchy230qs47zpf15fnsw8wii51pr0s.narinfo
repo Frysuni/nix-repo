@@ -1,0 +1,10 @@
+StorePath: /nix/store/rblchy230qs47zpf15fnsw8wii51pr0s-libdc1394-2.2.7
+URL: https://cache.nixos.org/nar/1k6zk1ii05qa8m2idgl7zhykjgqcn256yn0zv04296wjx5lvy8bv.nar.zst
+Compression: zstd
+FileHash: sha256:03xz7jvkyxnwi1ckm3yn5fq0c40f302995bayzffya7cynhvhps7
+FileSize: 141166
+NarHash: sha256:1k6zk1ii05qa8m2idgl7zhykjgqcn256yn0zv04296wjx5lvy8bv
+NarSize: 425280
+References: d6gr9sml4m15kiva712flzxva6pjlr8f-libraw1394-2.1.2 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rblchy230qs47zpf15fnsw8wii51pr0s-libdc1394-2.2.7
+Deriver: sz08pw9w9yr5c3nwmvzsdjqkpif49mqb-libdc1394-2.2.7.drv
+Sig: cache.nixos.org-1:craVieOmNKrYcvbTt8EQWiPfWM3KT6vFFHg1IhN3ZZYOipJ7vkDRJNdS+3sRczr5Z3iXUZI6P5cjdbY0SiWEDw==

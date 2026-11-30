@@ -1,0 +1,10 @@
+StorePath: /nix/store/5d9qx315msvkrrw77piq64zy3h1q3dmg-flask-3.1.3
+URL: https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-41df149d8262c56252e4/035prfc6rl892albpr32v4qdmyqhvqvxa3wcysn62rn81wjz3w5c.nar.zst
+Compression: zstd
+FileHash: sha256:035prfc6rl892albpr32v4qdmyqhvqvxa3wcysn62rn81wjz3w5c
+FileSize: 197141
+NarHash: sha256:0481iaawvnyc8s2f76vqmk34zndx7gqn9hc68gbsp140s15f098s
+NarSize: 762328
+References: 5d9qx315msvkrrw77piq64zy3h1q3dmg-flask-3.1.3 yprcwha8bf8cag7kzbsiyfa180vm595w-python3-3.11.16
+Deriver: 813bz6spx4m2f6q9i5jq8mb3hwxrc20w-flask-3.1.3.drv
+Sig: Frysuni-nix-repo-1:HlmVpAzaA4+v6DQSYBA1Tjql4o6QaJ3QvmAYcWjhWcseF8nMhEeUpCU2WUiCRs7ezJ05mTyUVLG7bWXO5H8KCg==

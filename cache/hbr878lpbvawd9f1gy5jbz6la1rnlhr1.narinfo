@@ -1,0 +1,10 @@
+StorePath: /nix/store/hbr878lpbvawd9f1gy5jbz6la1rnlhr1-librsvg-2.63.0
+URL: https://cache.nixos.org/nar/162114sdh92l0zg53n9sxg0ij4va42yyg8nwybqc6rkjrzaamfl6.nar.zst
+Compression: zstd
+FileHash: sha256:1479gplafralhfrwr78ybmdclqic736b0nkggvsa5k3vgib1w1lq
+FileSize: 5748241
+NarHash: sha256:162114sdh92l0zg53n9sxg0ij4va42yyg8nwybqc6rkjrzaamfl6
+NarSize: 16495584
+References: 7na2hh2gszyr7i9n3fa5jhqm66mcyk51-dav1d-1.5.3 bgrrk1crwbmc7phgzkipmrzc9x257i88-gdk-pixbuf-2.44.8 hbr878lpbvawd9f1gy5jbz6la1rnlhr1-librsvg-2.63.0 l4cxxsx2zpmwm275wck1pmcl4g98dsy2-harfbuzz-14.5.1 myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib qz6h0r7f1jwa8dv10jz6n7wjwk9s4v9k-pango-1.58.2 r020s04y8608q03ayybg2kssia1jc9z2-cairo-1.18.6 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 rbppbs3qnv7as8wnz7mn5h4wx0wjq4yn-fontconfig-2.18.3-lib rj0sh9bqfc62j2jvh6zahd0a9rpnwgw9-glib-2.90.0 wa7a9r7b6asfir8r8wdp7wbzx3dj8qhm-libxml2-2.15.4
+Deriver: yaj81fk39sizxz9zxr2rxw7l6fsqv6p6-librsvg-2.63.0.drv
+Sig: cache.nixos.org-1:4s33MPC9RwNhHrqyo7voVgDuIC+70tT5vrthuxwb16v9kESaODDa65n5iKinaQhFnuFXPuEaacui2jvrgEMKDQ==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/nxnhr2nkxgphzlkvxbzs5igi0yzc5494-libqmi-1.38.0
+URL: https://cache.nixos.org/nar/1jd96kl8fc1xnz2rhldryhy17jh3cmmcvrzhkpd74rwklwzm6b5g.nar.zst
+Compression: zstd
+FileHash: sha256:1cmnh8xizyfwdwbcxc8602285q6xajv6bba5x7wh4ynjbb6n5m40
+FileSize: 2029062
+NarHash: sha256:1jd96kl8fc1xnz2rhldryhy17jh3cmmcvrzhkpd74rwklwzm6b5g
+NarSize: 8520352
+References: 7mywrj249qlgrrx2vwwy4dv1cmdrms9g-glib-2.90.0 8bam5mvsk1pxd5hpdz51siwx8zxsd25x-libmbim-1.34.0 a4xaxs4fgb80lga3j46vichfiihaxq6w-libgudev-238 ch8fjf8iahd3l9p4yb1x7lbxcz6xpvff-libqrtr-glib-1.4.0 h7s2nblqhmqk4slx3nkq82v7qzh14a5i-bash-5.3p20 hd6qrzgv3g0079rb7xgkc58q17hxjygd-glibc-2.44-57 nxnhr2nkxgphzlkvxbzs5igi0yzc5494-libqmi-1.38.0
+Deriver: jbm9pdcfwb7x8mkdmiczrfzxl3cp0q5h-libqmi-1.38.0.drv
+Sig: cache.nixos.org-1:OdXN4d0BDFB3GljLvX2zoGwnweI/MRwQnbxaAHHBrVOMVBfJR6eLNprfdBHmN0hAniWRmKhd1ZYq9YnVswCEBg==

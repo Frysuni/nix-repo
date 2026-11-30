@@ -1,0 +1,10 @@
+StorePath: /nix/store/a969xj4rzqgl6hw3myjxsyfnfy2sb04r-libdvdread-7.0.1
+URL: https://cache.nixos.org/nar/1mnmpi10pzi24b828im2qs7znz6bhv408limif5hi5a8pprrm287.nar.zst
+Compression: zstd
+FileHash: sha256:0my4bnw0an7477znyfjh8kigi48ivs6nxm36w8lsfxmv52pwa8jd
+FileSize: 136193
+NarHash: sha256:1mnmpi10pzi24b828im2qs7znz6bhv408limif5hi5a8pprrm287
+NarSize: 544696
+References: a969xj4rzqgl6hw3myjxsyfnfy2sb04r-libdvdread-7.0.1 r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57 smk7b972v1v8h8inihxxpm4xsr7zbs1k-libdvdcss-1.5.0
+Deriver: apvgxzpvnkml4y800607x6mn5p05jpig-libdvdread-7.0.1.drv
+Sig: cache.nixos.org-1:a1gRnzC35dGSjY/qTn0uYsqty4E06otMl6OZFiBEloJFHHOWrWiZbI/fOcUqh1SXuvpcyuaDHDZyuGf124T9Ag==

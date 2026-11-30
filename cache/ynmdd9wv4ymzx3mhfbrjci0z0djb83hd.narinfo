@@ -1,0 +1,10 @@
+StorePath: /nix/store/ynmdd9wv4ymzx3mhfbrjci0z0djb83hd-python3.14-pylev-1.4.0
+URL: https://cache.nixos.org/nar/0c69slngfrid594m3fc8v9f4a985a0bsppg0akx3r9yckwh3wxbr.nar.zst
+Compression: zstd
+FileHash: sha256:052fndw5vp1r5rgmbkgssr7jhvmi5rfpfj7qrqp7ck1iaz48xpwv
+FileSize: 8272
+NarHash: sha256:0c69slngfrid594m3fc8v9f4a985a0bsppg0akx3r9yckwh3wxbr
+NarSize: 36280
+References: bya4ansy58az5133kryqp2cvrxbnz8qy-python3-3.14.10 ynmdd9wv4ymzx3mhfbrjci0z0djb83hd-python3.14-pylev-1.4.0
+Deriver: lb0mv337a5hz0f7nvmv7xap5sbngrx3v-python3.14-pylev-1.4.0.drv
+Sig: cache.nixos.org-1:dCJHTNKP3mV9lUlqlXJTqvWPW/FzfiDx7YQGKN7d6K1x/5jYZ4RV18fZHdZTzNW+uupw6ve8aEa5SHbvdgmXAg==

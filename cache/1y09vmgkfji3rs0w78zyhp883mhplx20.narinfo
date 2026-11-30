@@ -1,0 +1,10 @@
+StorePath: /nix/store/1y09vmgkfji3rs0w78zyhp883mhplx20-libmodplug-0.8.9.0
+URL: https://cache.nixos.org/nar/1i12nabcvhgx7mjgwbd8pmhl212787is3hvm0hg9vjiwzgn88z7z.nar.zst
+Compression: zstd
+FileHash: sha256:1j9afhmy59ch70vhf89x6pf75r8s46qngyzq9ikjidpvbcmdc1xa
+FileSize: 204468
+NarHash: sha256:1i12nabcvhgx7mjgwbd8pmhl212787is3hvm0hg9vjiwzgn88z7z
+NarSize: 407320
+References: 1y09vmgkfji3rs0w78zyhp883mhplx20-libmodplug-0.8.9.0 myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: 062sldd0k8dc2jc73df7c82b7yb01s0f-libmodplug-0.8.9.0.drv
+Sig: cache.nixos.org-1:H4EUq9WwACQwzFnWB28OasoP2nlwVsfbmsW4ydObtsgzlIje6O76FSVcmXpdIKbjePynKL5xtgC48xLSDrLcDw==

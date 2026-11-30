@@ -1,0 +1,10 @@
+StorePath: /nix/store/qnlhmxlgaspnpan6l7b5a2f42nsazls7-libidn2-2.3.8
+URL: https://cache.nixos.org/nar/03g6wyz9pdhk9yzbhwxhxjp8abbjykib65xsfajlb4c8c5bs95ch.nar.zst
+Compression: zstd
+FileHash: sha256:00ns4mqhrwn4rj4m19dlzr5mvr8hp1qpmp8ff6h54j78hvg0jzan
+FileSize: 146824
+NarHash: sha256:03g6wyz9pdhk9yzbhwxhxjp8abbjykib65xsfajlb4c8c5bs95ch
+NarSize: 375648
+References: qnlhmxlgaspnpan6l7b5a2f42nsazls7-libidn2-2.3.8 v4vjqxppyslb8kb2cn9kyyyb0p9h8hhf-libunistring-1.4.2
+Deriver: ffs92zq3x25hywgf7ws2vqmrzywcwcmp-libidn2-2.3.8.drv
+Sig: cache.nixos.org-1:doQmWRpqB9Kk3eJD5Zn4q4orEPFbgJene0kzGE3rXq2+kQDPOVied1AnmLYwTgsmziwElkmonOtkmMpIgkhxBg==

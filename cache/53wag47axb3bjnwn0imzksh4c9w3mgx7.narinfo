@@ -1,0 +1,10 @@
+StorePath: /nix/store/53wag47axb3bjnwn0imzksh4c9w3mgx7-glibc-2.44-57-bin
+URL: https://cache.nixos.org/nar/05id2g1y3p3pcbvq073bdvp8fwcc31jp29ma7wfpqc317z5izrfd.nar.zst
+Compression: zstd
+FileHash: sha256:10691jfxk7nmsl2jx0x1bndk89wj5r2rcrja6k6brybx0xfab6i1
+FileSize: 1080684
+NarHash: sha256:05id2g1y3p3pcbvq073bdvp8fwcc31jp29ma7wfpqc317z5izrfd
+NarSize: 3073608
+References: 53wag47axb3bjnwn0imzksh4c9w3mgx7-glibc-2.44-57-bin 80v5n8kdscr9r2ls8h72s8ppwmccwrgm-xgcc-16.2.0-libgcc r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: chx9ymlffkmlk4jqpvkvyjhgrkskrcax-glibc-2.44-57.drv
+Sig: cache.nixos.org-1:LRIBfZRqhhqQAwDhULZYhWG9QE43qlNvbf7lFSD2BSKxsHZrHOfSZT+QoJHp37Ltx+k+VWfcBrSewkw0V1myCw==

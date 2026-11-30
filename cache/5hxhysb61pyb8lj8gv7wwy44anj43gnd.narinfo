@@ -1,0 +1,10 @@
+StorePath: /nix/store/5hxhysb61pyb8lj8gv7wwy44anj43gnd-libajantv2-18.0.0
+URL: https://cache.nixos.org/nar/1kp17qf9lgpg6zx72943amz7n6crl3dj33hr0g8mxcyyc60rpyma.nar.zst
+Compression: zstd
+FileHash: sha256:031hxf97x7qp76f3rrfdqg74k8df6pbcfz7x4sgkvwpzf448b4vm
+FileSize: 3528270
+NarHash: sha256:1kp17qf9lgpg6zx72943amz7n6crl3dj33hr0g8mxcyyc60rpyma
+NarSize: 14457800
+References: 4anfh4wyg0bckkj4h29lda6n5v7kq6hh-alsa-lib-1.2.16.1 5hxhysb61pyb8lj8gv7wwy44anj43gnd-libajantv2-18.0.0 5j2w6s0j5jnjdb07qcgka29lblnrszrf-systemd-minimal-libs-262 fbf2drh0ghga6dd2fwq6y26p7dqc0sj9-mbedtls-3.6.7 myhwfdgqm39yms5clinafii9i1nmq43h-gcc-16.2.0-lib r3hvhzl5fxhrgn0rfy5g7rda17702pj4-glibc-2.44-57
+Deriver: whrxpwkn8mlcrrwzmf850n5qizb73x5h-libajantv2-18.0.0.drv
+Sig: cache.nixos.org-1:NKrwhhIJHADyte9WJDJsh00YKVgObsYDjMckeI7JK/ph+BUBu8kJ5dlnLDEYEpkvuJMh+czi26YH1kRp5W49BA==

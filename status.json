@@ -7,7 +7,7 @@
     "message": "",
     "published": {},
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46327480589",
-    "status": "building",
+    "status": "verifying",
     "upstream": {
       "ahead": 1684,
       "branch": "main",
@@ -24,7 +24,7 @@
     "message": "",
     "published": {},
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46327480589",
-    "status": "building",
+    "status": "verifying",
     "upstream": {
       "ahead": 1,
       "branch": "main",
@@ -41,7 +41,7 @@
     "message": "",
     "published": {},
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46327480589",
-    "status": "building",
+    "status": "verifying",
     "upstream": {
       "ahead": 1,
       "branch": "master",
@@ -58,7 +58,7 @@
     "message": "",
     "published": {},
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46327480589",
-    "status": "building",
+    "status": "verifying",
     "upstream": {
       "ahead": 5,
       "branch": "develop",
@@ -75,7 +75,7 @@
     "message": "",
     "published": {},
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46327480589",
-    "status": "building",
+    "status": "verifying",
     "upstream": {
       "ahead": 0,
       "branch": "main",
@@ -92,7 +92,7 @@
     "message": "",
     "published": {},
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46327480589",
-    "status": "building",
+    "status": "verifying",
     "upstream": {
       "ahead": null,
       "branch": "cachyos_main",
@@ -109,7 +109,7 @@
     "message": "",
     "published": {},
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46327480589",
-    "status": "building",
+    "status": "verifying",
     "upstream": {
       "ahead": null,
       "branch": "cachyos_11.0_release/dev",
@@ -126,7 +126,7 @@
     "message": "",
     "published": {},
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46327480589",
-    "status": "building",
+    "status": "verifying",
     "upstream": {
       "ahead": 79,
       "branch": "main",
@@ -143,7 +143,7 @@
     "message": "",
     "published": {},
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46327480589",
-    "status": "building",
+    "status": "verifying",
     "upstream": {
       "ahead": 3,
       "branch": "main",
