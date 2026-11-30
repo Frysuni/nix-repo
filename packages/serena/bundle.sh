@@ -7,7 +7,7 @@ work=$(mktemp -d)
 trap 'find "$work" -depth -delete' EXIT
 
 export UV_PYTHON_DOWNLOADS=never
-python=$(command -v python3.11)
+python=$(command -v python3)
 mkdir -p "$work/source" "$work/serena-runtime/bin"
 curl --fail --silent --show-error --location "$source_url" |
   tar --extract --gzip --strip-components=1 --directory "$work/source"

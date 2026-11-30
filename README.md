@@ -79,7 +79,7 @@ extra-trusted-public-keys = <строка из cache.pub>
 | --- | --- |
 | Codex ChatGPT Web | Официальный Linux AppImage или AppImage из upstream-сборки HEAD. CI извлекает его, патчит интерпретатор Bun и пересчитывает манифест runtime. В пакет входят команда `codex-web-gpt`, desktop entry и иконка. |
 | Strata | Официальный tarball с готовым ELF или сборка по upstream flake. Nix-обёртка подключает GTK и GStreamer. Системный модуль включает GVfs по умолчанию. |
-| Serena | Готовый архив из нашего GitHub Release с Serena и зависимостями из upstream `uv.lock`. Python 3.11, PyGObject и GTK приходят из Nixpkgs. В Home Manager команда `serena start-mcp-server` регистрируется с контекстом Codex. |
+| Serena | Готовый архив из нашего GitHub Release с Serena и зависимостями из upstream `uv.lock`. Python 3.14, PyGObject и GTK приходят из Nixpkgs. В Home Manager команда `serena start-mcp-server` регистрируется с контекстом Codex. |
 | Codebase Memory MCP | Закреплённый HEAD, собранный через upstream `scripts/build.sh`, или официальный portable tarball при выборе релиза. Home Manager регистрирует MCP по stdio. Для Codex с Home Manager включите `programs.codex.enableMcpIntegration`. |
 | Codex Switch | Официальный `cs-linux-amd64.tar.gz` или сборка Cargo по HEAD. В архиве пакета остаются executable и лицензии. Рецепт находится здесь, upstream для обновлений — `xjoker/codex-switch`. |
 | OnlineFix Linux Launcher | Официальный `OFMELauncher.jar` и закреплённый Liberica Full JRE 8 с JavaFX из AUR-метаданных. Обёртка запускает Java через `steam-run`. Источник обновлений — релизы, поскольку upstream описывает ручную сборку в DevelNext. |

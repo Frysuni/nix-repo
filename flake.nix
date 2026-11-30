@@ -104,6 +104,7 @@
         if entry ? archive then
           pkgs.callPackage (./packages + "/${name}/install.nix") {
             inherit (entry) version;
+            python = pkgs.${entry.archive.python or "python311"};
             src = pkgs.fetchurl { inherit (entry.archive) url hash; };
           }
         else

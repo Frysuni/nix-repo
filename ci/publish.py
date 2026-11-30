@@ -108,6 +108,7 @@ def stage_package(result, candidate, destination, key):
         **({
             "archive": {
                 "url": asset_base + archive,
+                "python": entry["python"],
                 "hash": "sha256-" + base64.b64encode(digest.digest()).decode(),
             },
         } if archive else {"outputs": entry["outputs"]}),

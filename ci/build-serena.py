@@ -13,8 +13,9 @@ destination = Path(sys.argv[2]).resolve()
 destination.mkdir(parents=True, exist_ok=True)
 archive = destination / "serena-runtime.tar.gz"
 source = candidate["source"]
+python = "python314"
 nix(
-    "shell", "--inputs-from", ".", "nixpkgs#uv", "nixpkgs#python311",
+    "shell", "--inputs-from", "path:.", "nixpkgs#uv", f"nixpkgs#{python}",
     "--command", "bash", "packages/serena/bundle.sh", source["url"], str(archive),
 )
 
@@ -22,15 +23,17 @@ result = nix(
     "build", "--no-link", "--json", "--impure", "--expr", """
         let
           flake = builtins.getFlake ("path:" + toString ./.);
-        in flake.inputs.nixpkgs.legacyPackages.x86_64-linux.callPackage ./packages/serena/install.nix {
+          pkgs = flake.inputs.nixpkgs.legacyPackages.x86_64-linux;
+        in pkgs.callPackage ./packages/serena/install.nix {
+          python = pkgs.${builtins.getEnv "SERENA_PYTHON"};
           version = builtins.getEnv "SERENA_VERSION";
           src = builtins.path { path = /. + builtins.getEnv "SERENA_ARCHIVE"; };
         }
     """,
-    env={**os.environ, "SERENA_VERSION": source["version"], "SERENA_ARCHIVE": str(archive)},
+    env={**os.environ, "SERENA_VERSION": source["version"], "SERENA_ARCHIVE": str(archive), "SERENA_PYTHON": python},
     stdout=subprocess.PIPE,
 )
 outputs = json.loads(result.stdout)[0]["outputs"]
 smoke(candidate, outputs)
 subprocess.run([Path(outputs["out"]) / "bin" / "serena-hooks", "--help"], check=True)
-write(destination / "package.json", {**candidate, "archive": archive.name})
+write(destination / "package.json", {**candidate, "archive": archive.name, "python": python})

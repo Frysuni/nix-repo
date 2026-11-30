@@ -2,7 +2,7 @@
   lib,
   stdenv,
   stdenvNoCC,
-  python311,
+  python,
   autoPatchelfHook,
   makeWrapper,
   wrapGAppsHook3,
@@ -14,7 +14,7 @@
   src,
 }:
 let
-  python = python311.withPackages (ps: [ ps.pygobject3 ]);
+  pythonEnv = python.withPackages (ps: [ ps.pygobject3 ]);
 in
 stdenvNoCC.mkDerivation {
   pname = "serena";
@@ -47,7 +47,7 @@ stdenvNoCC.mkDerivation {
   preFixup = ''
     addAutoPatchelfSearchPath "$out/libexec/serena/site-packages"
     for program in serena serena-hooks; do
-      makeWrapper "${python}/bin/python3" "$out/bin/$program" \
+      makeWrapper "${pythonEnv}/bin/python3" "$out/bin/$program" \
         --set PYTHONPATH "$out/libexec/serena/site-packages" \
         --set PYTHONNOUSERSITE 1 \
         --add-flags "$out/libexec/serena/$program" \
