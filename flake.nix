@@ -115,11 +115,7 @@
       modules = home: lib.mapAttrs (makeModule home) catalog;
     in
     {
-      packages.${system} =
-        lib.mapAttrs install published
-        // lib.optionalAttrs (published ? onlinefix-linux-launcher) {
-          online-fix-launcher = self.packages.${system}.onlinefix-linux-launcher;
-        };
+      packages.${system} = lib.mapAttrs install published;
       apps.${system} = lib.mapAttrs (name: entry: {
         type = "app";
         program = lib.getExe self.packages.${system}.${name};
