@@ -1028,12 +1028,12 @@
       "lastBuildAt": "2026-12-01T10:10:48+00:00",
       "message": "",
       "published": {
-        "publishedAt": "2026-11-30T08:12:50+00:00",
-        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codex-chatgpt-web-6.2.0-87fc3f2828503c8c3008-b6d563a03e4d",
-        "version": "6.2.0"
+        "publishedAt": "2026-12-01T10:12:18+00:00",
+        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codex-chatgpt-web-6.2.1-6dd123371e52a12a6f56-0c504c8ce48e",
+        "version": "6.2.1"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46623927966",
-      "status": "verifying",
+      "status": "distributing",
       "upstream": {
         "ahead": 0,
         "branch": "main",
@@ -1133,12 +1133,12 @@
       "lastBuildAt": "2026-12-01T10:10:48+00:00",
       "message": "",
       "published": {
-        "publishedAt": "2026-11-30T21:19:48+00:00",
-        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261129-nightly-5c85d10cf44b4d7ea2be-0b72b5e1b94f",
+        "publishedAt": "2026-12-01T10:12:18+00:00",
+        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261129-nightly-19ebb5b3a65b50b594a6-f4dcc28b351c",
         "version": "cachyos-11.0-20261129-nightly"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46623927966",
-      "status": "verifying",
+      "status": "distributing",
       "upstream": {
         "ahead": null,
         "branch": "cachyos_11.0_release/dev",
@@ -1215,14 +1215,14 @@
       "checkedAt": "2026-12-01T10:10:48+00:00",
       "fingerprint": "e49c30bc2362bffecd5c",
       "lastBuildAt": "2026-12-01T10:10:48+00:00",
-      "message": "",
+      "message": "Command '['nix', 'build', 'path:/home/runner/work/_temp/nix-repo-verify-4hq4cf69#vicinae^*', '--no-link', '--json', '--no-update-lock-file', '--print-build-logs', '--option', 'experimental-features', 'nix-command flakes']' returned non-zero exit status 1.",
       "published": {
         "publishedAt": "2026-11-30T06:34:09+00:00",
         "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/vicinae-0.30.1-e0ca010a53ecfc3d926d-fc4dbf462acc",
         "version": "0.30.1"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46623927966",
-      "status": "verifying",
+      "status": "error",
       "upstream": {
         "ahead": 0,
         "branch": "main",
