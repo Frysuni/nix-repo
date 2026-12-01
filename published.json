@@ -28,17 +28,17 @@
   },
   "codex-chatgpt-web": {
     "archive": {
-      "hash": "sha256-ttVjoD5NnfgA+SgO1TDh1O8FPl9fRzriLWFWPYFUTQM=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/codex-chatgpt-web-6.2.0-87fc3f2828503c8c3008-b6d563a03e4d/codex-web-gpt-6.2.0-linux-x64.AppImage"
+      "hash": "sha256-DFBMjOSOR4t8RoxQrvy8MbRnuAlyJck/LCQsbIyXWn8=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/codex-chatgpt-web-6.2.1-6dd123371e52a12a6f56-0c504c8ce48e/codex-web-gpt-6.2.1-linux-x64.AppImage"
     },
-    "fingerprint": "87fc3f2828503c8c3008",
+    "fingerprint": "6dd123371e52a12a6f56",
     "kind": "release",
     "mainProgram": "codex-web-gpt",
-    "publishedAt": "2026-11-30T08:12:50+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codex-chatgpt-web-6.2.0-87fc3f2828503c8c3008-b6d563a03e4d",
+    "publishedAt": "2026-12-01T10:12:18+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codex-chatgpt-web-6.2.1-6dd123371e52a12a6f56-0c504c8ce48e",
     "repo": "miuuyy/codex-chatgpt-web",
-    "sha": "fc701f6fbcff9fb65f679445389aca0c60410271",
-    "version": "6.2.0"
+    "sha": "7e18e5217b468393b84dbd648fb26def90f468f1",
+    "version": "6.2.1"
   },
   "codex-switch": {
     "archive": {
@@ -97,15 +97,15 @@
   },
   "proton-cachyos-nightly": {
     "archive": {
-      "hash": "sha256-C3K14blP42ng6RB9JS/sbC4Yf5khbPPk1H/XQpLzp3o=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/proton-cachyos-nightly-cachyos-11.0-20261129-nightly-5c85d10cf44b4d7ea2be-0b72b5e1b94f/proton-cachyos-11.0-20261129-base-234-gfc589a6b-x86_64.tar.xz"
+      "hash": "sha256-9NzCizUcgUPFpgYwEcM7gwboBLgvjnZ3p6Tl9urwFGE=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/proton-cachyos-nightly-cachyos-11.0-20261129-nightly-19ebb5b3a65b50b594a6-f4dcc28b351c/proton-cachyos-11.0-20261129-base-235-ga7c66c7d-x86_64.tar.xz"
     },
-    "fingerprint": "5c85d10cf44b4d7ea2be",
+    "fingerprint": "19ebb5b3a65b50b594a6",
     "kind": "release",
-    "publishedAt": "2026-11-30T21:19:48+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261129-nightly-5c85d10cf44b4d7ea2be-0b72b5e1b94f",
+    "publishedAt": "2026-12-01T10:12:18+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261129-nightly-19ebb5b3a65b50b594a6-f4dcc28b351c",
     "repo": "CachyOS/proton-cachyos",
-    "sha": "fc589a6be616fb38df471c309e7ed3da5a02f200",
+    "sha": "a7c66c7d9e946ccd5c0175dddc2948dee7ceb0ec",
     "version": "cachyos-11.0-20261129-nightly"
   },
   "serena": {
