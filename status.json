@@ -1,7 +1,7 @@
 {
   "apple-emoji": {
-    "attemptedAt": "2026-12-01T10:10:48+00:00",
-    "checkedAt": "2026-12-01T10:10:48+00:00",
+    "attemptedAt": "2026-12-02T07:57:17+00:00",
+    "checkedAt": "2026-12-02T07:57:17+00:00",
     "fingerprint": "1cabc4e62baef848bfd3",
     "lastBuildAt": "2026-11-30T04:36:09+00:00",
     "message": "",
@@ -21,8 +21,8 @@
     }
   },
   "codebase-memory-mcp": {
-    "attemptedAt": "2026-12-01T10:10:48+00:00",
-    "checkedAt": "2026-12-01T10:10:48+00:00",
+    "attemptedAt": "2026-12-02T07:57:17+00:00",
+    "checkedAt": "2026-12-02T07:57:17+00:00",
     "fingerprint": "d6285658e21d3e654530",
     "lastBuildAt": "2026-11-30T08:01:53+00:00",
     "message": "",
@@ -42,8 +42,8 @@
     }
   },
   "codex-chatgpt-web": {
-    "attemptedAt": "2026-12-01T10:10:48+00:00",
-    "checkedAt": "2026-12-01T10:10:48+00:00",
+    "attemptedAt": "2026-12-02T07:57:17+00:00",
+    "checkedAt": "2026-12-02T07:57:17+00:00",
     "fingerprint": "6dd123371e52a12a6f56",
     "lastBuildAt": "2026-12-01T10:10:48+00:00",
     "message": "",
@@ -63,8 +63,8 @@
     }
   },
   "codex-switch": {
-    "attemptedAt": "2026-12-01T10:10:48+00:00",
-    "checkedAt": "2026-12-01T10:10:48+00:00",
+    "attemptedAt": "2026-12-02T07:57:17+00:00",
+    "checkedAt": "2026-12-02T07:57:17+00:00",
     "fingerprint": "9a90cdacf16502771d36",
     "lastBuildAt": "2026-11-30T08:01:53+00:00",
     "message": "",
@@ -84,8 +84,8 @@
     }
   },
   "faf-client-bin": {
-    "attemptedAt": "2026-12-01T10:10:48+00:00",
-    "checkedAt": "2026-12-01T10:10:48+00:00",
+    "attemptedAt": "2026-12-02T07:57:17+00:00",
+    "checkedAt": "2026-12-02T07:57:17+00:00",
     "fingerprint": "33e65dd17110b5748dc5",
     "lastBuildAt": "2026-11-30T03:56:44+00:00",
     "message": "",
@@ -105,8 +105,8 @@
     }
   },
   "onlinefix-linux-launcher": {
-    "attemptedAt": "2026-12-01T10:10:48+00:00",
-    "checkedAt": "2026-12-01T10:10:48+00:00",
+    "attemptedAt": "2026-12-02T07:57:17+00:00",
+    "checkedAt": "2026-12-02T07:57:17+00:00",
     "fingerprint": "cbee0410128936521bc4",
     "lastBuildAt": "2026-11-30T03:54:06+00:00",
     "message": "",
@@ -126,8 +126,8 @@
     }
   },
   "proton-cachyos": {
-    "attemptedAt": "2026-12-01T10:10:48+00:00",
-    "checkedAt": "2026-12-01T10:10:48+00:00",
+    "attemptedAt": "2026-12-02T07:57:17+00:00",
+    "checkedAt": "2026-12-02T07:57:17+00:00",
     "fingerprint": "d7c4e26e94869da2e48c",
     "lastBuildAt": "2026-11-30T08:01:53+00:00",
     "message": "",
@@ -147,29 +147,29 @@
     }
   },
   "proton-cachyos-nightly": {
-    "attemptedAt": "2026-12-01T10:10:48+00:00",
-    "checkedAt": "2026-12-01T10:10:48+00:00",
-    "fingerprint": "19ebb5b3a65b50b594a6",
-    "lastBuildAt": "2026-12-01T10:10:48+00:00",
+    "attemptedAt": "2026-12-02T07:57:17+00:00",
+    "checkedAt": "2026-12-02T07:57:17+00:00",
+    "fingerprint": "0a7ffe9469019ca17e62",
+    "lastBuildAt": "2026-12-02T07:57:17+00:00",
     "message": "",
     "published": {
       "publishedAt": "2026-12-01T10:12:18+00:00",
       "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261129-nightly-19ebb5b3a65b50b594a6-f4dcc28b351c",
       "version": "cachyos-11.0-20261129-nightly"
     },
-    "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46623927966",
-    "status": "distributing",
+    "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46836924173",
+    "status": "building",
     "upstream": {
       "ahead": null,
       "branch": "cachyos_11.0_release/dev",
-      "head": "3ea84ffd35c5befc05db58280f90d1392363b3f9",
-      "release": "cachyos-11.0-20261129-nightly",
+      "head": "8ad9f9f7f3dd76d823ccc6390760ae5ff1f4523b",
+      "release": "cachyos-11.0-20261201-nightly",
       "repo": "CachyOS/proton-cachyos"
     }
   },
   "serena": {
-    "attemptedAt": "2026-12-01T10:10:48+00:00",
-    "checkedAt": "2026-12-01T10:10:48+00:00",
+    "attemptedAt": "2026-12-02T07:57:17+00:00",
+    "checkedAt": "2026-12-02T07:57:17+00:00",
     "fingerprint": "7c315f3f801a83f356d5",
     "lastBuildAt": "2026-11-30T08:01:53+00:00",
     "message": "",
@@ -189,8 +189,8 @@
     }
   },
   "sshub": {
-    "attemptedAt": "2026-12-01T10:10:48+00:00",
-    "checkedAt": "2026-12-01T10:10:48+00:00",
+    "attemptedAt": "2026-12-02T07:57:17+00:00",
+    "checkedAt": "2026-12-02T07:57:17+00:00",
     "fingerprint": "0f19ffd9d62ca420f818",
     "lastBuildAt": "2026-11-30T05:28:40+00:00",
     "message": "",
@@ -210,8 +210,8 @@
     }
   },
   "strata": {
-    "attemptedAt": "2026-12-01T10:10:48+00:00",
-    "checkedAt": "2026-12-01T10:10:48+00:00",
+    "attemptedAt": "2026-12-02T07:57:17+00:00",
+    "checkedAt": "2026-12-02T07:57:17+00:00",
     "fingerprint": "9ac8a7d84f7c9e517f09",
     "lastBuildAt": "2026-11-30T08:01:53+00:00",
     "message": "",
@@ -231,22 +231,22 @@
     }
   },
   "vicinae": {
-    "attemptedAt": "2026-12-01T10:10:48+00:00",
-    "checkedAt": "2026-12-01T10:10:48+00:00",
+    "attemptedAt": "2026-12-02T07:57:17+00:00",
+    "checkedAt": "2026-12-02T07:57:17+00:00",
     "fingerprint": "e49c30bc2362bffecd5c",
-    "lastBuildAt": "2026-12-01T10:10:48+00:00",
-    "message": "Command '['nix', 'build', 'path:/home/runner/work/_temp/nix-repo-verify-4hq4cf69#vicinae^*', '--no-link', '--json', '--no-update-lock-file', '--print-build-logs', '--option', 'experimental-features', 'nix-command flakes']' returned non-zero exit status 1.",
+    "lastBuildAt": "2026-12-02T07:57:17+00:00",
+    "message": "",
     "published": {
       "publishedAt": "2026-11-30T06:34:09+00:00",
       "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/vicinae-0.30.1-e0ca010a53ecfc3d926d-fc4dbf462acc",
       "version": "0.30.1"
     },
-    "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46623927966",
-    "status": "error",
+    "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46836924173",
+    "status": "building",
     "upstream": {
-      "ahead": 0,
+      "ahead": 1,
       "branch": "main",
-      "head": "41e761197ddf9d9b1d415d82094165a4531d117b",
+      "head": "ff0a1db48bb809abc696432a4f052da7a1a8ddb7",
       "release": "v0.31.0",
       "repo": "vicinaehq/vicinae"
     }
