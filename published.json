@@ -97,16 +97,16 @@
   },
   "proton-cachyos-nightly": {
     "archive": {
-      "hash": "sha256-9NzCizUcgUPFpgYwEcM7gwboBLgvjnZ3p6Tl9urwFGE=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/proton-cachyos-nightly-cachyos-11.0-20261129-nightly-19ebb5b3a65b50b594a6-f4dcc28b351c/proton-cachyos-11.0-20261129-base-235-ga7c66c7d-x86_64.tar.xz"
+      "hash": "sha256-HecjernslD7g+l+GuuRI7DiHvddLezdVvDMp0MYB7CQ=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/proton-cachyos-nightly-cachyos-11.0-20261201-nightly-0a7ffe9469019ca17e62-1de7237ab9ec/proton-cachyos-11.0-20261201-base-236-g8ad9f9f7-x86_64.tar.xz"
     },
-    "fingerprint": "19ebb5b3a65b50b594a6",
+    "fingerprint": "0a7ffe9469019ca17e62",
     "kind": "release",
-    "publishedAt": "2026-12-01T10:12:18+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261129-nightly-19ebb5b3a65b50b594a6-f4dcc28b351c",
+    "publishedAt": "2026-12-02T07:58:22+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261201-nightly-0a7ffe9469019ca17e62-1de7237ab9ec",
     "repo": "CachyOS/proton-cachyos",
-    "sha": "a7c66c7d9e946ccd5c0175dddc2948dee7ceb0ec",
-    "version": "cachyos-11.0-20261129-nightly"
+    "sha": "8ad9f9f7f3dd76d823ccc6390760ae5ff1f4523b",
+    "version": "cachyos-11.0-20261201-nightly"
   },
   "serena": {
     "archive": {
