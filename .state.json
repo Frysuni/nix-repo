@@ -1007,12 +1007,12 @@
       "lastBuildAt": "2026-12-03T10:10:11+00:00",
       "message": "",
       "published": {
-        "publishedAt": "2026-11-30T08:12:50+00:00",
-        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-d5e39e5a4838-d6285658e21d3e654530-69c1f6ec5d1d",
-        "version": "unstable-d5e39e5a4838"
+        "publishedAt": "2026-12-03T10:17:45+00:00",
+        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-3b2f1f15d2d7-ffd74c3e7daead4ad418-7e1970a7499e",
+        "version": "unstable-3b2f1f15d2d7"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/47083321058",
-      "status": "verifying",
+      "status": "distributing",
       "upstream": {
         "ahead": 1714,
         "branch": "main",
@@ -1133,12 +1133,12 @@
       "lastBuildAt": "2026-12-03T10:10:11+00:00",
       "message": "",
       "published": {
-        "publishedAt": "2026-12-02T07:58:22+00:00",
-        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261201-nightly-0a7ffe9469019ca17e62-1de7237ab9ec",
+        "publishedAt": "2026-12-03T10:17:45+00:00",
+        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261201-nightly-f6599ae87f3d17d0c4e6-455ccab2ae6a",
         "version": "cachyos-11.0-20261201-nightly"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/47083321058",
-      "status": "verifying",
+      "status": "distributing",
       "upstream": {
         "ahead": null,
         "branch": "cachyos_11.0_release/dev",
@@ -1215,14 +1215,14 @@
       "checkedAt": "2026-12-03T10:10:11+00:00",
       "fingerprint": "e49c30bc2362bffecd5c",
       "lastBuildAt": "2026-12-03T10:10:11+00:00",
-      "message": "",
+      "message": "Command '['nix', 'build', 'path:/home/runner/work/_temp/nix-repo-verify-8018cpsx#vicinae^*', '--no-link', '--json', '--no-update-lock-file', '--print-build-logs', '--option', 'experimental-features', 'nix-command flakes']' returned non-zero exit status 1.",
       "published": {
         "publishedAt": "2026-11-30T06:34:09+00:00",
         "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/vicinae-0.30.1-e0ca010a53ecfc3d926d-fc4dbf462acc",
         "version": "0.30.1"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/47083321058",
-      "status": "verifying",
+      "status": "error",
       "upstream": {
         "ahead": 1,
         "branch": "main",
