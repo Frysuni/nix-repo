@@ -32,7 +32,7 @@
       "version": "unstable-3b2f1f15d2d7"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/47286754841",
-    "status": "building",
+    "status": "verifying",
     "upstream": {
       "ahead": 1820,
       "branch": "main",
@@ -158,7 +158,7 @@
       "version": "cachyos-11.0-20261201-nightly"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/47286754841",
-    "status": "building",
+    "status": "verifying",
     "upstream": {
       "ahead": null,
       "branch": "cachyos_11.0_release/dev",
@@ -242,7 +242,7 @@
       "version": "0.30.1"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/47286754841",
-    "status": "building",
+    "status": "verifying",
     "upstream": {
       "ahead": 1,
       "branch": "main",
