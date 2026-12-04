@@ -110,18 +110,18 @@
   },
   "serena": {
     "archive": {
-      "hash": "sha256-9n7jeM9Waj4GQL82TpXCPdpSfpabErLyyK7M6H7/ulY=",
+      "hash": "sha256-hwizdXHQI1Ys3lCymwuY4fMTGdCVqWZjSyvD0pQ/Qmg=",
       "python": "python314",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-46f5dca7a084-7c315f3f801a83f356d5-f67ee378cf56/serena-runtime.tar.gz"
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-ea2578fd3a9e-a81e83285c89a6de7a22-8708b37571d0/serena-runtime.tar.gz"
     },
-    "fingerprint": "7c315f3f801a83f356d5",
+    "fingerprint": "a81e83285c89a6de7a22",
     "kind": "head",
     "mainProgram": "serena",
-    "publishedAt": "2026-11-30T08:12:50+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/serena-unstable-46f5dca7a084-7c315f3f801a83f356d5-f67ee378cf56",
+    "publishedAt": "2026-12-04T15:53:18+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/serena-unstable-ea2578fd3a9e-a81e83285c89a6de7a22-8708b37571d0",
     "repo": "oraios/serena",
-    "sha": "46f5dca7a0847be965bee988b4efa3ca14cedb3b",
-    "version": "unstable-46f5dca7a084"
+    "sha": "ea2578fd3a9e4c6e4ecd6ecabca5b303a5621950",
+    "version": "unstable-ea2578fd3a9e"
   },
   "sshub": {
     "archive": {
