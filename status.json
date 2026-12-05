@@ -32,7 +32,7 @@
       "version": "unstable-699242323512"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/47526467140",
-    "status": "building",
+    "status": "verifying",
     "upstream": {
       "ahead": 1841,
       "branch": "main",
@@ -88,14 +88,14 @@
     "checkedAt": "2026-12-05T13:42:46+00:00",
     "fingerprint": "c4975f60830b34b073f6",
     "lastBuildAt": "2026-12-05T13:42:46+00:00",
-    "message": "",
+    "message": "Build failed",
     "published": {
       "publishedAt": "2026-11-30T03:57:27+00:00",
       "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/faf-client-bin-2026.11.2-33e65dd17110b5748dc5-90dec7a4fd58",
       "version": "2026.11.2"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/47526467140",
-    "status": "building",
+    "status": "error",
     "upstream": {
       "ahead": 9,
       "branch": "develop",
@@ -158,7 +158,7 @@
       "version": "cachyos-11.0-20261201-nightly"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/47526467140",
-    "status": "building",
+    "status": "verifying",
     "upstream": {
       "ahead": null,
       "branch": "cachyos_11.0_release/dev",
@@ -214,14 +214,14 @@
     "checkedAt": "2026-12-05T13:42:46+00:00",
     "fingerprint": "bd15c018155b54f2d6a8",
     "lastBuildAt": "2026-12-05T13:42:46+00:00",
-    "message": "",
+    "message": "Build failed",
     "published": {
       "publishedAt": "2026-11-30T08:12:50+00:00",
       "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-1.2.2-9ac8a7d84f7c9e517f09-3a9559292fc5",
       "version": "1.2.2"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/47526467140",
-    "status": "building",
+    "status": "error",
     "upstream": {
       "ahead": 22,
       "branch": "main",
@@ -242,7 +242,7 @@
       "version": "0.30.1"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/47526467140",
-    "status": "building",
+    "status": "verifying",
     "upstream": {
       "ahead": 1,
       "branch": "main",
