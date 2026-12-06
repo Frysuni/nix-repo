@@ -14,17 +14,17 @@
   },
   "codebase-memory-mcp": {
     "archive": {
-      "hash": "sha256-sIfgXP+u47vD+UZ/OLeh3cHiGrbHPyqIaOVch2i9ScM=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/codebase-memory-mcp-unstable-e00c82dc6a40-e62eb34e7d4734625139-b087e05cffae/codebase-memory-mcp-linux-x64.tar.gz"
+      "hash": "sha256-iGU8On6PJqc6akrgLfD9lDTNvfBwHJI1LUBCktSorgA=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/codebase-memory-mcp-unstable-684907509e99-f392f9206a08d444dfc0-88653c3a7e8f/codebase-memory-mcp-linux-x64.tar.gz"
     },
-    "fingerprint": "e62eb34e7d4734625139",
+    "fingerprint": "f392f9206a08d444dfc0",
     "kind": "head",
     "mainProgram": "codebase-memory-mcp",
-    "publishedAt": "2026-12-05T21:54:05+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-e00c82dc6a40-e62eb34e7d4734625139-b087e05cffae",
+    "publishedAt": "2026-12-06T19:35:49+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-684907509e99-f392f9206a08d444dfc0-88653c3a7e8f",
     "repo": "DeusData/codebase-memory-mcp",
-    "sha": "e00c82dc6a40532fc24cc3c2bb29462de2152c18",
-    "version": "unstable-e00c82dc6a40"
+    "sha": "684907509e995892e799b01de2270f029eddf818",
+    "version": "unstable-684907509e99"
   },
   "codex-chatgpt-web": {
     "archive": {
