@@ -1,6 +1,6 @@
 {
-  "color": "blue",
-  "label": "building",
+  "color": "lightgrey",
+  "label": "verifying",
   "message": "cachyos-11.0-20261203-nightly \u00b7 12-05 21:54 UTC",
   "schemaVersion": 1
 }
