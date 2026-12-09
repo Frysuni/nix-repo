@@ -14,17 +14,17 @@
   },
   "codebase-memory-mcp": {
     "archive": {
-      "hash": "sha256-f2UKSK7ApXOV8gZz1P7iyj7ZoL9CFJCMoaUwVh5ZZ7w=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/codebase-memory-mcp-unstable-bc839f8eceea-7653c02bda6d42a60e52-7f650a48aec0/codebase-memory-mcp-linux-x64.tar.gz"
+      "hash": "sha256-m6Wp2FDWmXf0O18g3HP+hZtlPL6JYACoIl/eYJ7i1d4=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/codebase-memory-mcp-unstable-08663efa5b62-6f238ef0cf5c9200e3b0-9ba5a9d850d6/codebase-memory-mcp-linux-x64.tar.gz"
     },
-    "fingerprint": "7653c02bda6d42a60e52",
+    "fingerprint": "6f238ef0cf5c9200e3b0",
     "kind": "head",
     "mainProgram": "codebase-memory-mcp",
-    "publishedAt": "2026-12-08T22:28:13+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-bc839f8eceea-7653c02bda6d42a60e52-7f650a48aec0",
+    "publishedAt": "2026-12-09T07:12:51+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-08663efa5b62-6f238ef0cf5c9200e3b0-9ba5a9d850d6",
     "repo": "DeusData/codebase-memory-mcp",
-    "sha": "bc839f8eceea855285d17a5989a529e536fc23b0",
-    "version": "unstable-bc839f8eceea"
+    "sha": "08663efa5b620e2b865edb88651b64c0858e3872",
+    "version": "unstable-08663efa5b62"
   },
   "codex-chatgpt-web": {
     "archive": {
@@ -97,15 +97,15 @@
   },
   "proton-cachyos-nightly": {
     "archive": {
-      "hash": "sha256-s0cMp9gARjVHihpn7PnKeoNDkfzevDEw0FHmRpxytZ4=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/proton-cachyos-nightly-cachyos-11.0-20261203-nightly-59e4188fbce484661a9f-b3470ca7d800/proton-cachyos-11.0-20261203-base-241-g95ccf386-x86_64.tar.xz"
+      "hash": "sha256-m8DxAeTAS0XxTcZlEqhLcQgjTCyLIH6wi/Kcz6AgCbY=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/proton-cachyos-nightly-cachyos-11.0-20261203-nightly-aaef84f6d65ac7c34be4-9bc0f101e4c0/proton-cachyos-11.0-20261203-base-236-g6f265129-x86_64.tar.xz"
     },
-    "fingerprint": "59e4188fbce484661a9f",
+    "fingerprint": "aaef84f6d65ac7c34be4",
     "kind": "release",
-    "publishedAt": "2026-12-08T22:28:13+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261203-nightly-59e4188fbce484661a9f-b3470ca7d800",
+    "publishedAt": "2026-12-09T07:12:51+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261203-nightly-aaef84f6d65ac7c34be4-9bc0f101e4c0",
     "repo": "CachyOS/proton-cachyos",
-    "sha": "95ccf3864711d0ab1848a5390c5ecc6844a65f10",
+    "sha": "6f2651298fb8993ded05901ceb391ae80504dc54",
     "version": "cachyos-11.0-20261203-nightly"
   },
   "serena": {
