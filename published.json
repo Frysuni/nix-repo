@@ -14,17 +14,17 @@
   },
   "codebase-memory-mcp": {
     "archive": {
-      "hash": "sha256-u88DsIwy4fkEQmLTf6E4LEiDYgsdOkz4Uc1Wli40HKg=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/codebase-memory-mcp-unstable-253ed635aaee-9b1a2051bc7f8ccd71f0-bbcf03b08c32/codebase-memory-mcp-linux-x64.tar.gz"
+      "hash": "sha256-dW9IvlqYDWbCZ/9prZWTZjw+g7lqKp1Sk9fBN46A+mw=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/codebase-memory-mcp-unstable-3dbacc7f938d-b0319047dcbba2ba2f75-756f48be5a98/codebase-memory-mcp-linux-x64.tar.gz"
     },
-    "fingerprint": "9b1a2051bc7f8ccd71f0",
+    "fingerprint": "b0319047dcbba2ba2f75",
     "kind": "head",
     "mainProgram": "codebase-memory-mcp",
-    "publishedAt": "2026-12-10T11:09:08+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-253ed635aaee-9b1a2051bc7f8ccd71f0-bbcf03b08c32",
+    "publishedAt": "2026-12-11T04:45:55+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-3dbacc7f938d-b0319047dcbba2ba2f75-756f48be5a98",
     "repo": "DeusData/codebase-memory-mcp",
-    "sha": "253ed635aaeea10d5d83de87beb3436b47ec8c63",
-    "version": "unstable-253ed635aaee"
+    "sha": "3dbacc7f938d438856f050e4e00f1c63e74ebc63",
+    "version": "unstable-3dbacc7f938d"
   },
   "codex-chatgpt-web": {
     "archive": {
@@ -110,18 +110,18 @@
   },
   "serena": {
     "archive": {
-      "hash": "sha256-9oEs534Gu03P6f2IAwwPiwLvSZ6UT0xiwQC5zPj+Whg=",
+      "hash": "sha256-8Gnn2Cpqzc5rfvDm2oqU0qgihhDt5KEoH75lR13jfRg=",
       "python": "python314",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-a8b414a592d7-88581463e27918fb3b76-f6812ce77e06/serena-runtime.tar.gz"
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-09b14b9bdb68-e4432bdaa438fa49a4fe-f069e7d82a6a/serena-runtime.tar.gz"
     },
-    "fingerprint": "88581463e27918fb3b76",
+    "fingerprint": "e4432bdaa438fa49a4fe",
     "kind": "head",
     "mainProgram": "serena",
-    "publishedAt": "2026-12-10T11:09:08+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/serena-unstable-a8b414a592d7-88581463e27918fb3b76-f6812ce77e06",
+    "publishedAt": "2026-12-11T04:45:55+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/serena-unstable-09b14b9bdb68-e4432bdaa438fa49a4fe-f069e7d82a6a",
     "repo": "oraios/serena",
-    "sha": "a8b414a592d7ec0203ea15edbcafe2aea79c807d",
-    "version": "unstable-a8b414a592d7"
+    "sha": "09b14b9bdb688bb911d7084b729283fe38de913c",
+    "version": "unstable-09b14b9bdb68"
   },
   "sshub": {
     "archive": {
