@@ -32,7 +32,7 @@
       "version": "unstable-3dbacc7f938d"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/48878552995",
-    "status": "building",
+    "status": "verifying",
     "upstream": {
       "ahead": 64,
       "branch": "main",
@@ -88,14 +88,14 @@
     "checkedAt": "2026-12-11T21:22:45+00:00",
     "fingerprint": "2a344f464388e7550d70",
     "lastBuildAt": "2026-12-11T21:22:45+00:00",
-    "message": "",
+    "message": "Build failed",
     "published": {
       "publishedAt": "2026-11-30T03:57:27+00:00",
       "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/faf-client-bin-2026.11.2-33e65dd17110b5748dc5-90dec7a4fd58",
       "version": "2026.11.2"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/48878552995",
-    "status": "building",
+    "status": "error",
     "upstream": {
       "ahead": 20,
       "branch": "develop",
@@ -158,7 +158,7 @@
       "version": "cachyos-11.0-20261203-nightly"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/48878552995",
-    "status": "building",
+    "status": "verifying",
     "upstream": {
       "ahead": null,
       "branch": "cachyos_11.0_release/dev",
@@ -179,7 +179,7 @@
       "version": "unstable-09b14b9bdb68"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/48878552995",
-    "status": "building",
+    "status": "verifying",
     "upstream": {
       "ahead": 87,
       "branch": "main",
@@ -214,14 +214,14 @@
     "checkedAt": "2026-12-11T21:22:45+00:00",
     "fingerprint": "44465b268b717a65043e",
     "lastBuildAt": "2026-12-11T21:22:45+00:00",
-    "message": "",
+    "message": "Build failed",
     "published": {
       "publishedAt": "2026-12-08T22:28:13+00:00",
       "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-1.3.1-7f429d4249651624f918-6a8a07a7a9d3",
       "version": "1.3.1"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/48878552995",
-    "status": "building",
+    "status": "error",
     "upstream": {
       "ahead": 10,
       "branch": "main",
@@ -242,7 +242,7 @@
       "version": "0.30.1"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/48878552995",
-    "status": "building",
+    "status": "verifying",
     "upstream": {
       "ahead": 32,
       "branch": "main",
