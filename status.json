@@ -27,12 +27,12 @@
     "lastBuildAt": "2026-12-11T04:21:03+00:00",
     "message": "",
     "published": {
-      "publishedAt": "2026-12-10T11:09:08+00:00",
-      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-253ed635aaee-9b1a2051bc7f8ccd71f0-bbcf03b08c32",
-      "version": "unstable-253ed635aaee"
+      "publishedAt": "2026-12-11T04:45:55+00:00",
+      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-3dbacc7f938d-b0319047dcbba2ba2f75-756f48be5a98",
+      "version": "unstable-3dbacc7f938d"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/48712539404",
-    "status": "verifying",
+    "status": "distributing",
     "upstream": {
       "ahead": 57,
       "branch": "main",
@@ -174,12 +174,12 @@
     "lastBuildAt": "2026-12-11T04:21:03+00:00",
     "message": "",
     "published": {
-      "publishedAt": "2026-12-10T11:09:08+00:00",
-      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/serena-unstable-a8b414a592d7-88581463e27918fb3b76-f6812ce77e06",
-      "version": "unstable-a8b414a592d7"
+      "publishedAt": "2026-12-11T04:45:55+00:00",
+      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/serena-unstable-09b14b9bdb68-e4432bdaa438fa49a4fe-f069e7d82a6a",
+      "version": "unstable-09b14b9bdb68"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/48712539404",
-    "status": "verifying",
+    "status": "distributing",
     "upstream": {
       "ahead": 82,
       "branch": "main",
@@ -235,14 +235,14 @@
     "checkedAt": "2026-12-11T04:21:03+00:00",
     "fingerprint": "e49c30bc2362bffecd5c",
     "lastBuildAt": "2026-12-11T04:21:03+00:00",
-    "message": "",
+    "message": "Command '['nix', 'build', 'path:/home/runner/work/_temp/nix-repo-verify-61x9dv73#vicinae^*', '--no-link', '--json', '--no-update-lock-file', '--print-build-logs', '--option', 'experimental-features', 'nix-command flakes']' returned non-zero exit status 1.",
     "published": {
       "publishedAt": "2026-11-30T06:34:09+00:00",
       "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/vicinae-0.30.1-e0ca010a53ecfc3d926d-fc4dbf462acc",
       "version": "0.30.1"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/48712539404",
-    "status": "verifying",
+    "status": "error",
     "upstream": {
       "ahead": 27,
       "branch": "main",
