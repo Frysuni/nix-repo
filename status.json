@@ -27,12 +27,12 @@
     "lastBuildAt": "2026-12-11T21:22:45+00:00",
     "message": "",
     "published": {
-      "publishedAt": "2026-12-11T04:45:55+00:00",
-      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-3dbacc7f938d-b0319047dcbba2ba2f75-756f48be5a98",
-      "version": "unstable-3dbacc7f938d"
+      "publishedAt": "2026-12-11T21:46:14+00:00",
+      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-d1650fbf1483-9c406cebb1cfb0c36eea-4b3c1ae6e1c2",
+      "version": "unstable-d1650fbf1483"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/48878552995",
-    "status": "verifying",
+    "status": "distributing",
     "upstream": {
       "ahead": 64,
       "branch": "main",
@@ -153,12 +153,12 @@
     "lastBuildAt": "2026-12-11T21:22:45+00:00",
     "message": "",
     "published": {
-      "publishedAt": "2026-12-10T11:09:08+00:00",
-      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261203-nightly-c7cfa5e88f0bfce6a6fd-7d6a5cd39377",
+      "publishedAt": "2026-12-11T21:46:14+00:00",
+      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261203-nightly-c2abb00933c069404fe8-87ad0d5a538f",
       "version": "cachyos-11.0-20261203-nightly"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/48878552995",
-    "status": "verifying",
+    "status": "distributing",
     "upstream": {
       "ahead": null,
       "branch": "cachyos_11.0_release/dev",
@@ -174,12 +174,12 @@
     "lastBuildAt": "2026-12-11T21:22:45+00:00",
     "message": "",
     "published": {
-      "publishedAt": "2026-12-11T04:45:55+00:00",
-      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/serena-unstable-09b14b9bdb68-e4432bdaa438fa49a4fe-f069e7d82a6a",
-      "version": "unstable-09b14b9bdb68"
+      "publishedAt": "2026-12-11T21:46:14+00:00",
+      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/serena-unstable-1d7a44126997-e474995fd0d610ebe6d5-7309bd7b40b3",
+      "version": "unstable-1d7a44126997"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/48878552995",
-    "status": "verifying",
+    "status": "distributing",
     "upstream": {
       "ahead": 87,
       "branch": "main",
@@ -235,14 +235,14 @@
     "checkedAt": "2026-12-11T21:22:45+00:00",
     "fingerprint": "e49c30bc2362bffecd5c",
     "lastBuildAt": "2026-12-11T21:22:45+00:00",
-    "message": "",
+    "message": "Command '['nix', 'build', 'path:/home/runner/work/_temp/nix-repo-verify-dxqy7l0f#vicinae^*', '--no-link', '--json', '--no-update-lock-file', '--print-build-logs', '--option', 'experimental-features', 'nix-command flakes']' returned non-zero exit status 1.",
     "published": {
       "publishedAt": "2026-11-30T06:34:09+00:00",
       "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/vicinae-0.30.1-e0ca010a53ecfc3d926d-fc4dbf462acc",
       "version": "0.30.1"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/48878552995",
-    "status": "verifying",
+    "status": "error",
     "upstream": {
       "ahead": 32,
       "branch": "main",
