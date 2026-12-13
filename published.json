@@ -97,15 +97,15 @@
   },
   "proton-cachyos-nightly": {
     "archive": {
-      "hash": "sha256-WQmAs0JvklkcJItCRWXp//hNQuAdkoyJ8yBINlAIkgc=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/proton-cachyos-nightly-cachyos-11.0-20261203-nightly-301d9b2f6bf9dd461901-590980b3426f/proton-cachyos-11.0-20261203-base-244-g204a4679-x86_64.tar.xz"
+      "hash": "sha256-NDqWjNs3X53pmM5iM8emetDxFArCW8bfLNg6ux2c0+k=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/proton-cachyos-nightly-cachyos-11.0-20261203-nightly-9b344ef15ef565189bc6-343a968cdb37/proton-cachyos-11.0-20261203-base-245-ge9d765d8-x86_64.tar.xz"
     },
-    "fingerprint": "301d9b2f6bf9dd461901",
+    "fingerprint": "9b344ef15ef565189bc6",
     "kind": "release",
-    "publishedAt": "2026-12-13T03:46:20+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261203-nightly-301d9b2f6bf9dd461901-590980b3426f",
+    "publishedAt": "2026-12-13T18:49:03+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261203-nightly-9b344ef15ef565189bc6-343a968cdb37",
     "repo": "CachyOS/proton-cachyos",
-    "sha": "204a467924653dcf0b09dd73be92e0ba91bf7115",
+    "sha": "e9d765d8ad595d25b57291c64176710720c7e881",
     "version": "cachyos-11.0-20261203-nightly"
   },
   "serena": {
@@ -125,17 +125,17 @@
   },
   "sshub": {
     "archive": {
-      "hash": "sha256-z/Fl/GUVpteYpV8XQep75Pn9QSCyBtfi0hhdOYc/6ww=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/sshub-unstable-2855853f206c-0f19ffd9d62ca420f818-cff165fc6515/sshub-linux-x64.tar.gz"
+      "hash": "sha256-j8dCJn4NnmrsVrTKuoGrfAc7rN36mCPNiIyl0usLFCg=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/sshub-unstable-7ffee857d8e7-3d02424f799dee77299a-8fc742267e0d/sshub-linux-x64.tar.gz"
     },
-    "fingerprint": "0f19ffd9d62ca420f818",
+    "fingerprint": "3d02424f799dee77299a",
     "kind": "head",
     "mainProgram": "sshub",
-    "publishedAt": "2026-11-30T05:29:27+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/sshub-unstable-2855853f206c-0f19ffd9d62ca420f818-cff165fc6515",
+    "publishedAt": "2026-12-13T18:49:03+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/sshub-unstable-7ffee857d8e7-3d02424f799dee77299a-8fc742267e0d",
     "repo": "Petyok/SSHub",
-    "sha": "2855853f206c74872130ca9777cb81ba83c2b9aa",
-    "version": "unstable-2855853f206c"
+    "sha": "7ffee857d8e759cde28cbce69900a91995b63a90",
+    "version": "unstable-7ffee857d8e7"
   },
   "strata": {
     "archive": {
