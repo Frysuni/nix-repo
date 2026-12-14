@@ -27,12 +27,12 @@
     "lastBuildAt": "2026-12-14T08:15:26+00:00",
     "message": "",
     "published": {
-      "publishedAt": "2026-12-13T03:46:20+00:00",
-      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-37227a754dd3-611253c36dc75a80f659-6f32aec677f4",
-      "version": "unstable-37227a754dd3"
+      "publishedAt": "2026-12-14T08:39:43+00:00",
+      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-6e4a1b2635c3-f30d8115efe4970ccc7f-ac1f6395d056",
+      "version": "unstable-6e4a1b2635c3"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/49242360083",
-    "status": "verifying",
+    "status": "distributing",
     "upstream": {
       "ahead": 181,
       "branch": "main",
@@ -132,12 +132,12 @@
     "lastBuildAt": "2026-12-14T08:15:26+00:00",
     "message": "",
     "published": {
-      "publishedAt": "2026-11-30T08:12:50+00:00",
-      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-cachyos-11.0-20261015-slr-d7c4e26e94869da2e48c-35e16eab6367",
-      "version": "cachyos-11.0-20261015-slr"
+      "publishedAt": "2026-12-14T08:39:43+00:00",
+      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-cachyos-11.0-20261203-slr-4638db511795a3335c7f-d43555b50bf3",
+      "version": "cachyos-11.0-20261203-slr"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/49242360083",
-    "status": "verifying",
+    "status": "distributing",
     "upstream": {
       "ahead": null,
       "branch": "cachyos_main",
@@ -153,12 +153,12 @@
     "lastBuildAt": "2026-12-14T08:15:26+00:00",
     "message": "",
     "published": {
-      "publishedAt": "2026-12-13T18:49:03+00:00",
-      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261203-nightly-9b344ef15ef565189bc6-343a968cdb37",
+      "publishedAt": "2026-12-14T08:39:43+00:00",
+      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261203-nightly-743dd0d4ada7e6304e57-d44c8254549c",
       "version": "cachyos-11.0-20261203-nightly"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/49242360083",
-    "status": "verifying",
+    "status": "distributing",
     "upstream": {
       "ahead": null,
       "branch": "cachyos_11.0_release/dev",
@@ -235,14 +235,14 @@
     "checkedAt": "2026-12-14T08:15:26+00:00",
     "fingerprint": "e49c30bc2362bffecd5c",
     "lastBuildAt": "2026-12-14T08:15:26+00:00",
-    "message": "",
+    "message": "Command '['nix', 'build', 'path:/home/runner/work/_temp/nix-repo-verify-u0edxmx0#vicinae^*', '--no-link', '--json', '--no-update-lock-file', '--print-build-logs', '--option', 'experimental-features', 'nix-command flakes']' returned non-zero exit status 1.",
     "published": {
       "publishedAt": "2026-11-30T06:34:09+00:00",
       "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/vicinae-0.30.1-e0ca010a53ecfc3d926d-fc4dbf462acc",
       "version": "0.30.1"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/49242360083",
-    "status": "verifying",
+    "status": "error",
     "upstream": {
       "ahead": 35,
       "branch": "main",
