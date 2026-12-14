@@ -1,144 +1,164 @@
 {
   "http": {
     "repos/CachyOS/proton-cachyos": {
-      "etag": "\"ff9c87e57b29d8af3dcb0e0ba628f09fb9a07e63c23aa1dd026cef65dd79c5b8\"",
+      "etag": "\"a7aafbfc6040e1f3634e1bc466dd9cf711445c4f0f989b6e04583e93a757e715\"",
       "result": "cachyos_main"
     },
-    "repos/CachyOS/proton-cachyos/commits/cachyos-11.0-20261015-slr": {
-      "etag": "\"ff76f72806d0bc1af89e2b1e31b15f85e7b681fc1dd0a19f0ec7b32f0ae12862\"",
-      "result": "26827b131c93a1ef9e29f27e0260f1051fccbff5"
-    },
     "repos/CachyOS/proton-cachyos/commits/cachyos-11.0-20261203-nightly": {
-      "etag": "\"fab8875850888db4fd274a1d66a5dd74ead58f42de0a69ce71faa578760279fe\"",
-      "result": "e9d765d8ad595d25b57291c64176710720c7e881"
+      "etag": "\"86e91dde51da23c71f0a42a6c3d1c347db36ed6b11ad6577aaa99fd6bf190c14\"",
+      "result": "6c19652a832797b0753f0c39fd903dd99176418a"
     },
-    "repos/CachyOS/proton-cachyos/commits/cachyos_11.0_release%2Fdev": {
-      "etag": "\"4506ea8c60997adbd2cf08dedf427ebeb0b490fff2598549dce22bcda56229ba\"",
+    "repos/CachyOS/proton-cachyos/commits/cachyos-11.0-20261203-slr": {
+      "etag": "\"e6a7affd18ec6cc4db4f698bf7eb261c8588b72f722bcc88b5324fe0ec536391\"",
       "result": "250e3cbcf97a561da4198fb72f74b58d8d8cb442"
     },
+    "repos/CachyOS/proton-cachyos/commits/cachyos_11.0_release%2Fdev": {
+      "etag": "\"86e91dde51da23c71f0a42a6c3d1c347db36ed6b11ad6577aaa99fd6bf190c14\"",
+      "result": "6c19652a832797b0753f0c39fd903dd99176418a"
+    },
     "repos/CachyOS/proton-cachyos/commits/cachyos_main": {
-      "etag": "\"37d3bbb0f2fac7592557b97f0569fadea96de48c4075c1ccc05aad51ac4077b6\"",
+      "etag": "\"26240597bbb1f307dd1b8736e13169ddcd384094799a33e2713414a7c0e04c8c\"",
       "result": "e22b03719468595c7e7e3062ac494c497570ac3b"
     },
     "repos/CachyOS/proton-cachyos/releases/latest": {
-      "etag": "\"35ae79ea1d46d91b0b976ca4fb54045fe6195b838196fb07fdc18eeee7861524\"",
+      "etag": "\"ebab2bbf0b2be9f6acd4f240991b10a18185d33c9c72ed715a61c913ec355af2\"",
       "result": {
         "assets": [
           {
-            "digest": "sha256:4cb839213bc07bca8f9881bb140e12c5b398be0ccdf6aad4c67e62516c1d6ddc",
-            "name": "proton-cachyos-11.0-20261015-slr-arm64.sha512sum",
-            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261015-slr/proton-cachyos-11.0-20261015-slr-arm64.sha512sum"
+            "digest": "sha256:605f6ca0636d1359ac647ae485805a5c0cebad94b168ab65607d72cea2114684",
+            "name": "proton-cachyos-11.0-20261203-slr-arm64.sha512sum",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-slr/proton-cachyos-11.0-20261203-slr-arm64.sha512sum"
           },
           {
-            "digest": "sha256:c2849f62026a494bf6a43a36b35a63b3b796d480d141eea125d117b40f0f4107",
-            "name": "proton-cachyos-11.0-20261015-slr-arm64.tar.xz",
-            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261015-slr/proton-cachyos-11.0-20261015-slr-arm64.tar.xz"
+            "digest": "sha256:91e65e1d1f467b689cf23bb3167628a136eabdc7c785080f003f64a8f03b2819",
+            "name": "proton-cachyos-11.0-20261203-slr-arm64.tar.xz",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-slr/proton-cachyos-11.0-20261203-slr-arm64.tar.xz"
           },
           {
-            "digest": "sha256:9d6d0756f8e9fa5485e6039a73fedfb9665fa98be52a499082cb23d930a3e495",
-            "name": "proton-cachyos-11.0-20261015-slr-x86_64.sha512sum",
-            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261015-slr/proton-cachyos-11.0-20261015-slr-x86_64.sha512sum"
+            "digest": "sha256:860f0cdb0d1f1f098a394067682f1b5bc38c594a827675c071303bb4bf091241",
+            "name": "proton-cachyos-11.0-20261203-slr-x86_64-llvm.sha512sum",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-slr/proton-cachyos-11.0-20261203-slr-x86_64-llvm.sha512sum"
           },
           {
-            "digest": "sha256:35e16eab636724e3ed7aa8e2dbc33eb8e102e0c63bbc28b5a39af544c75d5bd3",
-            "name": "proton-cachyos-11.0-20261015-slr-x86_64.tar.xz",
-            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261015-slr/proton-cachyos-11.0-20261015-slr-x86_64.tar.xz"
+            "digest": "sha256:4a76982019d424ed52996a9f346db7c7d7aa54a84058b1b46f69436eeb07ba3b",
+            "name": "proton-cachyos-11.0-20261203-slr-x86_64-llvm.tar.xz",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-slr/proton-cachyos-11.0-20261203-slr-x86_64-llvm.tar.xz"
           },
           {
-            "digest": "sha256:b55c0d706310582a40e539b7d3b177e21fa71cfe47ab2ae78ed2113fff5999c6",
-            "name": "proton-cachyos-11.0-20261015-slr-x86_64_v3.sha512sum",
-            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261015-slr/proton-cachyos-11.0-20261015-slr-x86_64_v3.sha512sum"
+            "digest": "sha256:1d0bb0b71bcaa99eb103c4acfb033a2c94ac0a4e989ba73691a86af09eb38c6c",
+            "name": "proton-cachyos-11.0-20261203-slr-x86_64.sha512sum",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-slr/proton-cachyos-11.0-20261203-slr-x86_64.sha512sum"
           },
           {
-            "digest": "sha256:4f125bd7d2c724dc7d2d0553ca42f18c67022a6006e8629fe7f78d160a9ebdfb",
-            "name": "proton-cachyos-11.0-20261015-slr-x86_64_v3.tar.xz",
-            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261015-slr/proton-cachyos-11.0-20261015-slr-x86_64_v3.tar.xz"
+            "digest": "sha256:d43555b50bf333244bd3c637287301a86703f8f8591d6e9dc37323be9bb1e34b",
+            "name": "proton-cachyos-11.0-20261203-slr-x86_64.tar.xz",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-slr/proton-cachyos-11.0-20261203-slr-x86_64.tar.xz"
+          },
+          {
+            "digest": "sha256:0089bf5fa1617b9863f0e0449ee31b8d2aa87df0caa43b0ec801f73e2932ca9a",
+            "name": "proton-cachyos-11.0-20261203-slr-x86_64_v3-llvm.sha512sum",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-slr/proton-cachyos-11.0-20261203-slr-x86_64_v3-llvm.sha512sum"
+          },
+          {
+            "digest": "sha256:5c554696400a0a22e9dc39e31001bdfdb5cd0f4b3fc5468ac304f993c432f355",
+            "name": "proton-cachyos-11.0-20261203-slr-x86_64_v3-llvm.tar.xz",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-slr/proton-cachyos-11.0-20261203-slr-x86_64_v3-llvm.tar.xz"
+          },
+          {
+            "digest": "sha256:649b5a7be01915ffd045e80f81059f3edb893fd50015f1af68f46737102ed613",
+            "name": "proton-cachyos-11.0-20261203-slr-x86_64_v3.sha512sum",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-slr/proton-cachyos-11.0-20261203-slr-x86_64_v3.sha512sum"
+          },
+          {
+            "digest": "sha256:f351a2cb295b81ec602ada0bf56343da823c49bd8562c9680362f7058ee892e2",
+            "name": "proton-cachyos-11.0-20261203-slr-x86_64_v3.tar.xz",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-slr/proton-cachyos-11.0-20261203-slr-x86_64_v3.tar.xz"
           }
         ],
-        "date": "2026-10-20T21:21:40Z",
-        "tag": "cachyos-11.0-20261015-slr"
+        "date": "2026-12-13T20:00:07Z",
+        "tag": "cachyos-11.0-20261203-slr"
       }
     },
     "repos/CachyOS/proton-cachyos/releases?per_page=30": {
-      "etag": "\"0c27b4da7a1cab74f43516d280f6103a8d7f57ea9c5edfbb17526e710c1d2b24\"",
+      "etag": "\"5887502d2ff47eac82ca3e8531c19c32f9faa486894f6944254457db1c62e69a\"",
       "result": {
         "assets": [
           {
-            "digest": "sha256:354e02fe1daba2fc7be7c8527d68b8af22129b42d958ac59552e36d6dd7d77b4",
-            "name": "proton-cachyos-11.0-20261203-base-245-ge9d765d8-arm64.sha512sum",
-            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-nightly/proton-cachyos-11.0-20261203-base-245-ge9d765d8-arm64.sha512sum"
+            "digest": "sha256:ce7d77cb0c8305fee6487ed7a63889f66e66a61e7a351a1e3bd5e3ab04805abe",
+            "name": "proton-cachyos-11.0-20261203-slr-1-g6c19652a-arm64.sha512sum",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-nightly/proton-cachyos-11.0-20261203-slr-1-g6c19652a-arm64.sha512sum"
           },
           {
-            "digest": "sha256:d67201830aafe8c3d2179b454e1d7b086a2669bbefd6e8b5aa386ca61db34d15",
-            "name": "proton-cachyos-11.0-20261203-base-245-ge9d765d8-arm64.tar.xz",
-            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-nightly/proton-cachyos-11.0-20261203-base-245-ge9d765d8-arm64.tar.xz"
+            "digest": "sha256:92de21fa83f71d1a82012b41652bece54821a9d9f294488db71c9a56b6f7232e",
+            "name": "proton-cachyos-11.0-20261203-slr-1-g6c19652a-arm64.tar.xz",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-nightly/proton-cachyos-11.0-20261203-slr-1-g6c19652a-arm64.tar.xz"
           },
           {
-            "digest": "sha256:fd877f211d27af861a6dbb87a44a919fd2d7f1e4259369b245dfbb6b29c9baed",
-            "name": "proton-cachyos-11.0-20261203-base-245-ge9d765d8-x86_64-llvm.sha512sum",
-            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-nightly/proton-cachyos-11.0-20261203-base-245-ge9d765d8-x86_64-llvm.sha512sum"
+            "digest": "sha256:ab44c4551894c2bc4840977b40b88c59239b8b0b465a5d70c4e3cf09dc10cb48",
+            "name": "proton-cachyos-11.0-20261203-slr-1-g6c19652a-x86_64-llvm.sha512sum",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-nightly/proton-cachyos-11.0-20261203-slr-1-g6c19652a-x86_64-llvm.sha512sum"
           },
           {
-            "digest": "sha256:a7be970e6f668f441f467dc0867f35c3dc303ce704988ecaa7b7314d0ac2513a",
-            "name": "proton-cachyos-11.0-20261203-base-245-ge9d765d8-x86_64-llvm.tar.xz",
-            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-nightly/proton-cachyos-11.0-20261203-base-245-ge9d765d8-x86_64-llvm.tar.xz"
+            "digest": "sha256:7ab9bb079225b25fe3cd39048a462e06a3014ba772c71601e28a6222130e37ec",
+            "name": "proton-cachyos-11.0-20261203-slr-1-g6c19652a-x86_64-llvm.tar.xz",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-nightly/proton-cachyos-11.0-20261203-slr-1-g6c19652a-x86_64-llvm.tar.xz"
           },
           {
-            "digest": "sha256:1e35b30885751c87b4342bcb6e6dd3f2671e33517472dc4ed3323dec5e05f2f7",
-            "name": "proton-cachyos-11.0-20261203-base-245-ge9d765d8-x86_64.sha512sum",
-            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-nightly/proton-cachyos-11.0-20261203-base-245-ge9d765d8-x86_64.sha512sum"
+            "digest": "sha256:00e25c706a3e1bbfc2f063f67995cc99f91b16bfa2accdc917c61ee0eaa39dd0",
+            "name": "proton-cachyos-11.0-20261203-slr-1-g6c19652a-x86_64.sha512sum",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-nightly/proton-cachyos-11.0-20261203-slr-1-g6c19652a-x86_64.sha512sum"
           },
           {
-            "digest": "sha256:343a968cdb375f9de998ce6233c7a67ad0f1140ac25bc6df2cd83abb1d9cd3e9",
-            "name": "proton-cachyos-11.0-20261203-base-245-ge9d765d8-x86_64.tar.xz",
-            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-nightly/proton-cachyos-11.0-20261203-base-245-ge9d765d8-x86_64.tar.xz"
+            "digest": "sha256:d44c8254549c0fe13c7c296a052863253da38a01bd6fa668dfabc65299bdd45b",
+            "name": "proton-cachyos-11.0-20261203-slr-1-g6c19652a-x86_64.tar.xz",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-nightly/proton-cachyos-11.0-20261203-slr-1-g6c19652a-x86_64.tar.xz"
           },
           {
-            "digest": "sha256:a04133bef23b65bdc8f8698bb60b768afa50ffaec73a8fd05ef93e23a3e2f323",
-            "name": "proton-cachyos-11.0-20261203-base-245-ge9d765d8-x86_64_v3-llvm.sha512sum",
-            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-nightly/proton-cachyos-11.0-20261203-base-245-ge9d765d8-x86_64_v3-llvm.sha512sum"
+            "digest": "sha256:210f696f620a25b60ea71324ef16e5b4160c7e3ca2139e33e5200be04d2d37e1",
+            "name": "proton-cachyos-11.0-20261203-slr-1-g6c19652a-x86_64_v3-llvm.sha512sum",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-nightly/proton-cachyos-11.0-20261203-slr-1-g6c19652a-x86_64_v3-llvm.sha512sum"
           },
           {
-            "digest": "sha256:8f968f99179321015795ae7c2317c49e890542e3d946d1b72ce6b27fa0fdccde",
-            "name": "proton-cachyos-11.0-20261203-base-245-ge9d765d8-x86_64_v3-llvm.tar.xz",
-            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-nightly/proton-cachyos-11.0-20261203-base-245-ge9d765d8-x86_64_v3-llvm.tar.xz"
+            "digest": "sha256:59866a020161175c07a2e25183e556095e1318d0b17327443f5b3ad07935a3d9",
+            "name": "proton-cachyos-11.0-20261203-slr-1-g6c19652a-x86_64_v3-llvm.tar.xz",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-nightly/proton-cachyos-11.0-20261203-slr-1-g6c19652a-x86_64_v3-llvm.tar.xz"
           },
           {
-            "digest": "sha256:5502a5aac656ddf1446812854425a6634e6a5fef773fe44f9c0855616f9415c0",
-            "name": "proton-cachyos-11.0-20261203-base-245-ge9d765d8-x86_64_v3.sha512sum",
-            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-nightly/proton-cachyos-11.0-20261203-base-245-ge9d765d8-x86_64_v3.sha512sum"
+            "digest": "sha256:1a799f3e622779d8dd6095aeacac4232ef6edca8a88ae7572cfeff2e79576a77",
+            "name": "proton-cachyos-11.0-20261203-slr-1-g6c19652a-x86_64_v3.sha512sum",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-nightly/proton-cachyos-11.0-20261203-slr-1-g6c19652a-x86_64_v3.sha512sum"
           },
           {
-            "digest": "sha256:c94ff2fa5884c2e23e1dd4213464576551a7d9199832cef7d174be548eb4ddba",
-            "name": "proton-cachyos-11.0-20261203-base-245-ge9d765d8-x86_64_v3.tar.xz",
-            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-nightly/proton-cachyos-11.0-20261203-base-245-ge9d765d8-x86_64_v3.tar.xz"
+            "digest": "sha256:cb867c5fd63f10662663da5a5e51ad7a37ddae9485c8b312ffd0e45cb2d719f7",
+            "name": "proton-cachyos-11.0-20261203-slr-1-g6c19652a-x86_64_v3.tar.xz",
+            "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-nightly/proton-cachyos-11.0-20261203-slr-1-g6c19652a-x86_64_v3.tar.xz"
           }
         ],
-        "date": "2026-12-13T15:43:17Z",
+        "date": "2026-12-14T00:12:50Z",
         "tag": "cachyos-11.0-20261203-nightly"
       }
     },
     "repos/DeusData/codebase-memory-mcp": {
-      "etag": "\"4486795a066f48b16818149cd1f23e498f8122893592103de1eeae16301a5594\"",
+      "etag": "\"880d615e7883ad28e82be9023fe524cea73ad6185b7887fd0bc1c672985b031e\"",
       "result": "main"
     },
     "repos/DeusData/codebase-memory-mcp/commits/main": {
-      "etag": "\"57d3fc1d6e9d61fb0069695f61038a27c061f7c2bae8a4f3e3af7ea5b988d75e\"",
-      "result": "37227a754dd38f3a505aa08311e0f8b4aeb8bf14"
+      "etag": "\"f27aa6fead96b6e0add8115c5440016e9ad925cee08ddc85c91bc123c847d31a\"",
+      "result": "6e4a1b2635c35af2c0cf4ec674bd6ba97d0f46f7"
     },
     "repos/DeusData/codebase-memory-mcp/commits/v0.13.0": {
-      "etag": "\"0c2721b5a48c0960746391f2b9eb56a93b75d796b3e898e75437b24e3c332fdb\"",
+      "etag": "\"bb9871d42764a248f8ea306b505cde8c2c4ca39f9aa21f21b199f177f4e80bd5\"",
       "result": "297cc707df4ec53f54e3abfe4e73713f545602a4"
     },
-    "repos/DeusData/codebase-memory-mcp/compare/297cc707df4ec53f54e3abfe4e73713f545602a4...37227a754dd38f3a505aa08311e0f8b4aeb8bf14?per_page=1": {
-      "etag": "\"66fcd5c74c8186b5ef7e8ba179b8199e6ac70512a8587d6ffbd82d7e07387779\"",
+    "repos/DeusData/codebase-memory-mcp/compare/297cc707df4ec53f54e3abfe4e73713f545602a4...6e4a1b2635c35af2c0cf4ec674bd6ba97d0f46f7?per_page=1": {
+      "etag": "\"bb89dd80663259d1da81662eeea7c3e19c23220bbc1e962dde1239c87e0bc511\"",
       "result": [
-        86,
+        181,
         0
       ]
     },
     "repos/DeusData/codebase-memory-mcp/releases/latest": {
-      "etag": "\"ee99e76c804a1ec929ccfaf1ea0ecc586f7ebd14a3ccfcaee2facab81c708030\"",
+      "etag": "\"7abee1bea6df72f9d490668fddabd0ae46cbec37da6e79b57d01986f596b1e2d\"",
       "result": {
         "assets": [
           {
@@ -392,26 +412,26 @@
       }
     },
     "repos/FAForever/downlords-faf-client": {
-      "etag": "\"338e953ac23488541bff166985a3cf6cf1a38128d41bb6c8d0a311552ef28c53\"",
+      "etag": "\"da88ed7029fb1a460aff1ef7cb828f414b368561bd1b091566cc1b3d28b8c723\"",
       "result": "develop"
     },
     "repos/FAForever/downlords-faf-client/commits/develop": {
-      "etag": "\"35d0cdde0362a22a6ed2a5c5dda78a6e584ddc9a8ab14b63bce1fb77062f339b\"",
+      "etag": "\"a8c9985ce6189dd46a48b9261a5620f8494bda2cfd1a0556f08261ede0117c91\"",
       "result": "2b16435d36d80bc5b47e5ed241595e8a76682758"
     },
     "repos/FAForever/downlords-faf-client/commits/v2026.11.2": {
-      "etag": "\"9c15dbcf8b074346f385ae3dcdf51720a4d4fa1cab516ecf721d81d1f67c2efa\"",
+      "etag": "\"041d1de972604a78168d58404293895c831506713073adbefd2ae814e8364ec1\"",
       "result": "347cb15d94e6e5dfd76145a371c8b13eab81ffa9"
     },
     "repos/FAForever/downlords-faf-client/compare/347cb15d94e6e5dfd76145a371c8b13eab81ffa9...2b16435d36d80bc5b47e5ed241595e8a76682758?per_page=1": {
-      "etag": "\"7ce6ef9630ba640b76f77b738fcba5ec629ce6ea775c98dffc3e28e7605b8c50\"",
+      "etag": "\"7a6466cb8c70a28bc9b685d5432790d5d5851c4c32cd7517e6d682bc5ded19c8\"",
       "result": [
         20,
         0
       ]
     },
     "repos/FAForever/downlords-faf-client/releases/latest": {
-      "etag": "\"a54dfe5c1373f94243a3baf2a1b8b33b459f01c438a84775b706e07432c6d920\"",
+      "etag": "\"8a33e9da76fbc0020bb07dd9d4966c3d64c85ad8a5ca5e6be6220c2a87b34718\"",
       "result": {
         "assets": [
           {
@@ -435,26 +455,26 @@
       }
     },
     "repos/Petyok/SSHub": {
-      "etag": "\"648480970737c9296bab0aee04ba300e7c6705461bc5d0095d7a85cd9ca982b1\"",
+      "etag": "\"0307b179b876f35a1317e37dd76b10b20c4a912d1e3271b824a8cc83a9723000\"",
       "result": "main"
     },
     "repos/Petyok/SSHub/commits/main": {
-      "etag": "\"c5978dbf2d4fe040779ca1aef882a7dd52d0b59e20b02ccca30b095cd11ee50e\"",
+      "etag": "\"5ac6b4d6240d2f9452b5f2b4136574e844a63bd5311ca6700fb87ec84cb7c90f\"",
       "result": "7ffee857d8e759cde28cbce69900a91995b63a90"
     },
     "repos/Petyok/SSHub/commits/v0.23.0": {
-      "etag": "\"c5978dbf2d4fe040779ca1aef882a7dd52d0b59e20b02ccca30b095cd11ee50e\"",
+      "etag": "\"5ac6b4d6240d2f9452b5f2b4136574e844a63bd5311ca6700fb87ec84cb7c90f\"",
       "result": "7ffee857d8e759cde28cbce69900a91995b63a90"
     },
     "repos/Petyok/SSHub/compare/7ffee857d8e759cde28cbce69900a91995b63a90...7ffee857d8e759cde28cbce69900a91995b63a90?per_page=1": {
-      "etag": "\"0966bd63dfbc8c6f850578c310fafca93ea6457cae06f19588e21721c0309627\"",
+      "etag": "\"317a5c425379d2257390c276bff1112f679e97e6cd540b864674053c5ea370ce\"",
       "result": [
         0,
         0
       ]
     },
     "repos/Petyok/SSHub/releases/latest": {
-      "etag": "\"5e4fb46b28d6ec2b72855dc2b39d21c536a3eac77991ecf89a6c402f7b38878e\"",
+      "etag": "\"126e67536ed9b93e184bb8c5d6f447dc129d58da21dffd5aa1c6bd989af1a859\"",
       "result": {
         "assets": [
           {
@@ -483,26 +503,26 @@
       }
     },
     "repos/ZzEdovec/onlinefix-linux": {
-      "etag": "\"3850c7b2bb7554686f76be1e981ebf1c7890941f777af653ed5cf6d756b0baf0\"",
+      "etag": "\"92126a40c871094738fb7bd373108a38e552635754502a66e355c6016d97ac88\"",
       "result": "main"
     },
     "repos/ZzEdovec/onlinefix-linux/commits/main": {
-      "etag": "\"9681eee514f9692bbb9b1a7240585319388dd0baae7a282bd8ddf68d33f9fb14\"",
+      "etag": "\"9428c0e8cc24d9e54f2500feafcd0c80f2d154358a9e86010b1328fbdb9aa957\"",
       "result": "86528986f71c3da0972a670c08feb0bb70a3dbe2"
     },
     "repos/ZzEdovec/onlinefix-linux/commits/v2.7.1": {
-      "etag": "\"9681eee514f9692bbb9b1a7240585319388dd0baae7a282bd8ddf68d33f9fb14\"",
+      "etag": "\"9428c0e8cc24d9e54f2500feafcd0c80f2d154358a9e86010b1328fbdb9aa957\"",
       "result": "86528986f71c3da0972a670c08feb0bb70a3dbe2"
     },
     "repos/ZzEdovec/onlinefix-linux/compare/86528986f71c3da0972a670c08feb0bb70a3dbe2...86528986f71c3da0972a670c08feb0bb70a3dbe2?per_page=1": {
-      "etag": "\"c12d63ddc21a4fd19dcfeac59c9fa04ccd6c1158921505312a3f2166b0872b31\"",
+      "etag": "\"3cbcbff09a8bf7b6be52ae97b1238ee5c1a97c90cd281ec3e7b3ef09386b8ab8\"",
       "result": [
         0,
         0
       ]
     },
     "repos/ZzEdovec/onlinefix-linux/releases/latest": {
-      "etag": "\"34ba9145148b9de5e4ac4a4b687a2d0b64bc83b9ef083f6058a510317e6e0949\"",
+      "etag": "\"df8df21cf27b2f8e3941e05c93ff1bd2d505b9532765b0ff50e032fe8286470e\"",
       "result": {
         "assets": [
           {
@@ -521,26 +541,26 @@
       }
     },
     "repos/lgse/strata": {
-      "etag": "\"2c3db1e386d7f8b304baa49748f9d0e2c5e1b970001f23e18a9575d751eff64d\"",
+      "etag": "\"58e7df2102b76f469a9b4fdd21f0bf2ff5b0790c4825f75dbabcac9aa4108e94\"",
       "result": "main"
     },
     "repos/lgse/strata/commits/main": {
-      "etag": "\"f34568944786d8f67ee2f769481a3c7d3c6df58b17b5e971d51eda3dfeaf38e9\"",
-      "result": "702e4c075b32cd8ac07e8b5e6dd2102ea66aaef4"
+      "etag": "\"b67d790983590d3c9f1fa47facf01da60721e2c9ce2e67777d34f7b4e7e3f8f1\"",
+      "result": "7f6c66571b07904088c10aa8fad5440f6fe2e58e"
     },
     "repos/lgse/strata/commits/v1.3.1": {
-      "etag": "\"ae1fbb913c773b12e0017105b5dea996adaf200e75cb76907de5d333535979fa\"",
+      "etag": "\"f1c94d514459124e815106557d308daa098572448159b1d25b8ac57cdc0be6f8\"",
       "result": "2d2a14610c5d68eb9f77384e4f1414c0489cd232"
     },
-    "repos/lgse/strata/compare/2d2a14610c5d68eb9f77384e4f1414c0489cd232...702e4c075b32cd8ac07e8b5e6dd2102ea66aaef4?per_page=1": {
-      "etag": "\"a18360a49fc6bc6b5909a26b461d06c55cd0a2881edc1692a0943b6f99587bf0\"",
+    "repos/lgse/strata/compare/2d2a14610c5d68eb9f77384e4f1414c0489cd232...7f6c66571b07904088c10aa8fad5440f6fe2e58e?per_page=1": {
+      "etag": "\"29ba193d43e84f38cefc813400f2c837460cdeacf28c6a60998a388ea3e0237a\"",
       "result": [
-        28,
+        30,
         0
       ]
     },
     "repos/lgse/strata/releases/latest": {
-      "etag": "\"5d6be8439d8a74420f5ab807fd8208625e4cfc3973f82aad7d5792844e6b5f0c\"",
+      "etag": "\"253b8059e63698cda4969766e893aabb7a086c3fb393590f53f9f2f361c68ba8\"",
       "result": {
         "assets": [
           {
@@ -609,26 +629,26 @@
       }
     },
     "repos/miuuyy/codex-chatgpt-web": {
-      "etag": "\"99c7b17120c98f0120be4b43ac6f236115e72dcb9831f2bae91462305b23f8df\"",
+      "etag": "\"fff712c2573f4e048e88153f0707fd79fce9d1bb65e09b24d970100f1752d956\"",
       "result": "main"
     },
     "repos/miuuyy/codex-chatgpt-web/commits/main": {
-      "etag": "\"9e9f62d18e164e8f5f6ae45c36eb9315bcce927a06854546a1de2743b1f8fd0d\"",
+      "etag": "\"1720fe29e9452c1759adc1bfd2297ce3445249b48faaa9c05548f4d3caef875d\"",
       "result": "e32d3989bc26e84bc65d4397a318609acb21dfb2"
     },
     "repos/miuuyy/codex-chatgpt-web/commits/v6.2.2": {
-      "etag": "\"9e9f62d18e164e8f5f6ae45c36eb9315bcce927a06854546a1de2743b1f8fd0d\"",
+      "etag": "\"1720fe29e9452c1759adc1bfd2297ce3445249b48faaa9c05548f4d3caef875d\"",
       "result": "e32d3989bc26e84bc65d4397a318609acb21dfb2"
     },
     "repos/miuuyy/codex-chatgpt-web/compare/e32d3989bc26e84bc65d4397a318609acb21dfb2...e32d3989bc26e84bc65d4397a318609acb21dfb2?per_page=1": {
-      "etag": "\"f9bed85a5b5a2666012cad08588ef5702f23587d6d16b24e4df9fe5c26166ce8\"",
+      "etag": "\"dd82e06572d455cec725112637079ac897820a1fc797503f8f857ae7f9519bea\"",
       "result": [
         0,
         0
       ]
     },
     "repos/miuuyy/codex-chatgpt-web/releases/latest": {
-      "etag": "\"6a0643001519935d58e3f597a79dd0dd2a02fc29cb871c09d790697d94240098\"",
+      "etag": "\"7adeb79451985ede8b77a6b8065610a396621f2836249c59b4c5bf83aaabda5a\"",
       "result": {
         "assets": [
           {
@@ -737,26 +757,26 @@
       }
     },
     "repos/oraios/serena": {
-      "etag": "\"37546818cfb6294a2481dd0db3c8f3f9f89ab41671aa5cfd8d3ed9858f386990\"",
+      "etag": "\"3279d19d44c05f7c4aaf223c95b215521f739dcda32c859dcd59666bee022f6b\"",
       "result": "main"
     },
     "repos/oraios/serena/commits/main": {
-      "etag": "\"203ad50de58396c36d65572a7196fbc443d5ff4ae813b011c83d8f93c94f38b4\"",
+      "etag": "\"6a4c4d5c22553a820275d48573efd04079f8c0e7d94382105910d01e05d6ab53\"",
       "result": "1d7a441269972ab66590696bb29aaa02b4066e9d"
     },
     "repos/oraios/serena/commits/v2.1.0": {
-      "etag": "\"5d51f99aa4457239235d1271b374106cc73b6379da5f651c35c19e909839495a\"",
+      "etag": "\"d98a328fbfdfb7fc2705bb1ea12b00d66419a1f6c49b6c0e4c4b49f65757e5f4\"",
       "result": "5e4f5cd173c7ff3eed37ee3f1de6c266b937c5dc"
     },
     "repos/oraios/serena/compare/5e4f5cd173c7ff3eed37ee3f1de6c266b937c5dc...1d7a441269972ab66590696bb29aaa02b4066e9d?per_page=1": {
-      "etag": "\"48677bbd0de90268eb0c769dc92f599f60bc74ee021127f56a04ddaa67b81e59\"",
+      "etag": "\"9f9825d3f53da3d5705b5b563bcf0e0c71c6b24426f54cd93da9d0d2acd2fb55\"",
       "result": [
         87,
         0
       ]
     },
     "repos/oraios/serena/releases/latest": {
-      "etag": "\"86d2cd12c0fa14db0c7149eae9c9c0b49d40610d3978102e234c50c3e06c68f7\"",
+      "etag": "\"cc0f9d585a1bd9f491547f98215a9aabb3f19744da801fab8bd7b12f58d3974f\"",
       "result": {
         "assets": [],
         "date": "2026-10-19T17:30:43Z",
@@ -764,26 +784,26 @@
       }
     },
     "repos/samuelngs/apple-emoji-ttf": {
-      "etag": "\"0b54983b7f20f55a23b48d4c6ccdb26de0e830bcafa7f03074b2ee71175c1090\"",
+      "etag": "\"fd8c095c2dbadeb4a90084f68e3eba03b7e59ed35a520cf8c714ec40d97692c6\"",
       "result": "v2"
     },
     "repos/samuelngs/apple-emoji-ttf/commits/macos-26-20260722-484daf4e": {
-      "etag": "\"2b2d4349d744171cf579d1592f07314e5b8f049adc281ed54e48f9cc0c04aa08\"",
+      "etag": "\"7bba1dcbbb4bdd29a140645dd55ddfe950fbde431445edc9055a9a19f6cd7242\"",
       "result": "484daf4e13942437e083d881cae39fbc92d837e1"
     },
     "repos/samuelngs/apple-emoji-ttf/commits/v2": {
-      "etag": "\"2b2d4349d744171cf579d1592f07314e5b8f049adc281ed54e48f9cc0c04aa08\"",
+      "etag": "\"7bba1dcbbb4bdd29a140645dd55ddfe950fbde431445edc9055a9a19f6cd7242\"",
       "result": "484daf4e13942437e083d881cae39fbc92d837e1"
     },
     "repos/samuelngs/apple-emoji-ttf/compare/484daf4e13942437e083d881cae39fbc92d837e1...484daf4e13942437e083d881cae39fbc92d837e1?per_page=1": {
-      "etag": "\"3b061c03e2f51f413a805938d7b0b8cae95710b1911fa10587ed7c4d9f9e45cb\"",
+      "etag": "\"01defce01519aac2ebba264a41670e86a600425364e22983b1f2b4bf59652f3e\"",
       "result": [
         0,
         0
       ]
     },
     "repos/samuelngs/apple-emoji-ttf/releases/latest": {
-      "etag": "\"520ec61abf3630254dd6acf023f85909dd1b430e46675e21304d74174707c735\"",
+      "etag": "\"a785dcd28dbe23aacf894d825ddc50321291295df981c29a52ea44fcdaa9283f\"",
       "result": {
         "assets": [
           {
@@ -817,26 +837,26 @@
       }
     },
     "repos/vicinaehq/vicinae": {
-      "etag": "\"f0a292ad0b8698c781e97da08468f669b6526af14ec7cab5b030ac625ac3d568\"",
+      "etag": "\"671d7e2eaed476222611439094c000b9a08252622453bd471f54c63b77c740ee\"",
       "result": "main"
     },
     "repos/vicinaehq/vicinae/commits/main": {
-      "etag": "\"7dc9bfdac193a92d2551a58613aa4983bb94cf214681455664f261b6e70cf44a\"",
+      "etag": "\"f454aea9cd7195f7aa33c5b6005e474a84054f197eaa779f799a7799e627a9c7\"",
       "result": "a542bfe02dff2823e0b381b6dfd35c0fba98b893"
     },
     "repos/vicinaehq/vicinae/commits/v0.31.0": {
-      "etag": "\"0d9bc8cd9ff821ca67257094acd1e8353cc502183d9929aa37c82049d22ceac2\"",
+      "etag": "\"35ed19633b47934ac7801ad560f60cd1b6c18ec7f66809551e417e0bde06ccda\"",
       "result": "41e761197ddf9d9b1d415d82094165a4531d117b"
     },
     "repos/vicinaehq/vicinae/compare/41e761197ddf9d9b1d415d82094165a4531d117b...a542bfe02dff2823e0b381b6dfd35c0fba98b893?per_page=1": {
-      "etag": "\"ca9dbb0175ecbd4731929c4d20df9206c3795aa9350b130da038c32eca33bb1c\"",
+      "etag": "\"697b5a0016fca063305c6e11a7ffa1ba47d2a6d2625999e5dbea9e8a50ee16a0\"",
       "result": [
         35,
         0
       ]
     },
     "repos/vicinaehq/vicinae/releases/latest": {
-      "etag": "\"cb20048f135fbfd677d2dd598de37390d5c9ea0fe5b7338b232208e3e1265fca\"",
+      "etag": "\"e666caf73635d83395b5c47e6ff4c00f51fb02e702e31f06df8b000075e342ce\"",
       "result": {
         "assets": [
           {
@@ -875,26 +895,26 @@
       }
     },
     "repos/xjoker/codex-switch": {
-      "etag": "\"15ee6a4a8c8af9355c700bcf1a07a09f0fc3917222d0ea13c011ec66e3e2b836\"",
+      "etag": "\"76bd53fdcec94603f9a23af39a2969d13f3d9c573d0beacf2fe8c150c80dd35b\"",
       "result": "master"
     },
     "repos/xjoker/codex-switch/commits/master": {
-      "etag": "\"2f2dbe1e4ea8941601041173acc920ba844e9c3c51651da3cedcc1b27710ea02\"",
+      "etag": "\"9e2b1f82af198d775ea22e3f0eef11d554e9b942ac21e8a5574e8647ed318d91\"",
       "result": "fe14af0d6b9317a464493816f8bd074eccfae785"
     },
     "repos/xjoker/codex-switch/commits/v20261001.5.0": {
-      "etag": "\"8dbb4226b937b9aa6c846b7539433f438c3c85de8325f03b1c7506246af6e8e8\"",
+      "etag": "\"66f1201cdb3dd3158932c9cee241b57c38fa4d184fb21d296f2ec918d66fee51\"",
       "result": "629d3b6c26036d1bd46898591a1a5e64544bc045"
     },
     "repos/xjoker/codex-switch/compare/629d3b6c26036d1bd46898591a1a5e64544bc045...fe14af0d6b9317a464493816f8bd074eccfae785?per_page=1": {
-      "etag": "\"ef42a4b955c75cb50575013c23d70f9b8a48128bd06efa6ca1927ce7add91e9e\"",
+      "etag": "\"fe32d22996be172847880c07f6caece490a3c5d04265f0c16cd9ffcb9af4dc1a\"",
       "result": [
         1,
         0
       ]
     },
     "repos/xjoker/codex-switch/releases/latest": {
-      "etag": "\"27e02d8d3a007bc41934e3bac7726ddedbfe9af433f122e5131fe21e2b929f98\"",
+      "etag": "\"2dfd11929956bdf1df6daf9e65f6c9640f67f416d26f6a8fea82277913aa4f14\"",
       "result": {
         "assets": [
           {
@@ -985,8 +1005,8 @@
   },
   "packages": {
     "apple-emoji": {
-      "attemptedAt": "2026-12-13T18:24:43+00:00",
-      "checkedAt": "2026-12-13T18:24:43+00:00",
+      "attemptedAt": "2026-12-14T08:15:26+00:00",
+      "checkedAt": "2026-12-14T08:15:26+00:00",
       "fingerprint": "1cabc4e62baef848bfd3",
       "lastBuildAt": "2026-11-30T04:36:09+00:00",
       "message": "",
@@ -1006,29 +1026,29 @@
       }
     },
     "codebase-memory-mcp": {
-      "attemptedAt": "2026-12-13T18:24:43+00:00",
-      "checkedAt": "2026-12-13T18:24:43+00:00",
-      "fingerprint": "611253c36dc75a80f659",
-      "lastBuildAt": "2026-12-13T03:16:39+00:00",
+      "attemptedAt": "2026-12-14T08:15:26+00:00",
+      "checkedAt": "2026-12-14T08:15:26+00:00",
+      "fingerprint": "f30d8115efe4970ccc7f",
+      "lastBuildAt": "2026-12-14T08:15:26+00:00",
       "message": "",
       "published": {
         "publishedAt": "2026-12-13T03:46:20+00:00",
         "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-37227a754dd3-611253c36dc75a80f659-6f32aec677f4",
         "version": "unstable-37227a754dd3"
       },
-      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/49060672813",
-      "status": "distributing",
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/49242360083",
+      "status": "building",
       "upstream": {
-        "ahead": 86,
+        "ahead": 181,
         "branch": "main",
-        "head": "37227a754dd38f3a505aa08311e0f8b4aeb8bf14",
+        "head": "6e4a1b2635c35af2c0cf4ec674bd6ba97d0f46f7",
         "release": "v0.13.0",
         "repo": "DeusData/codebase-memory-mcp"
       }
     },
     "codex-chatgpt-web": {
-      "attemptedAt": "2026-12-13T18:24:43+00:00",
-      "checkedAt": "2026-12-13T18:24:43+00:00",
+      "attemptedAt": "2026-12-14T08:15:26+00:00",
+      "checkedAt": "2026-12-14T08:15:26+00:00",
       "fingerprint": "58eb62d82078896c7370",
       "lastBuildAt": "2026-12-08T00:00:30+00:00",
       "message": "",
@@ -1048,8 +1068,8 @@
       }
     },
     "codex-switch": {
-      "attemptedAt": "2026-12-13T18:24:43+00:00",
-      "checkedAt": "2026-12-13T18:24:43+00:00",
+      "attemptedAt": "2026-12-14T08:15:26+00:00",
+      "checkedAt": "2026-12-14T08:15:26+00:00",
       "fingerprint": "9a90cdacf16502771d36",
       "lastBuildAt": "2026-11-30T08:01:53+00:00",
       "message": "",
@@ -1069,18 +1089,18 @@
       }
     },
     "faf-client-bin": {
-      "attemptedAt": "2026-12-13T18:24:43+00:00",
-      "checkedAt": "2026-12-13T18:24:43+00:00",
+      "attemptedAt": "2026-12-14T08:15:26+00:00",
+      "checkedAt": "2026-12-14T08:15:26+00:00",
       "fingerprint": "2a344f464388e7550d70",
-      "lastBuildAt": "2026-12-13T18:24:43+00:00",
-      "message": "Build failed",
+      "lastBuildAt": "2026-12-14T08:15:26+00:00",
+      "message": "",
       "published": {
         "publishedAt": "2026-11-30T03:57:27+00:00",
         "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/faf-client-bin-2026.11.2-33e65dd17110b5748dc5-90dec7a4fd58",
         "version": "2026.11.2"
       },
-      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/49146612270",
-      "status": "error",
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/49242360083",
+      "status": "building",
       "upstream": {
         "ahead": 20,
         "branch": "develop",
@@ -1090,8 +1110,8 @@
       }
     },
     "onlinefix-linux-launcher": {
-      "attemptedAt": "2026-12-13T18:24:43+00:00",
-      "checkedAt": "2026-12-13T18:24:43+00:00",
+      "attemptedAt": "2026-12-14T08:15:26+00:00",
+      "checkedAt": "2026-12-14T08:15:26+00:00",
       "fingerprint": "cbee0410128936521bc4",
       "lastBuildAt": "2026-11-30T03:54:06+00:00",
       "message": "",
@@ -1111,50 +1131,50 @@
       }
     },
     "proton-cachyos": {
-      "attemptedAt": "2026-12-13T18:24:43+00:00",
-      "checkedAt": "2026-12-13T18:24:43+00:00",
-      "fingerprint": "d7c4e26e94869da2e48c",
-      "lastBuildAt": "2026-11-30T08:01:53+00:00",
+      "attemptedAt": "2026-12-14T08:15:26+00:00",
+      "checkedAt": "2026-12-14T08:15:26+00:00",
+      "fingerprint": "4638db511795a3335c7f",
+      "lastBuildAt": "2026-12-14T08:15:26+00:00",
       "message": "",
       "published": {
         "publishedAt": "2026-11-30T08:12:50+00:00",
         "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-cachyos-11.0-20261015-slr-d7c4e26e94869da2e48c-35e16eab6367",
         "version": "cachyos-11.0-20261015-slr"
       },
-      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/46378262307",
-      "status": "distributing",
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/49242360083",
+      "status": "building",
       "upstream": {
         "ahead": null,
         "branch": "cachyos_main",
         "head": "e22b03719468595c7e7e3062ac494c497570ac3b",
-        "release": "cachyos-11.0-20261015-slr",
+        "release": "cachyos-11.0-20261203-slr",
         "repo": "CachyOS/proton-cachyos"
       }
     },
     "proton-cachyos-nightly": {
-      "attemptedAt": "2026-12-13T18:24:43+00:00",
-      "checkedAt": "2026-12-13T18:24:43+00:00",
-      "fingerprint": "9b344ef15ef565189bc6",
-      "lastBuildAt": "2026-12-13T18:24:43+00:00",
+      "attemptedAt": "2026-12-14T08:15:26+00:00",
+      "checkedAt": "2026-12-14T08:15:26+00:00",
+      "fingerprint": "743dd0d4ada7e6304e57",
+      "lastBuildAt": "2026-12-14T08:15:26+00:00",
       "message": "",
       "published": {
         "publishedAt": "2026-12-13T18:49:03+00:00",
         "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261203-nightly-9b344ef15ef565189bc6-343a968cdb37",
         "version": "cachyos-11.0-20261203-nightly"
       },
-      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/49146612270",
-      "status": "distributing",
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/49242360083",
+      "status": "building",
       "upstream": {
         "ahead": null,
         "branch": "cachyos_11.0_release/dev",
-        "head": "250e3cbcf97a561da4198fb72f74b58d8d8cb442",
+        "head": "6c19652a832797b0753f0c39fd903dd99176418a",
         "release": "cachyos-11.0-20261203-nightly",
         "repo": "CachyOS/proton-cachyos"
       }
     },
     "serena": {
-      "attemptedAt": "2026-12-13T18:24:43+00:00",
-      "checkedAt": "2026-12-13T18:24:43+00:00",
+      "attemptedAt": "2026-12-14T08:15:26+00:00",
+      "checkedAt": "2026-12-14T08:15:26+00:00",
       "fingerprint": "e474995fd0d610ebe6d5",
       "lastBuildAt": "2026-12-11T21:22:45+00:00",
       "message": "",
@@ -1174,8 +1194,8 @@
       }
     },
     "sshub": {
-      "attemptedAt": "2026-12-13T18:24:43+00:00",
-      "checkedAt": "2026-12-13T18:24:43+00:00",
+      "attemptedAt": "2026-12-14T08:15:26+00:00",
+      "checkedAt": "2026-12-14T08:15:26+00:00",
       "fingerprint": "3d02424f799dee77299a",
       "lastBuildAt": "2026-12-13T18:24:43+00:00",
       "message": "",
@@ -1195,39 +1215,39 @@
       }
     },
     "strata": {
-      "attemptedAt": "2026-12-13T18:24:43+00:00",
-      "checkedAt": "2026-12-13T18:24:43+00:00",
-      "fingerprint": "32648e8d3104efa28b83",
-      "lastBuildAt": "2026-12-13T18:24:43+00:00",
-      "message": "Build failed",
+      "attemptedAt": "2026-12-14T08:15:26+00:00",
+      "checkedAt": "2026-12-14T08:15:26+00:00",
+      "fingerprint": "5fe503943c93a307cfb3",
+      "lastBuildAt": "2026-12-14T08:15:26+00:00",
+      "message": "",
       "published": {
         "publishedAt": "2026-12-08T22:28:13+00:00",
         "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-1.3.1-7f429d4249651624f918-6a8a07a7a9d3",
         "version": "1.3.1"
       },
-      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/49146612270",
-      "status": "error",
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/49242360083",
+      "status": "building",
       "upstream": {
-        "ahead": 28,
+        "ahead": 30,
         "branch": "main",
-        "head": "702e4c075b32cd8ac07e8b5e6dd2102ea66aaef4",
+        "head": "7f6c66571b07904088c10aa8fad5440f6fe2e58e",
         "release": "v1.3.1",
         "repo": "lgse/strata"
       }
     },
     "vicinae": {
-      "attemptedAt": "2026-12-13T18:24:43+00:00",
-      "checkedAt": "2026-12-13T18:24:43+00:00",
+      "attemptedAt": "2026-12-14T08:15:26+00:00",
+      "checkedAt": "2026-12-14T08:15:26+00:00",
       "fingerprint": "e49c30bc2362bffecd5c",
-      "lastBuildAt": "2026-12-13T18:24:43+00:00",
-      "message": "Command '['nix', 'build', 'path:/home/runner/work/_temp/nix-repo-verify-tlnh33ld#vicinae^*', '--no-link', '--json', '--no-update-lock-file', '--print-build-logs', '--option', 'experimental-features', 'nix-command flakes']' returned non-zero exit status 1.",
+      "lastBuildAt": "2026-12-14T08:15:26+00:00",
+      "message": "",
       "published": {
         "publishedAt": "2026-11-30T06:34:09+00:00",
         "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/vicinae-0.30.1-e0ca010a53ecfc3d926d-fc4dbf462acc",
         "version": "0.30.1"
       },
-      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/49146612270",
-      "status": "error",
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/49242360083",
+      "status": "building",
       "upstream": {
         "ahead": 35,
         "branch": "main",
