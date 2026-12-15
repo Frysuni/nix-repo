@@ -14,17 +14,17 @@
   },
   "codebase-memory-mcp": {
     "archive": {
-      "hash": "sha256-rB9jldBWar9q2eeigSbnrtBnsRsXmpBBpt8CezlOM/w=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/codebase-memory-mcp-unstable-6e4a1b2635c3-f30d8115efe4970ccc7f-ac1f6395d056/codebase-memory-mcp-linux-x64.tar.gz"
+      "hash": "sha256-ADigPDG+s1FgM3UaVaIpMwqtnwS6S20/4WTGysA3KIs=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/codebase-memory-mcp-unstable-f5c5fedb7073-17435a7c7fb54c16e9a7-0038a03c31be/codebase-memory-mcp-linux-x64.tar.gz"
     },
-    "fingerprint": "f30d8115efe4970ccc7f",
+    "fingerprint": "17435a7c7fb54c16e9a7",
     "kind": "head",
     "mainProgram": "codebase-memory-mcp",
-    "publishedAt": "2026-12-14T08:39:43+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-6e4a1b2635c3-f30d8115efe4970ccc7f-ac1f6395d056",
+    "publishedAt": "2026-12-15T06:02:13+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-f5c5fedb7073-17435a7c7fb54c16e9a7-0038a03c31be",
     "repo": "DeusData/codebase-memory-mcp",
-    "sha": "6e4a1b2635c35af2c0cf4ec674bd6ba97d0f46f7",
-    "version": "unstable-6e4a1b2635c3"
+    "sha": "f5c5fedb70731dcaaa0c35b298ad76e69f6b1f76",
+    "version": "unstable-f5c5fedb7073"
   },
   "codex-chatgpt-web": {
     "archive": {
@@ -97,31 +97,31 @@
   },
   "proton-cachyos-nightly": {
     "archive": {
-      "hash": "sha256-1EyCVFScD+E8fClqBShjJT2jigG9b6Zo36vGUpm91Fs=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/proton-cachyos-nightly-cachyos-11.0-20261203-nightly-743dd0d4ada7e6304e57-d44c8254549c/proton-cachyos-11.0-20261203-slr-1-g6c19652a-x86_64.tar.xz"
+      "hash": "sha256-kKF1sP5ndj2yJVDpqr848m1TG0KgKHGZs1doOafmGi8=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/proton-cachyos-nightly-cachyos-11.0-20261204-nightly-8e6851549b60e7d8aa75-90a175b0fe67/proton-cachyos-11.0-20261204-base-6-g495baa97-x86_64.tar.xz"
     },
-    "fingerprint": "743dd0d4ada7e6304e57",
+    "fingerprint": "8e6851549b60e7d8aa75",
     "kind": "release",
-    "publishedAt": "2026-12-14T08:39:43+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261203-nightly-743dd0d4ada7e6304e57-d44c8254549c",
+    "publishedAt": "2026-12-15T06:02:13+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261204-nightly-8e6851549b60e7d8aa75-90a175b0fe67",
     "repo": "CachyOS/proton-cachyos",
-    "sha": "6c19652a832797b0753f0c39fd903dd99176418a",
-    "version": "cachyos-11.0-20261203-nightly"
+    "sha": "495baa9742e88c9d5a067454bed2b66ba26c61b6",
+    "version": "cachyos-11.0-20261204-nightly"
   },
   "serena": {
     "archive": {
-      "hash": "sha256-cwm9e0Czc1gDkbOwJFajhU+mF6ximqqhhoQywcteVT0=",
+      "hash": "sha256-DKHd0s2cIM/AEnV1AoW5YDX9aThTIHlwZJ2lzNVZlq0=",
       "python": "python314",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-1d7a44126997-e474995fd0d610ebe6d5-7309bd7b40b3/serena-runtime.tar.gz"
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-15c49a362957-c7bbac4475e5a0bc1b58-0ca1ddd2cd9c/serena-runtime.tar.gz"
     },
-    "fingerprint": "e474995fd0d610ebe6d5",
+    "fingerprint": "c7bbac4475e5a0bc1b58",
     "kind": "head",
     "mainProgram": "serena",
-    "publishedAt": "2026-12-11T21:46:14+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/serena-unstable-1d7a44126997-e474995fd0d610ebe6d5-7309bd7b40b3",
+    "publishedAt": "2026-12-15T06:02:13+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/serena-unstable-15c49a362957-c7bbac4475e5a0bc1b58-0ca1ddd2cd9c",
     "repo": "oraios/serena",
-    "sha": "1d7a441269972ab66590696bb29aaa02b4066e9d",
-    "version": "unstable-1d7a44126997"
+    "sha": "15c49a362957deeb31adacabe482ec1e32b1667c",
+    "version": "unstable-15c49a362957"
   },
   "sshub": {
     "archive": {
