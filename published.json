@@ -14,17 +14,17 @@
   },
   "codebase-memory-mcp": {
     "archive": {
-      "hash": "sha256-Jqvq3NCBlL3Ybph/NDKEd1vEayKa28KhwaxKubL9aWc=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/codebase-memory-mcp-unstable-e5256ae3767b-8347f7918292a7dd3aae-26abeadcd081/codebase-memory-mcp-linux-x64.tar.gz"
+      "hash": "sha256-B2WjYMFTSkCvPfFKweqSQMiV4Bmwj1/f9G6ETzRwMEc=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/codebase-memory-mcp-unstable-60263f0e6e70-b8e22fd748342859ac40-0765a360c153/codebase-memory-mcp-linux-x64.tar.gz"
     },
-    "fingerprint": "8347f7918292a7dd3aae",
+    "fingerprint": "b8e22fd748342859ac40",
     "kind": "head",
     "mainProgram": "codebase-memory-mcp",
-    "publishedAt": "2026-12-16T01:38:43+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-e5256ae3767b-8347f7918292a7dd3aae-26abeadcd081",
+    "publishedAt": "2026-12-16T22:06:13+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-60263f0e6e70-b8e22fd748342859ac40-0765a360c153",
     "repo": "DeusData/codebase-memory-mcp",
-    "sha": "e5256ae3767be5af61dfa39b9ac93ff46501a81c",
-    "version": "unstable-e5256ae3767b"
+    "sha": "60263f0e6e70abfd5d2a8bd8d9bca36bc723f5bc",
+    "version": "unstable-60263f0e6e70"
   },
   "codex-chatgpt-web": {
     "archive": {
@@ -84,29 +84,29 @@
   },
   "proton-cachyos": {
     "archive": {
-      "hash": "sha256-1DVVtQvzMyRL08Y3KHMBqGcD+PhZHW6dw3Mjvpux40s=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/proton-cachyos-cachyos-11.0-20261203-slr-4638db511795a3335c7f-d43555b50bf3/proton-cachyos-11.0-20261203-slr-x86_64.tar.xz"
+      "hash": "sha256-FsfOWMUTeSEOgMbqkN9oi4a8rnv+OCSs99VYRGorXPk=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/proton-cachyos-cachyos-11.0-20261204-slr-b459cd5b97295412f342-16c7ce58c513/proton-cachyos-11.0-20261204-slr-x86_64.tar.xz"
     },
-    "fingerprint": "4638db511795a3335c7f",
+    "fingerprint": "b459cd5b97295412f342",
     "kind": "release",
-    "publishedAt": "2026-12-14T08:39:43+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-cachyos-11.0-20261203-slr-4638db511795a3335c7f-d43555b50bf3",
+    "publishedAt": "2026-12-16T22:06:13+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-cachyos-11.0-20261204-slr-b459cd5b97295412f342-16c7ce58c513",
     "repo": "CachyOS/proton-cachyos",
-    "sha": "250e3cbcf97a561da4198fb72f74b58d8d8cb442",
-    "version": "cachyos-11.0-20261203-slr"
+    "sha": "e4b9e4a2085d61d6178b0e14016d758e222f70a4",
+    "version": "cachyos-11.0-20261204-slr"
   },
   "proton-cachyos-nightly": {
     "archive": {
-      "hash": "sha256-weWg89n7cWNkyW/bnDu8WwU9Dk4Opp/SIunP5oP7sVM=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/proton-cachyos-nightly-cachyos-11.0-20261204-nightly-57559ad3c9f614eed089-c1e5a0f3d9fb/proton-cachyos-11.0-20261204-base-12-g0de19f65-x86_64.tar.xz"
+      "hash": "sha256-GSGJKcXjbF7uE85iU01R2GcTD4xwxJ3cWDen/y66AR8=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/proton-cachyos-nightly-cachyos-11.0-20261205-nightly-2a3f4fc22b43e94e8328-19218929c5e3/proton-cachyos-11.0-20261205-base-1-gf629667a-x86_64.tar.xz"
     },
-    "fingerprint": "57559ad3c9f614eed089",
+    "fingerprint": "2a3f4fc22b43e94e8328",
     "kind": "release",
-    "publishedAt": "2026-12-16T01:38:43+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261204-nightly-57559ad3c9f614eed089-c1e5a0f3d9fb",
+    "publishedAt": "2026-12-16T22:06:13+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261205-nightly-2a3f4fc22b43e94e8328-19218929c5e3",
     "repo": "CachyOS/proton-cachyos",
-    "sha": "0de19f652f9472c605df20f17877a995e6c7f34f",
-    "version": "cachyos-11.0-20261204-nightly"
+    "sha": "f629667ac6dcd55fdf9f9bb13bebe28c5d08feec",
+    "version": "cachyos-11.0-20261205-nightly"
   },
   "serena": {
     "archive": {
