@@ -27,12 +27,12 @@
     "lastBuildAt": "2026-12-16T01:30:27+00:00",
     "message": "",
     "published": {
-      "publishedAt": "2026-12-15T06:02:13+00:00",
-      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-f5c5fedb7073-17435a7c7fb54c16e9a7-0038a03c31be",
-      "version": "unstable-f5c5fedb7073"
+      "publishedAt": "2026-12-16T01:38:43+00:00",
+      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-e5256ae3767b-8347f7918292a7dd3aae-26abeadcd081",
+      "version": "unstable-e5256ae3767b"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/49693306756",
-    "status": "verifying",
+    "status": "distributing",
     "upstream": {
       "ahead": 253,
       "branch": "main",
@@ -153,12 +153,12 @@
     "lastBuildAt": "2026-12-16T01:30:27+00:00",
     "message": "",
     "published": {
-      "publishedAt": "2026-12-15T06:02:13+00:00",
-      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261204-nightly-8e6851549b60e7d8aa75-90a175b0fe67",
+      "publishedAt": "2026-12-16T01:38:43+00:00",
+      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261204-nightly-57559ad3c9f614eed089-c1e5a0f3d9fb",
       "version": "cachyos-11.0-20261204-nightly"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/49693306756",
-    "status": "verifying",
+    "status": "distributing",
     "upstream": {
       "ahead": null,
       "branch": "cachyos_11.0_release/dev",
@@ -216,12 +216,12 @@
     "lastBuildAt": "2026-12-16T01:30:27+00:00",
     "message": "",
     "published": {
-      "publishedAt": "2026-12-08T22:28:13+00:00",
-      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-1.3.1-7f429d4249651624f918-6a8a07a7a9d3",
-      "version": "1.3.1"
+      "publishedAt": "2026-12-16T01:38:43+00:00",
+      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-1.4.0-832a86cc1df950a654f6-390aca62c9b7",
+      "version": "1.4.0"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/49693306756",
-    "status": "verifying",
+    "status": "distributing",
     "upstream": {
       "ahead": 5,
       "branch": "main",
@@ -235,14 +235,14 @@
     "checkedAt": "2026-12-16T01:30:27+00:00",
     "fingerprint": "1be7a06f8c1716a7abb2",
     "lastBuildAt": "2026-12-16T01:30:27+00:00",
-    "message": "",
+    "message": "Command '['nix', 'build', 'path:/home/runner/work/_temp/nix-repo-verify-d7svgrn1#vicinae^*', '--no-link', '--json', '--no-update-lock-file', '--print-build-logs', '--option', 'experimental-features', 'nix-command flakes']' returned non-zero exit status 1.",
     "published": {
       "publishedAt": "2026-11-30T06:34:09+00:00",
       "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/vicinae-0.30.1-e0ca010a53ecfc3d926d-fc4dbf462acc",
       "version": "0.30.1"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/49693306756",
-    "status": "verifying",
+    "status": "error",
     "upstream": {
       "ahead": 0,
       "branch": "main",
