@@ -1110,7 +1110,7 @@
         "version": "2026.11.2"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/49954778031",
-      "status": "building",
+      "status": "verifying",
       "upstream": {
         "ahead": 0,
         "branch": "develop",
@@ -1173,7 +1173,7 @@
         "version": "cachyos-11.0-20261205-nightly"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/49954778031",
-      "status": "building",
+      "status": "verifying",
       "upstream": {
         "ahead": null,
         "branch": "cachyos_11.0_release/dev",
@@ -1229,14 +1229,14 @@
       "checkedAt": "2026-12-17T01:55:11+00:00",
       "fingerprint": "19ed907a7ba8b1218d33",
       "lastBuildAt": "2026-12-17T01:55:11+00:00",
-      "message": "",
+      "message": "Build failed",
       "published": {
         "publishedAt": "2026-12-16T01:38:43+00:00",
         "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-1.4.0-832a86cc1df950a654f6-390aca62c9b7",
         "version": "1.4.0"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/49954778031",
-      "status": "building",
+      "status": "error",
       "upstream": {
         "ahead": 7,
         "branch": "main",
@@ -1257,7 +1257,7 @@
         "version": "0.30.1"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/49954778031",
-      "status": "building",
+      "status": "verifying",
       "upstream": {
         "ahead": 0,
         "branch": "main",
