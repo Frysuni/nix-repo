@@ -56,17 +56,17 @@
   },
   "faf-client-bin": {
     "archive": {
-      "hash": "sha256-kN7HpP1Yyl2oPz61ZdfhIDEmploNyBbPIC9OQDsoR1I=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/faf-client-bin-2026.11.2-33e65dd17110b5748dc5-90dec7a4fd58/faf_unix_2026_11_2.tar.gz"
+      "hash": "sha256-1pNMOPEAJ2rQ1cxTnCgvP3tg+zvRZFH9kRqGCgZ4FBc=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/faf-client-bin-2026.12.0-b66501c1ce0b29db4f8d-d6934c38f100/faf_unix_2026_12_0.tar.gz"
     },
-    "fingerprint": "33e65dd17110b5748dc5",
+    "fingerprint": "b66501c1ce0b29db4f8d",
     "kind": "release",
     "mainProgram": "faf-client",
-    "publishedAt": "2026-11-30T03:57:27+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/faf-client-bin-2026.11.2-33e65dd17110b5748dc5-90dec7a4fd58",
+    "publishedAt": "2026-12-17T02:22:12+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/faf-client-bin-2026.12.0-b66501c1ce0b29db4f8d-d6934c38f100",
     "repo": "FAForever/downlords-faf-client",
-    "sha": "347cb15d94e6e5dfd76145a371c8b13eab81ffa9",
-    "version": "2026.11.2"
+    "sha": "d55d95554d920433701b4f55f0f8057f93b17871",
+    "version": "2026.12.0"
   },
   "onlinefix-linux-launcher": {
     "archive": {
@@ -97,15 +97,15 @@
   },
   "proton-cachyos-nightly": {
     "archive": {
-      "hash": "sha256-GSGJKcXjbF7uE85iU01R2GcTD4xwxJ3cWDen/y66AR8=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/proton-cachyos-nightly-cachyos-11.0-20261205-nightly-2a3f4fc22b43e94e8328-19218929c5e3/proton-cachyos-11.0-20261205-base-1-gf629667a-x86_64.tar.xz"
+      "hash": "sha256-F10WSDwpWVnHsMxTsHfjGo3l3XGZBLo91Shb+z1VL80=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/proton-cachyos-nightly-cachyos-11.0-20261205-nightly-1c0eab6c645b5f639eae-175d16483c29/proton-cachyos-11.0-20261205-base-6-g2161d028-x86_64.tar.xz"
     },
-    "fingerprint": "2a3f4fc22b43e94e8328",
+    "fingerprint": "1c0eab6c645b5f639eae",
     "kind": "release",
-    "publishedAt": "2026-12-16T22:06:13+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261205-nightly-2a3f4fc22b43e94e8328-19218929c5e3",
+    "publishedAt": "2026-12-17T02:22:12+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261205-nightly-1c0eab6c645b5f639eae-175d16483c29",
     "repo": "CachyOS/proton-cachyos",
-    "sha": "f629667ac6dcd55fdf9f9bb13bebe28c5d08feec",
+    "sha": "2161d02870765349900cbbc7ff5957bc11b5c1b3",
     "version": "cachyos-11.0-20261205-nightly"
   },
   "serena": {
