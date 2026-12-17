@@ -1105,12 +1105,12 @@
       "lastBuildAt": "2026-12-17T01:55:11+00:00",
       "message": "",
       "published": {
-        "publishedAt": "2026-11-30T03:57:27+00:00",
-        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/faf-client-bin-2026.11.2-33e65dd17110b5748dc5-90dec7a4fd58",
-        "version": "2026.11.2"
+        "publishedAt": "2026-12-17T02:22:12+00:00",
+        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/faf-client-bin-2026.12.0-b66501c1ce0b29db4f8d-d6934c38f100",
+        "version": "2026.12.0"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/49954778031",
-      "status": "verifying",
+      "status": "distributing",
       "upstream": {
         "ahead": 0,
         "branch": "develop",
@@ -1168,12 +1168,12 @@
       "lastBuildAt": "2026-12-17T01:55:11+00:00",
       "message": "",
       "published": {
-        "publishedAt": "2026-12-16T22:06:13+00:00",
-        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261205-nightly-2a3f4fc22b43e94e8328-19218929c5e3",
+        "publishedAt": "2026-12-17T02:22:12+00:00",
+        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261205-nightly-1c0eab6c645b5f639eae-175d16483c29",
         "version": "cachyos-11.0-20261205-nightly"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/49954778031",
-      "status": "verifying",
+      "status": "distributing",
       "upstream": {
         "ahead": null,
         "branch": "cachyos_11.0_release/dev",
@@ -1250,14 +1250,14 @@
       "checkedAt": "2026-12-17T01:55:11+00:00",
       "fingerprint": "34c7614fb9ff774f3707",
       "lastBuildAt": "2026-12-17T01:55:11+00:00",
-      "message": "",
+      "message": "Command '['nix', 'build', 'path:/home/runner/work/_temp/nix-repo-verify-wc79_s28#vicinae^*', '--no-link', '--json', '--no-update-lock-file', '--print-build-logs', '--option', 'experimental-features', 'nix-command flakes']' returned non-zero exit status 1.",
       "published": {
         "publishedAt": "2026-11-30T06:34:09+00:00",
         "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/vicinae-0.30.1-e0ca010a53ecfc3d926d-fc4dbf462acc",
         "version": "0.30.1"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/49954778031",
-      "status": "verifying",
+      "status": "error",
       "upstream": {
         "ahead": 0,
         "branch": "main",
