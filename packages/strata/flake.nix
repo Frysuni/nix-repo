@@ -27,6 +27,7 @@
               STRATA_SANDBOX_PRLIMIT = null;
               STRATA_SANDBOX_GDK_PIXBUF_MODULE_FILE = null;
               dontWrapGApps = true;
+              postFixup = "";
               postInstall = ''
                 install -Dm644 -t "$out/assets" data/io.github.lgse.Strata.desktop \
                   data/io.github.lgse.Strata.FileManager1.service \

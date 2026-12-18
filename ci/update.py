@@ -134,6 +134,7 @@ def plan(site, selected, force):
     github = GitHub(state["http"])
     published = read(PUBLISHED, {})
     candidates = []
+    failed = False
     run_url = os.environ.get("GITHUB_SERVER_URL", "https://github.com") + "/" + os.environ.get(
         "GITHUB_REPOSITORY", "Frysuni/nix-repo"
     ) + "/actions/runs/" + os.environ.get("GITHUB_RUN_ID", "")
@@ -174,7 +175,7 @@ def plan(site, selected, force):
             row["checkedAt"] = NOW.isoformat()
             source = choose(spec, release, head, release_sha, ahead)
             directory = spec.get("directory", name)
-            recipe = run("git", "ls-tree", "-r", "HEAD", f"packages/{directory}")
+            recipe = run("git", "ls-tree", "-r", "HEAD", "flake.nix", "flake.lock", "lib", f"packages/{directory}")
             recipe = "\n".join(line for line in recipe.splitlines() if not line.endswith("/source.json"))
             builder = {
                 "python-archive": "ci/build-serena.py",
@@ -182,7 +183,7 @@ def plan(site, selected, force):
             }.get(spec.get("head"), "ci/build.py")
             # Pin the immutable upstream source and the recipe as separate inputs.
             identity = {
-                "source": source, "recipe": recipe,
+                "source": source, "recipe": recipe, "spec": spec,
                 **({"builder": run("git", "hash-object", builder)}
                    if spec.get("mirror", True) else {"mirror": False}),
                 **({"appimageBuilder": run("git", "hash-object", "ci/build-codex-appimage.sh")}
@@ -219,13 +220,14 @@ def plan(site, selected, force):
             })
         except (OSError, subprocess.CalledProcessError, ValueError, KeyError) as error:
             row.update(status="error", message=str(error), runUrl=run_url)
+            failed = True
             print(f"{name}: {error}", flush=True)
 
     # Prevent a growing lookup cache from accumulating one entry per historical tag.
     state["http"] = {k: v for k, v in state["http"].items() if k in github.responses or "/commits/" not in k}
     public_status(site, state)
     write(Path("plan.json"), candidates)
-    return candidates
+    return candidates, failed
 
 
 def self_test():
@@ -246,4 +248,6 @@ if __name__ == "__main__":
     args = parser.parse_args()
     self_test()
     if not args.self_test:
-        print(json.dumps(plan(args.site, args.package, args.force), separators=(",", ":")))
+        candidates, failed = plan(args.site, args.package, args.force)
+        print(json.dumps(candidates, separators=(",", ":")))
+        raise SystemExit(1 if failed else 0)

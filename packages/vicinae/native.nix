@@ -12,6 +12,7 @@
   libxkbcommon,
   nodejs,
   openssl,
+  openssl_4_1,
   pulseaudio,
   udev,
   vulkan-loader,
@@ -45,6 +46,7 @@ stdenvNoCC.mkDerivation {
     libxcb
     libxkbcommon
     openssl
+    openssl_4_1
     udev
     vulkan-loader
     wayland

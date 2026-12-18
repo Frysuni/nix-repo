@@ -77,6 +77,7 @@ let
         fontconfig
         poppler
         librsvg
+        oniguruma
         adwaita-icon-theme
 
         wayland
@@ -94,6 +95,21 @@ let
         gst_all_1.gstreamer
       ]
       ++ gstPlugins;
+
+    # Rune loads these libraries by name instead of linking them directly.
+    runtimeDependencies = with pkgs; [
+      wayland
+      libxkbcommon
+      vulkan-loader
+      fontconfig
+      libpulseaudio
+      alsa-lib
+      libx11
+      libxcursor
+      libxi
+      libxrandr
+      libxcb
+    ];
 
     installPhase = ''
       runHook preInstall

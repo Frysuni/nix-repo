@@ -32,6 +32,7 @@ jobs:
     outputs:
       matrix: ${{ steps.plan.outputs.matrix }}
       has-candidates: ${{ steps.plan.outputs.has-candidates }}
+      has-errors: ${{ steps.plan.outputs.has-errors }}
     steps:
       - uses: actions/checkout@v6
       - run: bash ci/site.sh checkout
@@ -45,9 +46,12 @@ jobs:
           args=(--site "$SITE")
           if [[ -n "$PACKAGE" ]]; then args+=(--package "$PACKAGE"); fi
           if [[ "$FORCE" == true ]]; then args+=(--force); fi
-          python3 ci/update.py "${args[@]}"
+          status=0
+          python3 ci/update.py "${args[@]}" || status=$?
+          test -s plan.json
           printf 'matrix=%s\n' "$(jq -c 'map(select(.mirror != false))' plan.json)" >> "$GITHUB_OUTPUT"
           printf 'has-candidates=%s\n' "$(jq -c 'length > 0' plan.json)" >> "$GITHUB_OUTPUT"
+          if [[ "$status" != 0 ]]; then echo 'has-errors=true' >> "$GITHUB_OUTPUT"; fi
           bash ci/site.sh push 'Update upstream and build status'
       - uses: actions/upload-artifact@v7
         if: steps.plan.outputs.has-candidates == 'true'
@@ -133,6 +137,7 @@ jobs:
       upload: ${{ steps.stage.outputs.upload }}
       deploy-site: ${{ steps.stage.outputs.deploy-site }}
       pages-artifact: ${{ steps.pages-artifact.outputs.artifact_id }}
+      has-errors: ${{ steps.stage.outputs.has-errors }}
     steps:
       - uses: actions/checkout@v6
       - run: bash ci/site.sh checkout
@@ -157,6 +162,7 @@ jobs:
           upload="$(jq -c 'length > 0' staged.json)"
           printf 'upload=%s\n' "$upload" >> "$GITHUB_OUTPUT"
           printf 'deploy-site=%s\n' "$deploy_site" >> "$GITHUB_OUTPUT"
+          if [[ "$(jq length plan.json)" != "$(jq length staged.json)" ]]; then echo 'has-errors=true' >> "$GITHUB_OUTPUT"; fi
           test "$upload" == true
       - uses: actions/upload-artifact@v7
         if: steps.stage.outputs.upload == 'true'
@@ -275,9 +281,18 @@ jobs:
           bash ci/site.sh push 'Report public package verification'
           exit "$status"
 
+  report-errors:
+    needs: [discover, stage]
+    if: ${{ !cancelled() && (needs.discover.outputs.has-errors == 'true' || needs.stage.outputs.has-errors == 'true') }}
+    runs-on: ubuntu-24.04
+    steps:
+      - run: |
+          echo '::error::One or more packages failed discovery or staging. See the package status.'
+          exit 1
+
   cleanup:
-    needs: [build, promote]
-    if: ${{ !cancelled() && needs.promote.result == 'success' && (needs.build.result == 'success' || needs.build.result == 'skipped') }}
+    needs: [build, promote, report-errors]
+    if: ${{ !cancelled() && needs.promote.result == 'success' && needs.report-errors.result == 'skipped' && (needs.build.result == 'success' || needs.build.result == 'skipped') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     permissions:

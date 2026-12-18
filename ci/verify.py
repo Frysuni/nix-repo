@@ -53,10 +53,11 @@ def verify_package(tree, entry):
         with tempfile.TemporaryFile(mode="w+") as log:
             try:
                 smoke({"name": name, **spec}, outputs, stderr=log)
-            except (OSError, AssertionError, subprocess.SubprocessError):
+            finally:
                 log.seek(0)
-                print(log.read(), end="", file=sys.stderr)
-                raise
+                output = log.read()
+                print(output, end="", file=sys.stderr)
+            check_warnings(output)
     print(f"Installed and checked {name}: {outputs}", flush=True)
 
 

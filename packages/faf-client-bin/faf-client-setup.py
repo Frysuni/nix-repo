@@ -3,6 +3,7 @@
 # ^ this isn't a package dependency because the script only basically runs once per system
 
 from os.path import expanduser, isfile, isdir, islink, join
+from pathlib import Path
 from typing import Optional
 from xdg import xdg_data_home, xdg_cache_home, xdg_config_home
 
@@ -30,7 +31,8 @@ for path in steam_paths:
         break
 
 if steam_path is not None:
-    LIBS = vdf.load(open(join(steam_path, "steamapps", "libraryfolders.vdf"), 'rt', encoding='utf-8')).get('libraryfolders', [])
+    with open(join(steam_path, "steamapps", "libraryfolders.vdf"), 'rt', encoding='utf-8') as file:
+        LIBS = vdf.load(file).get('libraryfolders', {})
 else:
     LIBS = {}
 
@@ -64,7 +66,8 @@ def find_path(id, name, default_path, multi=False):
     low_prio = []
     for lib in libs:
         try:
-            manifest = vdf.load(open(join(lib, 'steamapps', f'appmanifest_{id}.acf'), 'rt', encoding='utf-8'))
+            with open(join(lib, 'steamapps', f'appmanifest_{id}.acf'), 'rt', encoding='utf-8') as file:
+                manifest = vdf.load(file)
             if 'AppState' not in manifest.keys() or 'installdir' not in manifest['AppState'].keys():
                 raise FileNotFoundError()
             game_path = join(lib, 'steamapps', 'common', manifest['AppState']['installdir'])
@@ -116,7 +119,7 @@ def find_proton(lib_path, id):
         protons = set()
         proton_dirs = list(map(lambda x: '/files/' + x, ['share/fonts', 'lib', 'lib64', 'share/default_pfx']))
         proton_dirs = proton_dirs + list(map(lambda x: x + '/', proton_dirs))
-        for line in open(join(prefix, 'config_info')):
+        for line in Path(prefix, 'config_info').read_text().splitlines():
             line = line.strip()
             for proton_dir in proton_dirs:
                 if line.endswith(proton_dir):
@@ -135,7 +138,7 @@ def find_proton(lib_path, id):
 if lib_path != None:
     proton_path, prefix_path = find_proton(lib_path, '9420')
 else:
-    prefix_type = None
+    prefix_path = None
     proton_path = None
 
 if steam_path is not None:
@@ -437,6 +440,7 @@ if ask_yn('Enable IPv6 support?', True):
     config['forgedAlliance']['allowIpv6'] = True
 
 changed_dirs = False
+migrations = []
 if ask_yn('Change FAF config to use XDG_DATA_HOME (~/.local/share)?', True):
     changed_dirs = True
     data = xdg_data_home()
@@ -447,23 +451,19 @@ if ask_yn('Change FAF config to use XDG_DATA_HOME (~/.local/share)?', True):
     sup_cache = join(cache, 'Gas Powered Games', 'Supreme Commander Forged Alliance')
 
     if save_is_default and not islink(save_path):
-        os.makedirs(sup_config, exist_ok=True)
-        old_save_path = save_path
-        save_path = join(sup_config, 'Game.prefs')
-        config['forgedAlliance']['preferencesFile'] = save_path
-        if isfile(old_save_path):
-            if isfile(save_path):
-                os.remove(old_save_path)
-            else:
-                shutil.move(old_save_path, save_path)
-        os.symlink(save_path, old_save_path)
+        new_save_path = join(sup_config, 'Game.prefs')
+        if os.path.lexists(save_path) and os.path.lexists(new_save_path):
+            print(f'Both preference paths exist. Keeping {save_path}.')
+        else:
+            migrations.append((save_path, new_save_path))
+            config['forgedAlliance']['preferencesFile'] = new_save_path
 
     old_sup_cache = join(save_base, 'cache') if save_is_default else None
     if save_is_default and old_sup_cache and not islink(old_sup_cache):
-        os.makedirs(join(cache, 'Gas Powered Games'), exist_ok=True)
-        if isdir(old_sup_cache):
-            shutil.move(old_sup_cache, sup_cache)
-        os.symlink(sup_cache, old_sup_cache)
+        if os.path.lexists(old_sup_cache) and os.path.lexists(sup_cache):
+            print(f'Both cache paths exist. Keeping {old_sup_cache}.')
+        else:
+            migrations.append((old_sup_cache, sup_cache))
 
     config['forgedAlliance']['vaultBaseDirectory'] = sup_home
     config['forgedAlliance']['modsDirectory'] = join(sup_home, 'mods')
@@ -516,6 +516,13 @@ if ask_yn('Commit (Other settings will be preserved if already set)?', True):
         shutil.copy2(config_path, expanduser('~/.faforever/client.prefs.bak'))
         print('Wrote a backup of the old `~/.faforever/client.prefs` to `~/.faforever/client.prefs.bak`')
         config2 = config
-        config = json.loads(open(config_path, 'rt', encoding='utf-8').read())
+        config = json.loads(Path(config_path).read_text(encoding='utf-8'))
         deep_update(config, config2)
-    open(config_path, 'wt', encoding='utf-8').write(json.dumps(config, indent=2))
+    for old_path, new_path in migrations:
+        os.makedirs(os.path.dirname(new_path), exist_ok=True)
+        if os.path.lexists(old_path):
+            if os.path.lexists(new_path):
+                exit(f'Cannot move {old_path}: {new_path} already exists.')
+            shutil.move(old_path, new_path)
+        os.symlink(new_path, old_path)
+    Path(config_path).write_text(json.dumps(config, indent=2), encoding='utf-8')
