@@ -27,12 +27,12 @@
     "lastBuildAt": "2026-12-19T18:47:03+00:00",
     "message": "",
     "published": {
-      "publishedAt": "2026-12-19T08:37:32+00:00",
-      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-4980b78917b5-e774068200d8354b3079-34a9b37a907f",
-      "version": "unstable-4980b78917b5"
+      "publishedAt": "2026-12-19T19:11:47+00:00",
+      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-684e839f9f52-a3ec1578695094658b4f-238bb7d34136",
+      "version": "unstable-684e839f9f52"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/50525627708",
-    "status": "verifying",
+    "status": "distributing",
     "upstream": {
       "ahead": 423,
       "branch": "main",
@@ -216,12 +216,12 @@
     "lastBuildAt": "2026-12-19T18:47:03+00:00",
     "message": "",
     "published": {
-      "publishedAt": "2026-12-19T03:10:21+00:00",
-      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-unstable-89ff1e6d1243-256a5063607f969e9e63-95f5887a06df",
-      "version": "unstable-89ff1e6d1243"
+      "publishedAt": "2026-12-19T19:11:47+00:00",
+      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-unstable-023ae1a1f05a-2a5ada590b5595be66e1-e23fba2bc561",
+      "version": "unstable-023ae1a1f05a"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/50525627708",
-    "status": "verifying",
+    "status": "distributing",
     "upstream": {
       "ahead": 19,
       "branch": "main",
