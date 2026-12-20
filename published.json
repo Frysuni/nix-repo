@@ -14,17 +14,17 @@
   },
   "codebase-memory-mcp": {
     "archive": {
-      "hash": "sha256-I4u300E24/Aw/uIJTUa6ZkyGxvy/FIFeT8qFjSDH5Fw=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/codebase-memory-mcp-unstable-684e839f9f52-a3ec1578695094658b4f-238bb7d34136/codebase-memory-mcp-linux-x64.tar.gz"
+      "hash": "sha256-ocGccrCmx3e42a5dZ2urP/yGDIOR0M7UENWZif2OMmw=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/codebase-memory-mcp-unstable-4adccdca5e0a-08db16ca57370c854151-a1c19c72b0a6/codebase-memory-mcp-linux-x64.tar.gz"
     },
-    "fingerprint": "a3ec1578695094658b4f",
+    "fingerprint": "08db16ca57370c854151",
     "kind": "head",
     "mainProgram": "codebase-memory-mcp",
-    "publishedAt": "2026-12-19T19:11:47+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-684e839f9f52-a3ec1578695094658b4f-238bb7d34136",
+    "publishedAt": "2026-12-20T06:39:46+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-4adccdca5e0a-08db16ca57370c854151-a1c19c72b0a6",
     "repo": "DeusData/codebase-memory-mcp",
-    "sha": "684e839f9f5296b91f518962c49b7e74470b15ac",
-    "version": "unstable-684e839f9f52"
+    "sha": "4adccdca5e0a9d03a48aeadff3a3fbf48b5232ff",
+    "version": "unstable-4adccdca5e0a"
   },
   "codex-chatgpt-web": {
     "archive": {
@@ -139,17 +139,17 @@
   },
   "strata": {
     "archive": {
-      "hash": "sha256-kzwI21TprwbD18/kwxiTnmEa5WZAdrGCFJjrNwwDOss=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/strata-unstable-a884ff3983e2-bc0d72ec7e7eda3cbdba-933c08db54e9/strata-linux-x64.tar.gz"
+      "hash": "sha256-hIT5R30vr4MoLjtDT9g7DaQcJsPuwoLDrY5ybpdwcRc=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/strata-unstable-06ea875cddb9-34e61ca35a6a66308d4b-8484f9477d2f/strata-linux-x64.tar.gz"
     },
-    "fingerprint": "bc0d72ec7e7eda3cbdba",
+    "fingerprint": "34e61ca35a6a66308d4b",
     "kind": "head",
     "mainProgram": "strata",
-    "publishedAt": "2026-12-20T01:21:48+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-unstable-a884ff3983e2-bc0d72ec7e7eda3cbdba-933c08db54e9",
+    "publishedAt": "2026-12-20T06:39:46+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-unstable-06ea875cddb9-34e61ca35a6a66308d4b-8484f9477d2f",
     "repo": "lgse/strata",
-    "sha": "a884ff3983e220e5beeecee3a3035fc4956a4a27",
-    "version": "unstable-a884ff3983e2"
+    "sha": "06ea875cddb95a945b68b69c38d8b090f6d87820",
+    "version": "unstable-06ea875cddb9"
   },
   "vicinae": {
     "archive": {
