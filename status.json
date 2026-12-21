@@ -27,12 +27,12 @@
     "lastBuildAt": "2026-12-21T21:50:10+00:00",
     "message": "",
     "published": {
-      "publishedAt": "2026-12-21T05:31:23+00:00",
-      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-a8e55218974a-936b13bf2dccb14e72ea-364745ef7c49",
-      "version": "unstable-a8e55218974a"
+      "publishedAt": "2026-12-21T21:57:04+00:00",
+      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-1ffbca48e0fb-f0ad9b5ebe0dbd7f2188-61aab31b6795",
+      "version": "unstable-1ffbca48e0fb"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/50907442638",
-    "status": "verifying",
+    "status": "distributing",
     "upstream": {
       "ahead": 482,
       "branch": "main",
@@ -174,12 +174,12 @@
     "lastBuildAt": "2026-12-21T21:50:10+00:00",
     "message": "",
     "published": {
-      "publishedAt": "2026-12-18T04:50:41+00:00",
-      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/serena-unstable-15c49a362957-56429e94bab892723ab4-3e61dfb8a19d",
-      "version": "unstable-15c49a362957"
+      "publishedAt": "2026-12-21T21:57:04+00:00",
+      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/serena-unstable-caf53f910d60-aa1f045ed1740ae22719-ddfbc6e95552",
+      "version": "unstable-caf53f910d60"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/50907442638",
-    "status": "verifying",
+    "status": "distributing",
     "upstream": {
       "ahead": 104,
       "branch": "main",
