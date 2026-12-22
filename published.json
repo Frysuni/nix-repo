@@ -14,17 +14,17 @@
   },
   "codebase-memory-mcp": {
     "archive": {
-      "hash": "sha256-FUbMOtHcOk+I3ooGtmYlTb3GZOcMr0ZTEkkAwYL/C1w=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/codebase-memory-mcp-unstable-de27e847c596-837e5be26d20bad6f2f2-1546cc3ad1dc/codebase-memory-mcp-linux-x64.tar.gz"
+      "hash": "sha256-sIBQl3b72MdprtlJiC/ijpIWRuSqFLrzoKA7eTwdag4=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/codebase-memory-mcp-unstable-1aa5e2c06483-97ad01c5ed200da79e6a-b080509776fb/codebase-memory-mcp-linux-x64.tar.gz"
     },
-    "fingerprint": "837e5be26d20bad6f2f2",
+    "fingerprint": "97ad01c5ed200da79e6a",
     "kind": "head",
     "mainProgram": "codebase-memory-mcp",
-    "publishedAt": "2026-12-22T18:31:12+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-de27e847c596-837e5be26d20bad6f2f2-1546cc3ad1dc",
+    "publishedAt": "2026-12-22T23:25:10+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-1aa5e2c06483-97ad01c5ed200da79e6a-b080509776fb",
     "repo": "DeusData/codebase-memory-mcp",
-    "sha": "de27e847c5969b4c519497197d57f9b57fba3cb5",
-    "version": "unstable-de27e847c596"
+    "sha": "1aa5e2c0648351c4dd0f1ac153008b5be51870e2",
+    "version": "unstable-1aa5e2c06483"
   },
   "codex-chatgpt-web": {
     "archive": {
@@ -97,15 +97,15 @@
   },
   "proton-cachyos-nightly": {
     "archive": {
-      "hash": "sha256-5P9+jdE3p3qqUllpyWH46JIY4gg96N0uu2nLcV/IqoY=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/proton-cachyos-nightly-cachyos-11.0-20261205-nightly-72d9d7e147ce19b64898-e4ff7e8dd137/proton-cachyos-11.0-20261205-base-11-g71774ced-x86_64.tar.xz"
+      "hash": "sha256-zKyg1OkG2LHAQnCrQFjBuzC3njMhW4uzccJlOP4DI5I=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/proton-cachyos-nightly-cachyos-11.0-20261205-nightly-5ab64d33c9cfd87346cb-ccaca0d4e906/proton-cachyos-11.0-20261205-base-12-g72665dd1-x86_64.tar.xz"
     },
-    "fingerprint": "72d9d7e147ce19b64898",
+    "fingerprint": "5ab64d33c9cfd87346cb",
     "kind": "release",
-    "publishedAt": "2026-12-18T04:50:41+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261205-nightly-72d9d7e147ce19b64898-e4ff7e8dd137",
+    "publishedAt": "2026-12-22T23:25:10+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261205-nightly-5ab64d33c9cfd87346cb-ccaca0d4e906",
     "repo": "CachyOS/proton-cachyos",
-    "sha": "71774ced5c5e6e4584110524001124ecb3c9aee4",
+    "sha": "72665dd17661118080752c00601a46bdda1323e7",
     "version": "cachyos-11.0-20261205-nightly"
   },
   "serena": {
@@ -139,17 +139,17 @@
   },
   "strata": {
     "archive": {
-      "hash": "sha256-JKCel+3P8mVCwh8PlosDf0IzuV1sduPvMB4wKxkDtu8=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/strata-unstable-87840fc356ae-341f3fed0ede0c570fd3-24a09e97edcf/strata-linux-x64.tar.gz"
+      "hash": "sha256-qKGo+q3KuYIff6OJvL/J8v0ncFUDQAatXyEbX2W/mo8=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/strata-unstable-daa216c2d4a7-4bd09ca341dce08d089f-a8a1a8faadca/strata-linux-x64.tar.gz"
     },
-    "fingerprint": "341f3fed0ede0c570fd3",
+    "fingerprint": "4bd09ca341dce08d089f",
     "kind": "head",
     "mainProgram": "strata",
-    "publishedAt": "2026-12-22T18:31:12+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-unstable-87840fc356ae-341f3fed0ede0c570fd3-24a09e97edcf",
+    "publishedAt": "2026-12-22T23:25:10+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-unstable-daa216c2d4a7-4bd09ca341dce08d089f-a8a1a8faadca",
     "repo": "lgse/strata",
-    "sha": "87840fc356ae6adb1969b64ace07e0d7a5bce437",
-    "version": "unstable-87840fc356ae"
+    "sha": "daa216c2d4a72af2a35412ef8faa5ebe782cc3b2",
+    "version": "unstable-daa216c2d4a7"
   },
   "vicinae": {
     "archive": {
