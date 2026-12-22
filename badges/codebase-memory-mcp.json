@@ -1,6 +1,6 @@
 {
-  "color": "critical",
-  "label": "error",
+  "color": "blue",
+  "label": "building",
   "message": "unstable-7eee9075230e \u00b7 12-22 03:23 UTC",
   "schemaVersion": 1
 }
