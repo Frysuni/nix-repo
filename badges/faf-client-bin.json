@@ -1,6 +1,6 @@
 {
-  "color": "blue",
-  "label": "building",
+  "color": "critical",
+  "label": "error",
   "message": "2026.12.0 \u00b7 12-18 04:50 UTC",
   "schemaVersion": 1
 }
