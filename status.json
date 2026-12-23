@@ -1,7 +1,7 @@
 {
   "apple-emoji": {
-    "attemptedAt": "2026-12-23T10:50:38+00:00",
-    "checkedAt": "2026-12-23T10:50:38+00:00",
+    "attemptedAt": "2026-12-23T17:52:04+00:00",
+    "checkedAt": "2026-12-23T17:52:04+00:00",
     "fingerprint": "a26d207f3791c2917fca",
     "lastBuildAt": "2026-12-18T04:22:39+00:00",
     "message": "",
@@ -21,18 +21,18 @@
     }
   },
   "codebase-memory-mcp": {
-    "attemptedAt": "2026-12-23T10:50:38+00:00",
+    "attemptedAt": "2026-12-23T17:52:04+00:00",
     "checkedAt": "2026-12-23T10:50:38+00:00",
     "fingerprint": "71600e639f99914cbfb5",
     "lastBuildAt": "2026-12-23T10:50:38+00:00",
-    "message": "",
+    "message": "HTTP Error 422: Unprocessable Entity",
     "published": {
       "publishedAt": "2026-12-23T11:18:01+00:00",
       "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-48e8877b3a68-71600e639f99914cbfb5-df9bcd5a11ad",
       "version": "unstable-48e8877b3a68"
     },
-    "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/51313765868",
-    "status": "distributing",
+    "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/51399425287",
+    "status": "error",
     "upstream": {
       "ahead": 758,
       "branch": "main",
@@ -42,8 +42,8 @@
     }
   },
   "codex-chatgpt-web": {
-    "attemptedAt": "2026-12-23T10:50:38+00:00",
-    "checkedAt": "2026-12-23T10:50:38+00:00",
+    "attemptedAt": "2026-12-23T17:52:04+00:00",
+    "checkedAt": "2026-12-23T17:52:04+00:00",
     "fingerprint": "dd62229b1e5a39b0ac28",
     "lastBuildAt": "2026-12-18T04:22:39+00:00",
     "message": "",
@@ -63,8 +63,8 @@
     }
   },
   "codex-switch": {
-    "attemptedAt": "2026-12-23T10:50:38+00:00",
-    "checkedAt": "2026-12-23T10:50:38+00:00",
+    "attemptedAt": "2026-12-23T17:52:04+00:00",
+    "checkedAt": "2026-12-23T17:52:04+00:00",
     "fingerprint": "756094b94b6e457bca05",
     "lastBuildAt": "2026-12-18T04:22:39+00:00",
     "message": "",
@@ -84,18 +84,18 @@
     }
   },
   "faf-client-bin": {
-    "attemptedAt": "2026-12-23T10:50:38+00:00",
-    "checkedAt": "2026-12-23T10:50:38+00:00",
+    "attemptedAt": "2026-12-23T17:52:04+00:00",
+    "checkedAt": "2026-12-23T17:52:04+00:00",
     "fingerprint": "043faf2d4d5b57a7dab6",
-    "lastBuildAt": "2026-12-23T10:50:38+00:00",
-    "message": "Build failed",
+    "lastBuildAt": "2026-12-23T17:52:04+00:00",
+    "message": "",
     "published": {
       "publishedAt": "2026-12-18T04:50:41+00:00",
       "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/faf-client-bin-2026.12.0-3b8e8487d51cdcbf7785-d6934c38f100",
       "version": "2026.12.0"
     },
-    "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/51313765868",
-    "status": "error",
+    "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/51399425287",
+    "status": "building",
     "upstream": {
       "ahead": 6,
       "branch": "develop",
@@ -105,8 +105,8 @@
     }
   },
   "onlinefix-linux-launcher": {
-    "attemptedAt": "2026-12-23T10:50:38+00:00",
-    "checkedAt": "2026-12-23T10:50:38+00:00",
+    "attemptedAt": "2026-12-23T17:52:04+00:00",
+    "checkedAt": "2026-12-23T17:52:04+00:00",
     "fingerprint": "34ce835c2eece24ddd73",
     "lastBuildAt": "2026-12-18T04:22:39+00:00",
     "message": "",
@@ -126,8 +126,8 @@
     }
   },
   "proton-cachyos": {
-    "attemptedAt": "2026-12-23T10:50:38+00:00",
-    "checkedAt": "2026-12-23T10:50:38+00:00",
+    "attemptedAt": "2026-12-23T17:52:04+00:00",
+    "checkedAt": "2026-12-23T17:52:04+00:00",
     "fingerprint": "6f0292da31cf38ca012a",
     "lastBuildAt": "2026-12-18T04:22:39+00:00",
     "message": "",
@@ -147,8 +147,8 @@
     }
   },
   "proton-cachyos-nightly": {
-    "attemptedAt": "2026-12-23T10:50:38+00:00",
-    "checkedAt": "2026-12-23T10:50:38+00:00",
+    "attemptedAt": "2026-12-23T17:52:04+00:00",
+    "checkedAt": "2026-12-23T17:52:04+00:00",
     "fingerprint": "6c86455f05a8157a4cd9",
     "lastBuildAt": "2026-12-23T03:16:41+00:00",
     "message": "",
@@ -168,8 +168,8 @@
     }
   },
   "serena": {
-    "attemptedAt": "2026-12-23T10:50:38+00:00",
-    "checkedAt": "2026-12-23T10:50:38+00:00",
+    "attemptedAt": "2026-12-23T17:52:04+00:00",
+    "checkedAt": "2026-12-23T17:52:04+00:00",
     "fingerprint": "9f966205f7afd2b3a969",
     "lastBuildAt": "2026-12-23T10:50:38+00:00",
     "message": "",
@@ -189,8 +189,8 @@
     }
   },
   "sshub": {
-    "attemptedAt": "2026-12-23T10:50:38+00:00",
-    "checkedAt": "2026-12-23T10:50:38+00:00",
+    "attemptedAt": "2026-12-23T17:52:04+00:00",
+    "checkedAt": "2026-12-23T17:52:04+00:00",
     "fingerprint": "a003fd689289b409c36b",
     "lastBuildAt": "2026-12-18T04:22:39+00:00",
     "message": "",
@@ -210,29 +210,29 @@
     }
   },
   "strata": {
-    "attemptedAt": "2026-12-23T10:50:38+00:00",
-    "checkedAt": "2026-12-23T10:50:38+00:00",
-    "fingerprint": "7417a72dbe650433fcc3",
-    "lastBuildAt": "2026-12-23T10:50:38+00:00",
+    "attemptedAt": "2026-12-23T17:52:04+00:00",
+    "checkedAt": "2026-12-23T17:52:04+00:00",
+    "fingerprint": "2c0fc061cc9c91c9b4d3",
+    "lastBuildAt": "2026-12-23T17:52:04+00:00",
     "message": "",
     "published": {
       "publishedAt": "2026-12-23T11:18:01+00:00",
       "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-unstable-5e4f04cd19dc-7417a72dbe650433fcc3-14295d21c030",
       "version": "unstable-5e4f04cd19dc"
     },
-    "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/51313765868",
-    "status": "distributing",
+    "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/51399425287",
+    "status": "building",
     "upstream": {
-      "ahead": 28,
+      "ahead": 30,
       "branch": "main",
-      "head": "5e4f04cd19dca621aa0e58e4d2531cd0a78efcff",
+      "head": "9cafae9b7f69a629b66ff617d1e6f9abb01b93a4",
       "release": "v1.5.0",
       "repo": "lgse/strata"
     }
   },
   "vicinae": {
-    "attemptedAt": "2026-12-23T10:50:38+00:00",
-    "checkedAt": "2026-12-23T10:50:38+00:00",
+    "attemptedAt": "2026-12-23T17:52:04+00:00",
+    "checkedAt": "2026-12-23T17:52:04+00:00",
     "fingerprint": "203c51a453f150a07d0f",
     "lastBuildAt": "2026-12-18T04:22:39+00:00",
     "message": "",
@@ -244,9 +244,9 @@
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/50224171785",
     "status": "distributing",
     "upstream": {
-      "ahead": 3,
+      "ahead": 6,
       "branch": "main",
-      "head": "70b67a60412f3dbdcd7d11e8a324ca6486e2b515",
+      "head": "88721831ff89cf123025cbc7950fe435c2f4b0df",
       "release": "v0.31.2",
       "repo": "vicinaehq/vicinae"
     }
