@@ -27,12 +27,12 @@
     "lastBuildAt": "2026-12-23T10:50:38+00:00",
     "message": "",
     "published": {
-      "publishedAt": "2026-12-23T03:23:10+00:00",
-      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-eab0448c584c-1cd6bbe6c2fec4a9600b-e4b9af9a54fb",
-      "version": "unstable-eab0448c584c"
+      "publishedAt": "2026-12-23T11:18:01+00:00",
+      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-48e8877b3a68-71600e639f99914cbfb5-df9bcd5a11ad",
+      "version": "unstable-48e8877b3a68"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/51313765868",
-    "status": "verifying",
+    "status": "distributing",
     "upstream": {
       "ahead": 758,
       "branch": "main",
@@ -174,12 +174,12 @@
     "lastBuildAt": "2026-12-23T10:50:38+00:00",
     "message": "",
     "published": {
-      "publishedAt": "2026-12-23T03:23:10+00:00",
-      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/serena-unstable-3e3504ad4398-4a19a25b866b731b5384-fb512fbc901c",
-      "version": "unstable-3e3504ad4398"
+      "publishedAt": "2026-12-23T11:18:01+00:00",
+      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/serena-unstable-4ae5e870e058-9f966205f7afd2b3a969-99fd3ebc59b2",
+      "version": "unstable-4ae5e870e058"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/51313765868",
-    "status": "verifying",
+    "status": "distributing",
     "upstream": {
       "ahead": 128,
       "branch": "main",
@@ -216,12 +216,12 @@
     "lastBuildAt": "2026-12-23T10:50:38+00:00",
     "message": "",
     "published": {
-      "publishedAt": "2026-12-22T23:25:10+00:00",
-      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-unstable-daa216c2d4a7-4bd09ca341dce08d089f-a8a1a8faadca",
-      "version": "unstable-daa216c2d4a7"
+      "publishedAt": "2026-12-23T11:18:01+00:00",
+      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-unstable-5e4f04cd19dc-7417a72dbe650433fcc3-14295d21c030",
+      "version": "unstable-5e4f04cd19dc"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/51313765868",
-    "status": "verifying",
+    "status": "distributing",
     "upstream": {
       "ahead": 28,
       "branch": "main",
