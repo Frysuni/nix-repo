@@ -1042,12 +1042,12 @@
       "lastBuildAt": "2026-12-23T03:16:41+00:00",
       "message": "",
       "published": {
-        "publishedAt": "2026-12-22T23:25:10+00:00",
-        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-1aa5e2c06483-97ad01c5ed200da79e6a-b080509776fb",
-        "version": "unstable-1aa5e2c06483"
+        "publishedAt": "2026-12-23T03:23:10+00:00",
+        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-eab0448c584c-1cd6bbe6c2fec4a9600b-e4b9af9a54fb",
+        "version": "unstable-eab0448c584c"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/51236037113",
-      "status": "verifying",
+      "status": "distributing",
       "upstream": {
         "ahead": 676,
         "branch": "main",
@@ -1168,12 +1168,12 @@
       "lastBuildAt": "2026-12-23T03:16:41+00:00",
       "message": "",
       "published": {
-        "publishedAt": "2026-12-22T23:25:10+00:00",
-        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261205-nightly-5ab64d33c9cfd87346cb-ccaca0d4e906",
+        "publishedAt": "2026-12-23T03:23:10+00:00",
+        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261205-nightly-6c86455f05a8157a4cd9-7921d8a60c64",
         "version": "cachyos-11.0-20261205-nightly"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/51236037113",
-      "status": "verifying",
+      "status": "distributing",
       "upstream": {
         "ahead": null,
         "branch": "cachyos_11.0_release/dev",
@@ -1189,12 +1189,12 @@
       "lastBuildAt": "2026-12-23T03:16:41+00:00",
       "message": "",
       "published": {
-        "publishedAt": "2026-12-22T18:31:12+00:00",
-        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/serena-unstable-bb82fdf70f25-9c822ce95ea9baa75b12-573f79ef8036",
-        "version": "unstable-bb82fdf70f25"
+        "publishedAt": "2026-12-23T03:23:10+00:00",
+        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/serena-unstable-3e3504ad4398-4a19a25b866b731b5384-fb512fbc901c",
+        "version": "unstable-3e3504ad4398"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/51236037113",
-      "status": "verifying",
+      "status": "distributing",
       "upstream": {
         "ahead": 126,
         "branch": "main",
