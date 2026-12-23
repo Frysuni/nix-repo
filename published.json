@@ -14,17 +14,17 @@
   },
   "codebase-memory-mcp": {
     "archive": {
-      "hash": "sha256-5LmvmlT73bchvQ3rzT/Xd9iQZBnKjFT6fL5a6seopTk=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/codebase-memory-mcp-unstable-eab0448c584c-1cd6bbe6c2fec4a9600b-e4b9af9a54fb/codebase-memory-mcp-linux-x64.tar.gz"
+      "hash": "sha256-35vNWhGtsmC4MRVvSvHVkXoveI/kZKG2inorBG0JWfQ=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/codebase-memory-mcp-unstable-48e8877b3a68-71600e639f99914cbfb5-df9bcd5a11ad/codebase-memory-mcp-linux-x64.tar.gz"
     },
-    "fingerprint": "1cd6bbe6c2fec4a9600b",
+    "fingerprint": "71600e639f99914cbfb5",
     "kind": "head",
     "mainProgram": "codebase-memory-mcp",
-    "publishedAt": "2026-12-23T03:23:10+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-eab0448c584c-1cd6bbe6c2fec4a9600b-e4b9af9a54fb",
+    "publishedAt": "2026-12-23T11:18:01+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-48e8877b3a68-71600e639f99914cbfb5-df9bcd5a11ad",
     "repo": "DeusData/codebase-memory-mcp",
-    "sha": "eab0448c584c9683635d22e9635e496ba4ad6f27",
-    "version": "unstable-eab0448c584c"
+    "sha": "48e8877b3a681d162fc0bdc873e227b61653773a",
+    "version": "unstable-48e8877b3a68"
   },
   "codex-chatgpt-web": {
     "archive": {
@@ -110,18 +110,18 @@
   },
   "serena": {
     "archive": {
-      "hash": "sha256-+1EvvJAcHiUFeMHse3QjRS/rs29aum2txIt86uKQ/k8=",
+      "hash": "sha256-mf0+vFmyWQ6JjmJauyKowjG0i+JKhkE2bUcbVo9q9Fo=",
       "python": "python314",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-3e3504ad4398-4a19a25b866b731b5384-fb512fbc901c/serena-runtime.tar.gz"
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/serena-unstable-4ae5e870e058-9f966205f7afd2b3a969-99fd3ebc59b2/serena-runtime.tar.gz"
     },
-    "fingerprint": "4a19a25b866b731b5384",
+    "fingerprint": "9f966205f7afd2b3a969",
     "kind": "head",
     "mainProgram": "serena",
-    "publishedAt": "2026-12-23T03:23:10+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/serena-unstable-3e3504ad4398-4a19a25b866b731b5384-fb512fbc901c",
+    "publishedAt": "2026-12-23T11:18:01+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/serena-unstable-4ae5e870e058-9f966205f7afd2b3a969-99fd3ebc59b2",
     "repo": "oraios/serena",
-    "sha": "3e3504ad4398976d1a3ba84a73edce36cb31ab0f",
-    "version": "unstable-3e3504ad4398"
+    "sha": "4ae5e870e05804d7c05f296f199848061670bbcf",
+    "version": "unstable-4ae5e870e058"
   },
   "sshub": {
     "archive": {
@@ -139,17 +139,17 @@
   },
   "strata": {
     "archive": {
-      "hash": "sha256-qKGo+q3KuYIff6OJvL/J8v0ncFUDQAatXyEbX2W/mo8=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/strata-unstable-daa216c2d4a7-4bd09ca341dce08d089f-a8a1a8faadca/strata-linux-x64.tar.gz"
+      "hash": "sha256-FCldIcAw6/sXhHuZJTeB7HAuylrk0UA+E/BhFRbZH0I=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/strata-unstable-5e4f04cd19dc-7417a72dbe650433fcc3-14295d21c030/strata-linux-x64.tar.gz"
     },
-    "fingerprint": "4bd09ca341dce08d089f",
+    "fingerprint": "7417a72dbe650433fcc3",
     "kind": "head",
     "mainProgram": "strata",
-    "publishedAt": "2026-12-22T23:25:10+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-unstable-daa216c2d4a7-4bd09ca341dce08d089f-a8a1a8faadca",
+    "publishedAt": "2026-12-23T11:18:01+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-unstable-5e4f04cd19dc-7417a72dbe650433fcc3-14295d21c030",
     "repo": "lgse/strata",
-    "sha": "daa216c2d4a72af2a35412ef8faa5ebe782cc3b2",
-    "version": "unstable-daa216c2d4a7"
+    "sha": "5e4f04cd19dca621aa0e58e4d2531cd0a78efcff",
+    "version": "unstable-5e4f04cd19dc"
   },
   "vicinae": {
     "archive": {
