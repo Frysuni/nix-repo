@@ -27,12 +27,12 @@
     "lastBuildAt": "2026-12-24T17:14:31+00:00",
     "message": "",
     "published": {
-      "publishedAt": "2026-12-24T03:18:20+00:00",
-      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-246ccba412ee-ef96b7706acbe42de8c8-98b08eca8f87",
-      "version": "unstable-246ccba412ee"
+      "publishedAt": "2026-12-24T17:20:16+00:00",
+      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-427da5cedce6-9ccf2e05fc73b893af29-1c533c5d5695",
+      "version": "unstable-427da5cedce6"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/51632312606",
-    "status": "verifying",
+    "status": "distributing",
     "upstream": {
       "ahead": 867,
       "branch": "main",
