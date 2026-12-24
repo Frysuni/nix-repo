@@ -88,14 +88,14 @@
     "checkedAt": "2026-12-24T10:11:52+00:00",
     "fingerprint": "043faf2d4d5b57a7dab6",
     "lastBuildAt": "2026-12-24T10:11:52+00:00",
-    "message": "",
+    "message": "Build failed",
     "published": {
       "publishedAt": "2026-12-18T04:50:41+00:00",
       "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/faf-client-bin-2026.12.0-3b8e8487d51cdcbf7785-d6934c38f100",
       "version": "2026.12.0"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/51562942725",
-    "status": "building",
+    "status": "error",
     "upstream": {
       "ahead": 6,
       "branch": "develop",
