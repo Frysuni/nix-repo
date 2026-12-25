@@ -1168,12 +1168,12 @@
       "lastBuildAt": "2026-12-25T21:55:29+00:00",
       "message": "",
       "published": {
-        "publishedAt": "2026-12-25T16:55:16+00:00",
-        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261221-nightly-aabeea6642f8855952f2-a10f38f1a16d",
+        "publishedAt": "2026-12-25T22:33:07+00:00",
+        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261221-nightly-fed711ec0618d310c45f-ec06e09ddf61",
         "version": "cachyos-11.0-20261221-nightly"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/51853702197",
-      "status": "verifying",
+      "status": "distributing",
       "upstream": {
         "ahead": null,
         "branch": "cachyos_11.0_release/dev",
@@ -1231,12 +1231,12 @@
       "lastBuildAt": "2026-12-25T21:55:29+00:00",
       "message": "",
       "published": {
-        "publishedAt": "2026-12-25T03:01:19+00:00",
-        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-unstable-3ef968e5d0b3-1c305056ea87e5cf0d22-b7bb07e01a5c",
-        "version": "unstable-3ef968e5d0b3"
+        "publishedAt": "2026-12-25T22:33:07+00:00",
+        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-unstable-74f37cdd5b2a-4b6d6804ef0a48026a67-ed60660677ea",
+        "version": "unstable-74f37cdd5b2a"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/51853702197",
-      "status": "verifying",
+      "status": "distributing",
       "upstream": {
         "ahead": 13,
         "branch": "main",
