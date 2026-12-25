@@ -1,6 +1,6 @@
 {
-  "color": "success",
-  "label": "distributing",
+  "color": "blue",
+  "label": "building",
   "message": "unstable-3ef968e5d0b3 \u00b7 12-25 03:01 UTC",
   "schemaVersion": 1
 }
