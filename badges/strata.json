@@ -1,6 +1,6 @@
 {
-  "color": "blue",
-  "label": "building",
+  "color": "lightgrey",
+  "label": "verifying",
   "message": "1.5.1 \u00b7 12-23 22:57 UTC",
   "schemaVersion": 1
 }
