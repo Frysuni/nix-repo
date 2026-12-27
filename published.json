@@ -139,17 +139,17 @@
   },
   "strata": {
     "archive": {
-      "hash": "sha256-a8DOht12VVGy3YqpGWRsRvJDMy19NULEOIeuNDuNUNg=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/strata-unstable-c8d3a1803920-08e51330ec8db4d64ea3-6bc0ce86dd76/strata-linux-x64.tar.gz"
+      "hash": "sha256-1InfBkAlqfbqxXNZrrsx4n+PNYSfChEwDBlpdZ8Re0I=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/strata-unstable-6f72acbfe07e-1bbe3f867554a4fae53d-d489df064025/strata-linux-x64.tar.gz"
     },
-    "fingerprint": "08e51330ec8db4d64ea3",
+    "fingerprint": "1bbe3f867554a4fae53d",
     "kind": "head",
     "mainProgram": "strata",
-    "publishedAt": "2026-12-26T20:21:00+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-unstable-c8d3a1803920-08e51330ec8db4d64ea3-6bc0ce86dd76",
+    "publishedAt": "2026-12-27T09:53:53+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-unstable-6f72acbfe07e-1bbe3f867554a4fae53d-d489df064025",
     "repo": "lgse/strata",
-    "sha": "c8d3a1803920fe12fd46595b6f8f2d2d77598d04",
-    "version": "unstable-c8d3a1803920"
+    "sha": "6f72acbfe07e2f5983ecd5e615c39d8feec41adc",
+    "version": "unstable-6f72acbfe07e"
   },
   "vicinae": {
     "archive": {
