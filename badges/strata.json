@@ -1,6 +1,6 @@
 {
-  "color": "blue",
-  "label": "building",
+  "color": "lightgrey",
+  "label": "verifying",
   "message": "unstable-6f72acbfe07e \u00b7 12-27 09:53 UTC",
   "schemaVersion": 1
 }
