@@ -1189,12 +1189,12 @@
       "lastBuildAt": "2026-12-28T18:55:43+00:00",
       "message": "",
       "published": {
-        "publishedAt": "2026-12-27T21:37:01+00:00",
-        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/serena-unstable-fe31475aa5f6-1e829e601b8701d155f3-3f9afbdc2486",
-        "version": "unstable-fe31475aa5f6"
+        "publishedAt": "2026-12-28T19:27:34+00:00",
+        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/serena-unstable-8fbaa08f2eb6-147d22270ef4717b25b3-c3701b3e2e81",
+        "version": "unstable-8fbaa08f2eb6"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/52362997962",
-      "status": "verifying",
+      "status": "distributing",
       "upstream": {
         "ahead": 135,
         "branch": "main",
@@ -1231,12 +1231,12 @@
       "lastBuildAt": "2026-12-28T18:55:43+00:00",
       "message": "",
       "published": {
-        "publishedAt": "2026-12-28T08:33:07+00:00",
-        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-unstable-8a713d52e48e-ced055ca2e0f57b685dd-770b4e5229be",
-        "version": "unstable-8a713d52e48e"
+        "publishedAt": "2026-12-28T19:27:34+00:00",
+        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-unstable-f751f5232d9e-1c9d6aa111c1cc9b52ae-d1fd4057285d",
+        "version": "unstable-f751f5232d9e"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/52362997962",
-      "status": "verifying",
+      "status": "distributing",
       "upstream": {
         "ahead": 54,
         "branch": "main",
