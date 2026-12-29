@@ -56,17 +56,17 @@
   },
   "faf-client-bin": {
     "archive": {
-      "hash": "sha256-1pNMOPEAJ2rQ1cxTnCgvP3tg+zvRZFH9kRqGCgZ4FBc=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/faf-client-bin-2026.12.0-3b8e8487d51cdcbf7785-d6934c38f100/faf_unix_2026_12_0.tar.gz"
+      "hash": "sha256-2tarDI3GaM+bTaLNodT+vMgJBoGVB/1NLSTZhy1o8f8=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/faf-client-bin-2026.12.1-dd9fea28dc9162e5fc05-dad6ab0c8dc6/faf_unix_2026_12_1.tar.gz"
     },
-    "fingerprint": "3b8e8487d51cdcbf7785",
+    "fingerprint": "dd9fea28dc9162e5fc05",
     "kind": "release",
     "mainProgram": "faf-client",
-    "publishedAt": "2026-12-18T04:50:41+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/faf-client-bin-2026.12.0-3b8e8487d51cdcbf7785-d6934c38f100",
+    "publishedAt": "2026-12-29T02:50:03+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/faf-client-bin-2026.12.1-dd9fea28dc9162e5fc05-dad6ab0c8dc6",
     "repo": "FAForever/downlords-faf-client",
-    "sha": "d55d95554d920433701b4f55f0f8057f93b17871",
-    "version": "2026.12.0"
+    "sha": "a9f2e310df567660b3cb1e7a439f18b626a02b8c",
+    "version": "2026.12.1"
   },
   "onlinefix-linux-launcher": {
     "archive": {
@@ -139,30 +139,30 @@
   },
   "strata": {
     "archive": {
-      "hash": "sha256-0f1AVyhd90Go3POXvjxk0Hu1PkPar8Y2cnAYJBogWkA=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/strata-unstable-f751f5232d9e-1c9d6aa111c1cc9b52ae-d1fd4057285d/strata-linux-x64.tar.gz"
+      "hash": "sha256-uy32MOlkWElJo/Qy71gd9H3PVlVGmAExcq4etRLjq1k=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/strata-unstable-31562547e9e6-5f77651af808a5ec8e23-bb2df630e964/strata-linux-x64.tar.gz"
     },
-    "fingerprint": "1c9d6aa111c1cc9b52ae",
+    "fingerprint": "5f77651af808a5ec8e23",
     "kind": "head",
     "mainProgram": "strata",
-    "publishedAt": "2026-12-28T19:27:34+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-unstable-f751f5232d9e-1c9d6aa111c1cc9b52ae-d1fd4057285d",
+    "publishedAt": "2026-12-29T02:50:03+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-unstable-31562547e9e6-5f77651af808a5ec8e23-bb2df630e964",
     "repo": "lgse/strata",
-    "sha": "f751f5232d9e6d56383429dc969c5a7957be2c5c",
-    "version": "unstable-f751f5232d9e"
+    "sha": "31562547e9e65e4e3eb93e284c26c77bbad27501",
+    "version": "unstable-31562547e9e6"
   },
   "vicinae": {
     "archive": {
-      "hash": "sha256-Gc49rpPxAeRQJxLAL9qmB4QjLUSOsQWqhnVp/CWoqhw=",
-      "url": "https://github.com/Frysuni/nix-repo/releases/download/vicinae-0.31.2-203c51a453f150a07d0f-19ce3dae93f1/vicinae-linux-x86_64-v0.31.2.tar.gz"
+      "hash": "sha256-1lLbOqj+31CiqFwB++K2/hu7WW8kAUxcdMYji78662Y=",
+      "url": "https://github.com/Frysuni/nix-repo/releases/download/vicinae-0.31.3-a47468eaa05519963740-d652db3aa8fe/vicinae-linux-x86_64-v0.31.3.tar.gz"
     },
-    "fingerprint": "203c51a453f150a07d0f",
+    "fingerprint": "a47468eaa05519963740",
     "kind": "release",
     "mainProgram": "vicinae",
-    "publishedAt": "2026-12-18T04:50:41+00:00",
-    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/vicinae-0.31.2-203c51a453f150a07d0f-19ce3dae93f1",
+    "publishedAt": "2026-12-29T02:50:03+00:00",
+    "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/vicinae-0.31.3-a47468eaa05519963740-d652db3aa8fe",
     "repo": "vicinaehq/vicinae",
-    "sha": "ed0e22a9e3466d5fb8020d53b408cbe2ec183184",
-    "version": "0.31.2"
+    "sha": "ef5b4f42b3b44c21d5d571cc06cc397380fcafc7",
+    "version": "0.31.3"
   }
 }
