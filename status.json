@@ -95,7 +95,7 @@
       "version": "2026.12.0"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/52432220874",
-    "status": "building",
+    "status": "verifying",
     "upstream": {
       "ahead": 4,
       "branch": "develop",
@@ -221,7 +221,7 @@
       "version": "unstable-f751f5232d9e"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/52432220874",
-    "status": "building",
+    "status": "verifying",
     "upstream": {
       "ahead": 55,
       "branch": "main",
@@ -242,7 +242,7 @@
       "version": "0.31.2"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/52432220874",
-    "status": "building",
+    "status": "verifying",
     "upstream": {
       "ahead": 0,
       "branch": "main",
