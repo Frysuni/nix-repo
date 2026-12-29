@@ -90,12 +90,12 @@
     "lastBuildAt": "2026-12-29T02:20:11+00:00",
     "message": "",
     "published": {
-      "publishedAt": "2026-12-18T04:50:41+00:00",
-      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/faf-client-bin-2026.12.0-3b8e8487d51cdcbf7785-d6934c38f100",
-      "version": "2026.12.0"
+      "publishedAt": "2026-12-29T02:50:03+00:00",
+      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/faf-client-bin-2026.12.1-dd9fea28dc9162e5fc05-dad6ab0c8dc6",
+      "version": "2026.12.1"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/52432220874",
-    "status": "verifying",
+    "status": "distributing",
     "upstream": {
       "ahead": 4,
       "branch": "develop",
@@ -216,12 +216,12 @@
     "lastBuildAt": "2026-12-29T02:20:11+00:00",
     "message": "",
     "published": {
-      "publishedAt": "2026-12-28T19:27:34+00:00",
-      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-unstable-f751f5232d9e-1c9d6aa111c1cc9b52ae-d1fd4057285d",
-      "version": "unstable-f751f5232d9e"
+      "publishedAt": "2026-12-29T02:50:03+00:00",
+      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-unstable-31562547e9e6-5f77651af808a5ec8e23-bb2df630e964",
+      "version": "unstable-31562547e9e6"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/52432220874",
-    "status": "verifying",
+    "status": "distributing",
     "upstream": {
       "ahead": 55,
       "branch": "main",
@@ -237,12 +237,12 @@
     "lastBuildAt": "2026-12-29T02:20:11+00:00",
     "message": "",
     "published": {
-      "publishedAt": "2026-12-18T04:50:41+00:00",
-      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/vicinae-0.31.2-203c51a453f150a07d0f-19ce3dae93f1",
-      "version": "0.31.2"
+      "publishedAt": "2026-12-29T02:50:03+00:00",
+      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/vicinae-0.31.3-a47468eaa05519963740-d652db3aa8fe",
+      "version": "0.31.3"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/52432220874",
-    "status": "verifying",
+    "status": "distributing",
     "upstream": {
       "ahead": 0,
       "branch": "main",
