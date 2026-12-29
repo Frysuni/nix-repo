@@ -90,12 +90,12 @@
     "lastBuildAt": "2026-12-29T09:58:41+00:00",
     "message": "",
     "published": {
-      "publishedAt": "2026-12-29T02:50:03+00:00",
-      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/faf-client-bin-2026.12.1-dd9fea28dc9162e5fc05-dad6ab0c8dc6",
-      "version": "2026.12.1"
+      "publishedAt": "2026-12-29T10:29:18+00:00",
+      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/faf-client-bin-2026.12.2-303a56a75d9c104e3666-bbc05795f0ad",
+      "version": "2026.12.2"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/52496166347",
-    "status": "verifying",
+    "status": "distributing",
     "upstream": {
       "ahead": 0,
       "branch": "develop",
@@ -216,12 +216,12 @@
     "lastBuildAt": "2026-12-29T09:58:41+00:00",
     "message": "",
     "published": {
-      "publishedAt": "2026-12-29T02:50:03+00:00",
-      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-unstable-31562547e9e6-5f77651af808a5ec8e23-bb2df630e964",
-      "version": "unstable-31562547e9e6"
+      "publishedAt": "2026-12-29T10:29:18+00:00",
+      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-unstable-bd2e8f3dfeed-c5629f0813996fc68a82-42aca157dfb5",
+      "version": "unstable-bd2e8f3dfeed"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/52496166347",
-    "status": "verifying",
+    "status": "distributing",
     "upstream": {
       "ahead": 59,
       "branch": "main",
