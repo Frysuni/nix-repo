@@ -216,12 +216,12 @@
     "lastBuildAt": "2026-12-31T06:05:05+00:00",
     "message": "",
     "published": {
-      "publishedAt": "2026-12-31T00:28:41+00:00",
-      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-unstable-c311f006dc4d-707dcbb38308316a8314-c35c44d1f04f",
-      "version": "unstable-c311f006dc4d"
+      "publishedAt": "2026-12-31T06:05:54+00:00",
+      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-1.6.0-68359f6714dc251d2f6a-525f44744f0b",
+      "version": "1.6.0"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/52913089413",
-    "status": "verifying",
+    "status": "distributing",
     "upstream": {
       "ahead": 0,
       "branch": "main",
