@@ -1,27 +1,27 @@
 {
   "http": {
     "repos/CachyOS/proton-cachyos": {
-      "etag": "\"a51656fe7bc835ef0dbf1e5c536f994b23316b1da509a7fe25b5e996a2796527\"",
+      "etag": "\"61a27fda92c82bf3695f40d346abd71fc23fdf1aa93f2a91fb4978ee380c1a6d\"",
       "result": "cachyos_main"
     },
     "repos/CachyOS/proton-cachyos/commits/cachyos-11.0-20261204-slr": {
-      "etag": "\"ab8117d6d9512d413feca62995d3bcd60b1b9cf17db221aa1ba2677d2b416783\"",
+      "etag": "\"bcb1a9dae372bdd05452f4ebd146cf6b7e2dd20385280ee16d40b507e571a9c3\"",
       "result": "e4b9e4a2085d61d6178b0e14016d758e222f70a4"
     },
     "repos/CachyOS/proton-cachyos/commits/cachyos-11.0-20261221-nightly": {
-      "etag": "\"14f8f102b0c91497acea9ac1bac00c1702bac8974f13079bb092b51235991cbb\"",
+      "etag": "\"91666edcc17d5abf91fc801dd4dce2011ce7221d386bfd9f06b04e425c64d952\"",
       "result": "edb63c572bd84dadd45254a67c2494073475f1e3"
     },
     "repos/CachyOS/proton-cachyos/commits/cachyos_11.0_release%2Fdev": {
-      "etag": "\"14f8f102b0c91497acea9ac1bac00c1702bac8974f13079bb092b51235991cbb\"",
+      "etag": "\"91666edcc17d5abf91fc801dd4dce2011ce7221d386bfd9f06b04e425c64d952\"",
       "result": "edb63c572bd84dadd45254a67c2494073475f1e3"
     },
     "repos/CachyOS/proton-cachyos/commits/cachyos_main": {
-      "etag": "\"42683f93cb50e9968d45bddc430e7f960c921ab64ae0cf45cf9a71644c4dc7ca\"",
+      "etag": "\"40e37b723c307e820cb3f7a6564567632c9d5ac2368d432aa31afa4802a09a63\"",
       "result": "5aff08ddfe4acbe85e1be58e5d2cc42d3f4d0944"
     },
     "repos/CachyOS/proton-cachyos/releases/latest": {
-      "etag": "\"e3ec728d1872827ff0ffc82aa03cd0da879166faaaeb90c47aa69def3e730f9a\"",
+      "etag": "\"be24fbeed1e79d383bdc84669d6abb9cf0b37fca33ae8173fc66034e85cad53e\"",
       "result": {
         "assets": [
           {
@@ -80,7 +80,7 @@
       }
     },
     "repos/CachyOS/proton-cachyos/releases?per_page=30": {
-      "etag": "\"26593c9c8ab89c58fb8323963b4cc938448a4606482c8320ca560987a3b5e586\"",
+      "etag": "\"353ba635ba3f0c3a74fd3a857768288ca7785f72395084e9ae40e413e5c89f82\"",
       "result": {
         "assets": [
           {
@@ -139,26 +139,26 @@
       }
     },
     "repos/DeusData/codebase-memory-mcp": {
-      "etag": "\"b4a027a6877c35db743aa392773bf4f0de2088f89809020746d4c0113da34a7e\"",
+      "etag": "\"f319283c341c5986d15734dde427fbe8dfe4815696d3ecb71cb4a7413c9964d2\"",
       "result": "main"
     },
     "repos/DeusData/codebase-memory-mcp/commits/main": {
-      "etag": "\"af4b9895888e1b9c99dbbe7fb17720f964aab5c62d27c6878cd98ac9e64bd4ad\"",
+      "etag": "\"747ab4cfda351c7c29d53b4efbe1c7d52a58a7ec87160e55f075f51ccb5c9115\"",
       "result": "59ae66b1d01db72c79cf8c28ccc3f8056aa6a1c5"
     },
     "repos/DeusData/codebase-memory-mcp/commits/v0.13.0": {
-      "etag": "\"6bb01bcc8368a22ea8e18bebf5f3a9822dde9d5e469607e52c4e9c1a880781e4\"",
+      "etag": "\"caa3d72127c2b5483b06de72bf77c84a4d5d7f548db6f2854ce58ca1b238c66f\"",
       "result": "297cc707df4ec53f54e3abfe4e73713f545602a4"
     },
     "repos/DeusData/codebase-memory-mcp/compare/297cc707df4ec53f54e3abfe4e73713f545602a4...59ae66b1d01db72c79cf8c28ccc3f8056aa6a1c5?per_page=1": {
-      "etag": "\"4c4b1d1a31cbc212f5dddf7305064167375396923f3b832bc0f206245ecf9893\"",
+      "etag": "\"21ac108105d41ed860ba836ab249926a2303c438741c65438c773d2d517195ac\"",
       "result": [
         1171,
         0
       ]
     },
     "repos/DeusData/codebase-memory-mcp/releases/latest": {
-      "etag": "\"66cf46771fc10721d437495fe1633d1007b028a2d8ad9d132cc51b0a1c5b98c4\"",
+      "etag": "\"cda0ec735426831e8c109f81ed2c39f8230aae44bce5734e71231502a1a45c4d\"",
       "result": {
         "assets": [
           {
@@ -412,26 +412,26 @@
       }
     },
     "repos/FAForever/downlords-faf-client": {
-      "etag": "\"e64b663d5b579e5fe7a91066d9bfa78e8bc6a91cd666406826f1132b4e6c6f52\"",
+      "etag": "\"9a3f41375e5f5b80f3a88367756fefd6decdef89b38808fcf1983794c0563482\"",
       "result": "develop"
     },
     "repos/FAForever/downlords-faf-client/commits/develop": {
-      "etag": "\"cb7c16901c3ae66b3f0a1158d6835f25c1a7a73874d10685ad75db220b717010\"",
+      "etag": "\"deab92b17797d1346df4d79785cba75efe1e12b1016f7d253083698992c081e4\"",
       "result": "f89813f18f44b79d3dff517c249cef693b31f795"
     },
     "repos/FAForever/downlords-faf-client/commits/v2026.12.2": {
-      "etag": "\"cb7c16901c3ae66b3f0a1158d6835f25c1a7a73874d10685ad75db220b717010\"",
+      "etag": "\"deab92b17797d1346df4d79785cba75efe1e12b1016f7d253083698992c081e4\"",
       "result": "f89813f18f44b79d3dff517c249cef693b31f795"
     },
     "repos/FAForever/downlords-faf-client/compare/f89813f18f44b79d3dff517c249cef693b31f795...f89813f18f44b79d3dff517c249cef693b31f795?per_page=1": {
-      "etag": "\"2151b9e9304a049bc2d2e4879f013cd7d5a4d2b6e380068b7ec99c1d0e403f78\"",
+      "etag": "\"0a9d5cfbed67298fb1724b327aef10a10f605cc0853b7bfbb97ad03b972702bb\"",
       "result": [
         0,
         0
       ]
     },
     "repos/FAForever/downlords-faf-client/releases/latest": {
-      "etag": "\"fe1aa491a4369ff85d595cc760ce13a5bd4e38b6ef6872e2a8fb1637a2170f37\"",
+      "etag": "\"788e12a6fdc654f68949f9e7af8b573c09c0ac728dcd37b26d058840a6d705ec\"",
       "result": {
         "assets": [
           {
@@ -455,26 +455,26 @@
       }
     },
     "repos/Petyok/SSHub": {
-      "etag": "\"8ddab25e351cd5ce6a5858539bbabe7c174ceda8fa4cb4586270da335fe881a6\"",
+      "etag": "\"ee09103953bb4cd91390eb3688618ad14cef3f2f0e1de13a477cfcd134827208\"",
       "result": "main"
     },
     "repos/Petyok/SSHub/commits/main": {
-      "etag": "\"2ed0d469c2afc0b37ff268e24038c2089c6d1cb62ea301577746e69c983dd9c8\"",
+      "etag": "\"82581c99c35c8badf63c6866a32f638956eb2071945689471fa5bdcb86076bd1\"",
       "result": "7ffee857d8e759cde28cbce69900a91995b63a90"
     },
     "repos/Petyok/SSHub/commits/v0.23.0": {
-      "etag": "\"2ed0d469c2afc0b37ff268e24038c2089c6d1cb62ea301577746e69c983dd9c8\"",
+      "etag": "\"82581c99c35c8badf63c6866a32f638956eb2071945689471fa5bdcb86076bd1\"",
       "result": "7ffee857d8e759cde28cbce69900a91995b63a90"
     },
     "repos/Petyok/SSHub/compare/7ffee857d8e759cde28cbce69900a91995b63a90...7ffee857d8e759cde28cbce69900a91995b63a90?per_page=1": {
-      "etag": "\"8b4dd5b339a3bcb4a20aca304f81f9c6fdf1f3be5edbbc9dc45decf4509318ba\"",
+      "etag": "\"0a13ec8b7b444061c1f0256d3551ad1c4045f661c68bf190450984a76bb5fe76\"",
       "result": [
         0,
         0
       ]
     },
     "repos/Petyok/SSHub/releases/latest": {
-      "etag": "\"46aed3d9194ad963b4ea83bb9a4e306d05c58d43f378bfef14ecb1a818a925dc\"",
+      "etag": "\"54f5fc8ca805f84bbdd1bbe257c8bf2f13d853438040d651001e635b3d9ccf7d\"",
       "result": {
         "assets": [
           {
@@ -503,26 +503,26 @@
       }
     },
     "repos/ZzEdovec/onlinefix-linux": {
-      "etag": "\"09268297fab99efc315f84fbd62670fb1137f3fa082fd69279f1fadff8487d25\"",
+      "etag": "\"f6ff758a5c6ab608d13875072691214ea1d94732cdcf217ba7ac110534e22574\"",
       "result": "main"
     },
     "repos/ZzEdovec/onlinefix-linux/commits/main": {
-      "etag": "\"6694510d60cc1161fe2ffd76316496c11b63e0229e75d7814615f5148b1aed8b\"",
+      "etag": "\"5a764d2fb6ba83b39759222619784907cd6dfce1cea31ccafa6d2b89b9c99b11\"",
       "result": "86528986f71c3da0972a670c08feb0bb70a3dbe2"
     },
     "repos/ZzEdovec/onlinefix-linux/commits/v2.7.1": {
-      "etag": "\"6694510d60cc1161fe2ffd76316496c11b63e0229e75d7814615f5148b1aed8b\"",
+      "etag": "\"5a764d2fb6ba83b39759222619784907cd6dfce1cea31ccafa6d2b89b9c99b11\"",
       "result": "86528986f71c3da0972a670c08feb0bb70a3dbe2"
     },
     "repos/ZzEdovec/onlinefix-linux/compare/86528986f71c3da0972a670c08feb0bb70a3dbe2...86528986f71c3da0972a670c08feb0bb70a3dbe2?per_page=1": {
-      "etag": "\"8418d1c0958f3a92a4f9fa8b263a6e2d8360ed82d2c6c7c6e984b6d8f55c9acc\"",
+      "etag": "\"397eb12a94030b851e4549649f2c728a661eb38e9a6d72d91f91cb366f1453f2\"",
       "result": [
         0,
         0
       ]
     },
     "repos/ZzEdovec/onlinefix-linux/releases/latest": {
-      "etag": "\"ab3fc1f01be0b403658e4bb481ded0a75113299afae549386e67a9e3bf2c92fa\"",
+      "etag": "\"d1599dc059feb1164af6e002e3e994d5e6e146a43ca8b11ff3f5971f165955d7\"",
       "result": {
         "assets": [
           {
@@ -541,26 +541,26 @@
       }
     },
     "repos/lgse/strata": {
-      "etag": "\"43563a2fb0dd3be5d4b3ef2de8128c643ce65ca6f0b6daf78b8423e3d7df17aa\"",
+      "etag": "\"c6d31dc02bd6d4f52486ac525b94f5a74ced46a62ad133cb92d8183fadd7a3f1\"",
       "result": "main"
     },
     "repos/lgse/strata/commits/main": {
-      "etag": "\"2fc276760a2ba4e61b40d18824a9142b828596161ea674d0426bb4aeadfb4f86\"",
-      "result": "710491370740199339c2978e61ee1d3ddefd0264"
+      "etag": "\"0b0b7eacaebbd724391b8fcf5071e5f306e8f5cbd63cfb2b7b4dbd7d1a35df6c\"",
+      "result": "c311f006dc4d335453988e66c2b46f2d07c70156"
     },
     "repos/lgse/strata/commits/v1.5.1": {
-      "etag": "\"d8a5cde9351ff49e26ea1bd5f60982d1c702b1ec60c6dce2714f0c2dcde2b5a8\"",
+      "etag": "\"895630d0fc739f02b23dd3456b9ca4320f12f1b8f226ae678464c8d43da4a25c\"",
       "result": "64c7fa5dd937dcbe34374a829f68a6c195dab8e6"
     },
-    "repos/lgse/strata/compare/64c7fa5dd937dcbe34374a829f68a6c195dab8e6...710491370740199339c2978e61ee1d3ddefd0264?per_page=1": {
-      "etag": "\"c07bc5bb88f2bee90beb3e7beb1e3ccdd920849f6e8fce9a3ddeacc8ff2d5b66\"",
+    "repos/lgse/strata/compare/64c7fa5dd937dcbe34374a829f68a6c195dab8e6...c311f006dc4d335453988e66c2b46f2d07c70156?per_page=1": {
+      "etag": "\"8502ea3cf2d41262a2b5e02df97d46134f00b83cec0abb521f98bd1b063df115\"",
       "result": [
-        70,
+        77,
         0
       ]
     },
     "repos/lgse/strata/releases/latest": {
-      "etag": "\"7a10750d234fd654f6963e52ea4f8343b46e40d022389209d41c61b43c40bc8e\"",
+      "etag": "\"942b6eec9694c50453184416cf6192c85b16f69f997779d6229ce2c878a60a8c\"",
       "result": {
         "assets": [
           {
@@ -629,26 +629,26 @@
       }
     },
     "repos/miuuyy/codex-chatgpt-web": {
-      "etag": "\"9f503dbad5b3a962f8dfa902bc6e12c60cf30be56b60c2130b92013e6dcfff6d\"",
+      "etag": "\"eb03fb33abbbe161a4f41f04e5ee4b9a819540350c48dbb7c3318898670bcde6\"",
       "result": "main"
     },
     "repos/miuuyy/codex-chatgpt-web/commits/main": {
-      "etag": "\"16863e5b47449aea7f81fcdb8856dabfcd4f4cbe5f542bddad112c3634d481e5\"",
+      "etag": "\"660e92c0fe75fd5f3e0927439a98f4cdff0f9d8532265d3b67411465703996e5\"",
       "result": "e32d3989bc26e84bc65d4397a318609acb21dfb2"
     },
     "repos/miuuyy/codex-chatgpt-web/commits/v6.2.2": {
-      "etag": "\"16863e5b47449aea7f81fcdb8856dabfcd4f4cbe5f542bddad112c3634d481e5\"",
+      "etag": "\"660e92c0fe75fd5f3e0927439a98f4cdff0f9d8532265d3b67411465703996e5\"",
       "result": "e32d3989bc26e84bc65d4397a318609acb21dfb2"
     },
     "repos/miuuyy/codex-chatgpt-web/compare/e32d3989bc26e84bc65d4397a318609acb21dfb2...e32d3989bc26e84bc65d4397a318609acb21dfb2?per_page=1": {
-      "etag": "\"c15de79ddedfa9264047b7c008d84c425848e0efbbd4d1e0ed1b5127db44c087\"",
+      "etag": "\"4ff293faffe136cecb4de205da9fffae158d30a63c4f93d7f7e0e11f47085d2f\"",
       "result": [
         0,
         0
       ]
     },
     "repos/miuuyy/codex-chatgpt-web/releases/latest": {
-      "etag": "\"4d108c1a862ed333a0fceb6f4593d32d7ab20e014e055587bfced040320c9de5\"",
+      "etag": "\"47d86ef9d7f644cd3a9198448236fc2cd0cb6e12a9e8eee0ac2ff88ff8f7eede\"",
       "result": {
         "assets": [
           {
@@ -757,26 +757,26 @@
       }
     },
     "repos/oraios/serena": {
-      "etag": "\"2f966d2e5444a71ff1947b0827be536e09c1462787eca41b588e9c5310cd190e\"",
+      "etag": "\"32a29c1e8057829428f6af9d0a920c61901e7ec256705276937f131417e1c0a7\"",
       "result": "main"
     },
     "repos/oraios/serena/commits/main": {
-      "etag": "\"11ed8af59743c49c3655ed40be045a592cc4c57dc2412fd3c84a99da45dc1974\"",
+      "etag": "\"f3c5ff77cd8b6cc50e8fcb2ace2f6decec9c770868fb1c1d7bf3190079ac8d86\"",
       "result": "8fbaa08f2eb668316f7e9261fb595fe8f255561e"
     },
     "repos/oraios/serena/commits/v2.1.0": {
-      "etag": "\"7f9dda26d9b59213e40a38ea6ba5ba68dfa1826e8535789218227b357d0ec0dd\"",
+      "etag": "\"d516d4cb6cd1901ccf7d864a3b67f5f5228128195a4794d08177716c4f124932\"",
       "result": "5e4f5cd173c7ff3eed37ee3f1de6c266b937c5dc"
     },
     "repos/oraios/serena/compare/5e4f5cd173c7ff3eed37ee3f1de6c266b937c5dc...8fbaa08f2eb668316f7e9261fb595fe8f255561e?per_page=1": {
-      "etag": "\"519dc8ddb7388424218722cdecc7942c1d91609667a39862d782816945161fb7\"",
+      "etag": "\"9aa730d417a91d228e09be859612439fa2c805a2de364032d509d775a0a12d0e\"",
       "result": [
         135,
         0
       ]
     },
     "repos/oraios/serena/releases/latest": {
-      "etag": "\"caa4c1d2f0940613af8bf08de961a3976fbf1cd5155f5432d17dbc71ea00de66\"",
+      "etag": "\"a1607431fb95175fe583d3602b5e71b8ed063ff787f292396a2ff66058750f2d\"",
       "result": {
         "assets": [],
         "date": "2026-10-19T17:30:43Z",
@@ -784,26 +784,26 @@
       }
     },
     "repos/samuelngs/apple-emoji-ttf": {
-      "etag": "\"739dfe86f4ead537b804e8b99c2e6aa423af1344ece456a50361eb46f9726ad6\"",
+      "etag": "\"f50e86709380f5c2f49cfd5e6f7ce447636b33c5cc998bb34b6d682c98264823\"",
       "result": "v2"
     },
     "repos/samuelngs/apple-emoji-ttf/commits/macos-26-20260722-484daf4e": {
-      "etag": "\"e787cd6491654bc4598976c2cc7619bbdf7a5699b316afbb8dee5b3ad382c3e3\"",
+      "etag": "\"8913a71c6e1abe162650fd1c0a18d5abc348d7285d397aa4165797fae2d62781\"",
       "result": "484daf4e13942437e083d881cae39fbc92d837e1"
     },
     "repos/samuelngs/apple-emoji-ttf/commits/v2": {
-      "etag": "\"e787cd6491654bc4598976c2cc7619bbdf7a5699b316afbb8dee5b3ad382c3e3\"",
+      "etag": "\"8913a71c6e1abe162650fd1c0a18d5abc348d7285d397aa4165797fae2d62781\"",
       "result": "484daf4e13942437e083d881cae39fbc92d837e1"
     },
     "repos/samuelngs/apple-emoji-ttf/compare/484daf4e13942437e083d881cae39fbc92d837e1...484daf4e13942437e083d881cae39fbc92d837e1?per_page=1": {
-      "etag": "\"40ca3a4e31d65ae6c7954a394cc249d6a45575ecb53f65d3be3e6c10623025b5\"",
+      "etag": "\"4e368175dbd907c76163bb7e6ecade9e63c8cc11414de21a2ffc1883e0df3976\"",
       "result": [
         0,
         0
       ]
     },
     "repos/samuelngs/apple-emoji-ttf/releases/latest": {
-      "etag": "\"b860fd74fb168c83a3394034e722f2951a14a2c7859b88db5ed6f6143dd37159\"",
+      "etag": "\"675999b05c17fb9251e22d6b60ec614a3b00daceb3d027225ff86a2f45339547\"",
       "result": {
         "assets": [
           {
@@ -837,26 +837,26 @@
       }
     },
     "repos/vicinaehq/vicinae": {
-      "etag": "\"52b008394ee268c06e38876b3c357a05a0d288d096de2a452451077db448e11e\"",
+      "etag": "\"26642744b7e232cc8716aee1d9980a7bf8ab91e2d6bafdff65cd6c8ae7465b21\"",
       "result": "main"
     },
     "repos/vicinaehq/vicinae/commits/main": {
-      "etag": "\"64920cb81254aeb459a9b61bc6c29b800d56ddf01abafbc84168856ebf406509\"",
-      "result": "d2bbe2dbd8cfec41c37befbd851d2e96cf28fe34"
+      "etag": "\"917a01db2b456aa556354601e95c8c7f551bfcbb5cc688b8b7b2e47edbfdd049\"",
+      "result": "cc3670abd4c86ee6ea6e67ca835a039580af830d"
     },
     "repos/vicinaehq/vicinae/commits/v0.31.3": {
-      "etag": "\"d2b1c710a17b22f774f9450970883988b2c47e19c9dbc24977b44c8d32b5f2b3\"",
+      "etag": "\"494d89ab67a1b75afe331c03b15c9e29801703e44a4fdc8efa631462136b9612\"",
       "result": "ef5b4f42b3b44c21d5d571cc06cc397380fcafc7"
     },
-    "repos/vicinaehq/vicinae/compare/ef5b4f42b3b44c21d5d571cc06cc397380fcafc7...d2bbe2dbd8cfec41c37befbd851d2e96cf28fe34?per_page=1": {
-      "etag": "\"2566159eca68961a9517230d8e7e0b3cf47eb8a5cb3775e195df49dc5af67d12\"",
+    "repos/vicinaehq/vicinae/compare/ef5b4f42b3b44c21d5d571cc06cc397380fcafc7...cc3670abd4c86ee6ea6e67ca835a039580af830d?per_page=1": {
+      "etag": "\"f871a40b4f878c80ef0970bff2f96c04b51f42f0e971c4c7d2bd991de626e482\"",
       "result": [
-        3,
+        8,
         0
       ]
     },
     "repos/vicinaehq/vicinae/releases/latest": {
-      "etag": "\"b7713e02e2bc36bdcdcda52bb6e7bbfef448c2f4cbc54cefad7b6e6825781a1b\"",
+      "etag": "\"c7454d99a3c9c0e27b804953a18867731a914ceb134290e96b134305f75d9ccc\"",
       "result": {
         "assets": [
           {
@@ -905,26 +905,26 @@
       }
     },
     "repos/xjoker/codex-switch": {
-      "etag": "\"c13ce286a699766b6d4d40f63767b3590a029abded55bfd78abbf19c767c2b8f\"",
+      "etag": "\"84e43c532f58a064be477687134964988e47cd94909a298752a02da7298c3c53\"",
       "result": "master"
     },
     "repos/xjoker/codex-switch/commits/master": {
-      "etag": "\"a921543939263d4e9386a58db071651d5fb6abfd830d0dcf6d421df90ed46da2\"",
+      "etag": "\"e946837765d5043bbf2044689479902e7b4aeafcb1c22214a8b16010fbfa2055\"",
       "result": "fe14af0d6b9317a464493816f8bd074eccfae785"
     },
     "repos/xjoker/codex-switch/commits/v20261001.5.0": {
-      "etag": "\"b9516e6c772af897b43f65e76d765ba6b0b9d4263188fcaf048854c3e4f473a3\"",
+      "etag": "\"8859b1d3b282b4f47c101036218db5c7b93c53683e44feedbad804777e1ee2bb\"",
       "result": "629d3b6c26036d1bd46898591a1a5e64544bc045"
     },
     "repos/xjoker/codex-switch/compare/629d3b6c26036d1bd46898591a1a5e64544bc045...fe14af0d6b9317a464493816f8bd074eccfae785?per_page=1": {
-      "etag": "\"3e5a4f712cc3afc9ff2a0a8d9e15c579cd4f09ad053f7cd6e5b88ad91866850d\"",
+      "etag": "\"4156a65c55a7261bec586f8479c920ade72ee14ac1ca119da69ace5165748335\"",
       "result": [
         1,
         0
       ]
     },
     "repos/xjoker/codex-switch/releases/latest": {
-      "etag": "\"eca8cff00c25a18a51ea709f94287a307ba066de1e4ac46822b152ee820f2bfb\"",
+      "etag": "\"d19a2f41d3924e3072257ceca83d0746cbbd6cfd53eb1678df6e0acb5ed7193b\"",
       "result": {
         "assets": [
           {
@@ -1015,8 +1015,8 @@
   },
   "packages": {
     "apple-emoji": {
-      "attemptedAt": "2026-12-30T18:42:04+00:00",
-      "checkedAt": "2026-12-30T18:42:04+00:00",
+      "attemptedAt": "2026-12-31T00:01:58+00:00",
+      "checkedAt": "2026-12-31T00:01:58+00:00",
       "fingerprint": "a26d207f3791c2917fca",
       "lastBuildAt": "2026-12-18T04:22:39+00:00",
       "message": "",
@@ -1036,8 +1036,8 @@
       }
     },
     "codebase-memory-mcp": {
-      "attemptedAt": "2026-12-30T18:42:04+00:00",
-      "checkedAt": "2026-12-30T18:42:04+00:00",
+      "attemptedAt": "2026-12-31T00:01:58+00:00",
+      "checkedAt": "2026-12-31T00:01:58+00:00",
       "fingerprint": "cdc0fad4082919239cc3",
       "lastBuildAt": "2026-12-27T16:36:15+00:00",
       "message": "",
@@ -1057,8 +1057,8 @@
       }
     },
     "codex-chatgpt-web": {
-      "attemptedAt": "2026-12-30T18:42:04+00:00",
-      "checkedAt": "2026-12-30T18:42:04+00:00",
+      "attemptedAt": "2026-12-31T00:01:58+00:00",
+      "checkedAt": "2026-12-31T00:01:58+00:00",
       "fingerprint": "dd62229b1e5a39b0ac28",
       "lastBuildAt": "2026-12-18T04:22:39+00:00",
       "message": "",
@@ -1078,8 +1078,8 @@
       }
     },
     "codex-switch": {
-      "attemptedAt": "2026-12-30T18:42:04+00:00",
-      "checkedAt": "2026-12-30T18:42:04+00:00",
+      "attemptedAt": "2026-12-31T00:01:58+00:00",
+      "checkedAt": "2026-12-31T00:01:58+00:00",
       "fingerprint": "756094b94b6e457bca05",
       "lastBuildAt": "2026-12-18T04:22:39+00:00",
       "message": "",
@@ -1099,8 +1099,8 @@
       }
     },
     "faf-client-bin": {
-      "attemptedAt": "2026-12-30T18:42:04+00:00",
-      "checkedAt": "2026-12-30T18:42:04+00:00",
+      "attemptedAt": "2026-12-31T00:01:58+00:00",
+      "checkedAt": "2026-12-31T00:01:58+00:00",
       "fingerprint": "303a56a75d9c104e3666",
       "lastBuildAt": "2026-12-29T09:58:41+00:00",
       "message": "",
@@ -1120,8 +1120,8 @@
       }
     },
     "onlinefix-linux-launcher": {
-      "attemptedAt": "2026-12-30T18:42:04+00:00",
-      "checkedAt": "2026-12-30T18:42:04+00:00",
+      "attemptedAt": "2026-12-31T00:01:58+00:00",
+      "checkedAt": "2026-12-31T00:01:58+00:00",
       "fingerprint": "34ce835c2eece24ddd73",
       "lastBuildAt": "2026-12-18T04:22:39+00:00",
       "message": "",
@@ -1141,8 +1141,8 @@
       }
     },
     "proton-cachyos": {
-      "attemptedAt": "2026-12-30T18:42:04+00:00",
-      "checkedAt": "2026-12-30T18:42:04+00:00",
+      "attemptedAt": "2026-12-31T00:01:58+00:00",
+      "checkedAt": "2026-12-31T00:01:58+00:00",
       "fingerprint": "6f0292da31cf38ca012a",
       "lastBuildAt": "2026-12-18T04:22:39+00:00",
       "message": "",
@@ -1162,8 +1162,8 @@
       }
     },
     "proton-cachyos-nightly": {
-      "attemptedAt": "2026-12-30T18:42:04+00:00",
-      "checkedAt": "2026-12-30T18:42:04+00:00",
+      "attemptedAt": "2026-12-31T00:01:58+00:00",
+      "checkedAt": "2026-12-31T00:01:58+00:00",
       "fingerprint": "5ba7ff479e48f50bcd47",
       "lastBuildAt": "2026-12-30T18:42:04+00:00",
       "message": "",
@@ -1183,8 +1183,8 @@
       }
     },
     "serena": {
-      "attemptedAt": "2026-12-30T18:42:04+00:00",
-      "checkedAt": "2026-12-30T18:42:04+00:00",
+      "attemptedAt": "2026-12-31T00:01:58+00:00",
+      "checkedAt": "2026-12-31T00:01:58+00:00",
       "fingerprint": "147d22270ef4717b25b3",
       "lastBuildAt": "2026-12-28T18:55:43+00:00",
       "message": "",
@@ -1204,8 +1204,8 @@
       }
     },
     "sshub": {
-      "attemptedAt": "2026-12-30T18:42:04+00:00",
-      "checkedAt": "2026-12-30T18:42:04+00:00",
+      "attemptedAt": "2026-12-31T00:01:58+00:00",
+      "checkedAt": "2026-12-31T00:01:58+00:00",
       "fingerprint": "a003fd689289b409c36b",
       "lastBuildAt": "2026-12-18T04:22:39+00:00",
       "message": "",
@@ -1225,29 +1225,29 @@
       }
     },
     "strata": {
-      "attemptedAt": "2026-12-30T18:42:04+00:00",
-      "checkedAt": "2026-12-30T18:42:04+00:00",
-      "fingerprint": "3157663be6150a763253",
-      "lastBuildAt": "2026-12-30T18:42:04+00:00",
+      "attemptedAt": "2026-12-31T00:01:58+00:00",
+      "checkedAt": "2026-12-31T00:01:58+00:00",
+      "fingerprint": "707dcbb38308316a8314",
+      "lastBuildAt": "2026-12-31T00:01:58+00:00",
       "message": "",
       "published": {
         "publishedAt": "2026-12-30T19:17:04+00:00",
         "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-unstable-710491370740-3157663be6150a763253-93b276547e96",
         "version": "unstable-710491370740"
       },
-      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/52815563662",
-      "status": "distributing",
+      "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/52866892825",
+      "status": "building",
       "upstream": {
-        "ahead": 70,
+        "ahead": 77,
         "branch": "main",
-        "head": "710491370740199339c2978e61ee1d3ddefd0264",
+        "head": "c311f006dc4d335453988e66c2b46f2d07c70156",
         "release": "v1.5.1",
         "repo": "lgse/strata"
       }
     },
     "vicinae": {
-      "attemptedAt": "2026-12-30T18:42:04+00:00",
-      "checkedAt": "2026-12-30T18:42:04+00:00",
+      "attemptedAt": "2026-12-31T00:01:58+00:00",
+      "checkedAt": "2026-12-31T00:01:58+00:00",
       "fingerprint": "a47468eaa05519963740",
       "lastBuildAt": "2026-12-29T02:20:11+00:00",
       "message": "",
@@ -1259,9 +1259,9 @@
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/52432220874",
       "status": "distributing",
       "upstream": {
-        "ahead": 3,
+        "ahead": 8,
         "branch": "main",
-        "head": "d2bbe2dbd8cfec41c37befbd851d2e96cf28fe34",
+        "head": "cc3670abd4c86ee6ea6e67ca835a039580af830d",
         "release": "v0.31.3",
         "repo": "vicinaehq/vicinae"
       }
