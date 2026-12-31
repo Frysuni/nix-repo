@@ -1,6 +1,6 @@
 {
-  "color": "lightgrey",
-  "label": "verifying",
-  "message": "unstable-59ae66b1d01d \u00b7 12-27 16:41 UTC",
+  "color": "success",
+  "label": "distributing",
+  "message": "unstable-487d92037d13 \u00b7 12-31 21:07 UTC",
   "schemaVersion": 1
 }
