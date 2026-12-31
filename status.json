@@ -221,7 +221,7 @@
       "version": "unstable-710491370740"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/52866892825",
-    "status": "building",
+    "status": "verifying",
     "upstream": {
       "ahead": 77,
       "branch": "main",
