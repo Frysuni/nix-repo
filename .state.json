@@ -1229,14 +1229,14 @@
       "checkedAt": "2027-01-01T22:52:57+00:00",
       "fingerprint": "7e59f90a16c81d2fd088",
       "lastBuildAt": "2027-01-01T22:52:57+00:00",
-      "message": "",
+      "message": "Command '['nix', 'build', 'path:/home/runner/work/_temp/nix-repo-verify-ke2hbcff#strata^*', '--no-link', '--json', '--no-update-lock-file', '--print-build-logs', '--option', 'experimental-features', 'nix-command flakes']' returned non-zero exit status 1.",
       "published": {
         "publishedAt": "2026-12-31T06:05:54+00:00",
         "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-1.6.0-68359f6714dc251d2f6a-525f44744f0b",
         "version": "1.6.0"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/53212246677",
-      "status": "verifying",
+      "status": "error",
       "upstream": {
         "ahead": 25,
         "branch": "main",
