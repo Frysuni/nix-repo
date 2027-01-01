@@ -153,12 +153,12 @@
     "lastBuildAt": "2027-01-01T17:41:49+00:00",
     "message": "",
     "published": {
-      "publishedAt": "2026-12-31T21:07:50+00:00",
-      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261221-nightly-a1b71b1882e06b30ab30-b8a6f3a79103",
+      "publishedAt": "2027-01-01T17:48:41+00:00",
+      "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/proton-cachyos-nightly-cachyos-11.0-20261221-nightly-47d3d2c59562be430656-28e67342e875",
       "version": "cachyos-11.0-20261221-nightly"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/53174951049",
-    "status": "verifying",
+    "status": "distributing",
     "upstream": {
       "ahead": null,
       "branch": "cachyos_11.0_release/dev",
