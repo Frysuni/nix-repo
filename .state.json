@@ -1042,12 +1042,12 @@
       "lastBuildAt": "2027-01-02T03:22:53+00:00",
       "message": "",
       "published": {
-        "publishedAt": "2027-01-01T09:48:18+00:00",
-        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-ed3501f6094b-c5d212f1ddae5f8974c0-7a54c6de3ae5",
-        "version": "unstable-ed3501f6094b"
+        "publishedAt": "2027-01-02T03:53:01+00:00",
+        "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/codebase-memory-mcp-unstable-ed1913986e66-4bd78e67d0f115535ceb-dc3b1bd9e0ba",
+        "version": "unstable-ed1913986e66"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/53241524690",
-      "status": "verifying",
+      "status": "distributing",
       "upstream": {
         "ahead": 1524,
         "branch": "main",
@@ -1229,14 +1229,14 @@
       "checkedAt": "2027-01-02T03:22:53+00:00",
       "fingerprint": "fe2062644004ce746381",
       "lastBuildAt": "2027-01-02T03:22:53+00:00",
-      "message": "",
+      "message": "Command '['nix', 'build', 'path:/home/runner/work/_temp/nix-repo-verify-4d7ehxy6#strata^*', '--no-link', '--json', '--no-update-lock-file', '--print-build-logs', '--option', 'experimental-features', 'nix-command flakes']' returned non-zero exit status 1.",
       "published": {
         "publishedAt": "2026-12-31T06:05:54+00:00",
         "releaseUrl": "https://github.com/Frysuni/nix-repo/releases/tag/strata-1.6.0-68359f6714dc251d2f6a-525f44744f0b",
         "version": "1.6.0"
       },
       "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/53241524690",
-      "status": "verifying",
+      "status": "error",
       "upstream": {
         "ahead": 31,
         "branch": "main",
