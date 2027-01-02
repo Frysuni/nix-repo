@@ -32,7 +32,7 @@
       "version": "unstable-ed1913986e66"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/53286642352",
-    "status": "building",
+    "status": "verifying",
     "upstream": {
       "ahead": 1526,
       "branch": "main",
@@ -221,7 +221,7 @@
       "version": "1.6.0"
     },
     "runUrl": "https://github.com/Frysuni/nix-repo/actions/runs/53286642352",
-    "status": "building",
+    "status": "verifying",
     "upstream": {
       "ahead": 32,
       "branch": "main",
